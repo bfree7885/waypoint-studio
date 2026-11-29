@@ -5,7 +5,7 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:22:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:39:43 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-articles.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
@@ -50,24 +50,6 @@ Read the original article at the publisher: https://www.noaa.gov/news-release/no
     <author>NOAA</author>
   </item>
   <item>
-    <title>Artemis III Astronaut Andre Douglas Visits VAB</title>
-    <link>https://www.nasa.gov/image-detail/afs-8-101-1328/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/afs-8-101-1328/</guid>
-    <pubDate>Fri, 27 Nov 2026 15:02:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
-
-Summary: NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.nasa.gov/image-detail/afs-8-101-1328/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
-    <category domain="geographic">Global</category>
-    <author>NASA</author>
-  </item>
-  <item>
     <title>Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel</title>
     <link>https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel</link>
     <guid isPermaLink="true">https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel</guid>
@@ -103,6 +85,24 @@ Read the original article at the publisher: https://www.audubon.org/great-plains
     <category>Seasonal Nature</category>
     <category domain="geographic">National</category>
     <author>National Audubon Society</author>
+  </item>
+  <item>
+    <title>Artemis III Astronaut Andre Douglas Visits VAB</title>
+    <link>https://www.nasa.gov/image-detail/afs-8-101-1328/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/afs-8-101-1328/</guid>
+    <pubDate>Fri, 27 Nov 2026 15:02:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/afs-8-101-1328/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
   </item>
   <item>
     <title>Eye of the Sahara</title>
@@ -157,24 +157,6 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/js
     <category>Nature Photography</category>
     <category domain="geographic">Global</category>
     <author>NASA</author>
-  </item>
-  <item>
-    <title>Tharp&apos;s Bluestar Proposed as Endangered</title>
-    <link>https://www.fws.gov/press-release/2026-11/tharps-bluestar-proposed-endangered</link>
-    <guid isPermaLink="true">https://www.fws.gov/press-release/2026-11/tharps-bluestar-proposed-endangered</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <source url="https://www.fws.gov/">U.S. Fish and Wildlife Service</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: U.S. Fish and Wildlife Service.
-
-Summary: The U.S. Fish and Wildlife Service today announced a proposal to list Tharp’s bluestar, a native wildflower found in southeastern New Mexico and West Texas, as an endangered species under the Endangered Species Act. Federal and state agencies, tribes, landowners, industry, the scientific community
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: watch for sign, timing, and habitat context rather than chasing animals. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.fws.gov/press-release/2026-11/tharps-bluestar-proposed-endangered</description>
-    <category>Wildlife</category>
-    <category>Forests and Plants</category>
-    <category domain="geographic">National</category>
-    <author>U.S. Fish and Wildlife Service</author>
   </item>
   <item>
     <title>Cross-border Collaboration to Protect Wintering Grassland Birds</title>
@@ -234,6 +216,63 @@ Read the original article at the publisher: https://www.outdoors.org/resources/a
     <author>Appalachian Mountain Club</author>
   </item>
   <item>
+    <title>Adirondack Community Foundation seeking nominations for Kindling Awards</title>
+    <link>https://www.adirondackexplorer.org/communities/adirondack-community-foundation-seeking-nominations-for-kindling-awards/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/adirondack-community-foundation-seeking-nominations-for-kindling-awards/</guid>
+    <pubDate>Sun, 29 Nov 2026 17:00:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: Teacher outdoors with students creating a natural design on the ground. Photo courtesy of Adirondack Community Foundation &quot; data-image-caption=&quot; The Kindling Awards celebrate community engagement. Photo courtesy of Adirondack Community Foundation. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2025/12/Screen-Shot-2025-12-02-at-3.46.45-PM.png?fit=780%2C532&amp;ssl=1&quot; /&gt; This year, the Kindling Awards are celebrating community spaces which bring locals together at areas around the Adirondacks
+
+Waypoint’s Take: Outside in the Adirondacks, this matters because it can change what you watch for: weigh trail surface, water crossings, access, and recent weather before committing to a route. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/communities/adirondack-community-foundation-seeking-nominations-for-kindling-awards/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Adirondacks</category>
+    <author>Adirondack Explorer</author>
+  </item>
+  <item>
+    <title>Latest news headlines</title>
+    <link>https://www.adirondackexplorer.org/adirondacks-almanack/latest-news-headlines-185/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/adirondacks-almanack/latest-news-headlines-185/</guid>
+    <pubDate>Sun, 29 Nov 2026 13:00:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: Available feed details are too limited to form a reliable summary. Open the original article for the publisher’s full reporting.
+
+Waypoint’s Take: No Waypoint analysis is available — the feed provided too little context to ground a field take.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/adirondacks-almanack/latest-news-headlines-185/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Adirondacks</category>
+    <author>Adirondack Explorer</author>
+  </item>
+  <item>
+    <title>Beyond the 90-Miler</title>
+    <link>https://www.adirondackexplorer.org/recreation/paddling/beyond-the-90-miler/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/recreation/paddling/beyond-the-90-miler/</guid>
+    <pubDate>Sun, 29 Nov 2026 11:30:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: Ben LaBelle (center, wearing a red shirt) completed the 90-Miler boat race from Old Forge to Saranac Lake for the sixth time, placing second in the men’s solo recreation class. LaBelle, who is deaf, is congratulated by members of the crowd giving the American Sign Language sign for applause.
+
+Waypoint’s Take: An outdoor reader in the Adirondacks can treat this as field context — pair the report with live conditions so you do not over-trust a single headline. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/recreation/paddling/beyond-the-90-miler/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Adirondacks</category>
+    <author>Adirondack Explorer</author>
+  </item>
+  <item>
     <title>Remembering the Benson Mines part 2</title>
     <link>https://www.adirondackexplorer.org/communities/history/remembering-the-benson-mines-part-2/</link>
     <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/history/remembering-the-benson-mines-part-2/</guid>
@@ -272,40 +311,22 @@ Read the original article at the publisher: https://www.adirondackexplorer.org/c
     <author>Adirondack Explorer</author>
   </item>
   <item>
-    <title>Grants available for Saranac Lake Winter Carnival participation</title>
-    <link>https://www.adirondackexplorer.org/communities/grants-available-for-saranac-lake-winter-carnival-participation-2/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/grants-available-for-saranac-lake-winter-carnival-participation-2/</guid>
-    <pubDate>Fri, 27 Nov 2026 13:00:00 GMT</pubDate>
-    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+    <title>Tharp&apos;s Bluestar Proposed as Endangered</title>
+    <link>https://www.fws.gov/press-release/2026-11/tharps-bluestar-proposed-endangered</link>
+    <guid isPermaLink="true">https://www.fws.gov/press-release/2026-11/tharps-bluestar-proposed-endangered</guid>
+    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
+    <source url="https://www.fws.gov/">U.S. Fish and Wildlife Service</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: U.S. Fish and Wildlife Service.
 
-Summary: Construction of the ice palace for the 2023 Saranac Lake Winter Carnival. Photo by Tom French. &quot; data-image-caption=&quot; Construction of the ice palace for the 2023 Saranac Lake Winter Carnival. Photo by Tom French. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2024/12/IcePalace2023-164-1536x1024-1.jpg?fit=540%2C360&amp;ssl=1&quot; /&gt; Through a fund at Adirondack Community Foundation, community members can apply for grants of $250 to $500
+Summary: The U.S. Fish and Wildlife Service today announced a proposal to list Tharp’s bluestar, a native wildflower found in southeastern New Mexico and West Texas, as an endangered species under the Endangered Species Act. Federal and state agencies, tribes, landowners, industry, the scientific community
 
-Waypoint’s Take: An outdoor reader in the Adirondacks can treat this as field context — pair the report with live conditions so you do not over-trust a single headline. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+Waypoint’s Take: Outside, this matters because it can change what you watch for: watch for sign, timing, and habitat context rather than chasing animals. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
-Read the original article at the publisher: https://www.adirondackexplorer.org/communities/grants-available-for-saranac-lake-winter-carnival-participation-2/</description>
-    <category>Regional News</category>
-    <category>Conservation</category>
-    <category>Hiking and Trails</category>
-    <category domain="geographic">Adirondacks</category>
-    <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>Ozone hole one of the largest in decades</title>
-    <link>https://phys.org/news/2026-11-ozone-hole-largest-decades.html</link>
-    <guid isPermaLink="true">https://phys.org/news/2026-11-ozone-hole-largest-decades.html</guid>
-    <pubDate>Fri, 27 Nov 2026 18:20:05 GMT</pubDate>
-    <source url="https://phys.org/">Phys.org</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Phys.org.
-
-Summary: In contrast to the 2025 seasonal ozone hole above Antarctica, which was the fifth smallest since 1992, this year&apos;s ozone hole ranks as one of the largest in 48 years, based on long-term atmospheric observations, including data from the Copernicus Sentinel-5P satellite. While this may sound alarming, it is important to remember that the size of the ozone hole varies naturally from year to year, and the long-term recovery of the ozone layer remains on track.
-
-Waypoint’s Take: An outdoor reader can treat this as field context — let phenology guide attention outdoors without forcing a schedule on the land. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://phys.org/news/2026-11-ozone-hole-largest-decades.html</description>
-    <category>Seasonal Nature</category>
+Read the original article at the publisher: https://www.fws.gov/press-release/2026-11/tharps-bluestar-proposed-endangered</description>
+    <category>Wildlife</category>
+    <category>Forests and Plants</category>
     <category domain="geographic">National</category>
-    <author>Phys.org</author>
+    <author>U.S. Fish and Wildlife Service</author>
   </item>
   <item>
     <title>NASA&apos;s Curiosity Mars Rover Collects Samples</title>
@@ -584,6 +605,60 @@ Read the original article at the publisher: https://www.fws.gov/story/2026-11/ne
     <author>U.S. Fish and Wildlife Service</author>
   </item>
   <item>
+    <title>Exploring a giant Mars canyon with a swarm of robots</title>
+    <link>https://earthsky.org/space/exploring-a-giant-mars-canyon-autonomous-robots-vamex/</link>
+    <guid isPermaLink="true">https://earthsky.org/space/exploring-a-giant-mars-canyon-autonomous-robots-vamex/</guid>
+    <pubDate>Sun, 29 Nov 2026 13:00:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: A swarm of autonomous robots could be exploring a giant Mars canyon, Valles Marineris, in the not-too-distant future. They could drive, walk and fly. The post Exploring a giant Mars canyon with a swarm of robots first appeared on EarthSky .
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://earthsky.org/space/exploring-a-giant-mars-canyon-autonomous-robots-vamex/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>See Venus in the daytime! Here are 3 helpful tips</title>
+    <link>https://earthsky.org/astronomy-essentials/how-to-see-venus-in-the-daytime/</link>
+    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/how-to-see-venus-in-the-daytime/</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: You can sometimes spot Venus in the daytime. It&apos;s easiest when — as now — the planet is in the morning sky. Here are 3 tips to help you spot it. The post See Venus in the daytime! Here are 3 helpful tips first appeared on EarthSky .
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://earthsky.org/astronomy-essentials/how-to-see-venus-in-the-daytime/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Sun news: Last night’s auroras</title>
+    <link>https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</link>
+    <guid isPermaLink="true">https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</guid>
+    <pubDate>Sun, 29 Nov 2026 11:24:58 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Sun news November 29, 2026: Fast solar wind struck Earth last night, creating beautiful auroras. And more is expected today, with auroras possibly extending as far south as Michigan and Maine. The post Sun news: Last night’s auroras first appeared on EarthSky .
+
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
     <title>Venus brightest before dawn this week</title>
     <link>https://earthsky.org/astronomy-essentials/venus-brightest-greatest-brilliancy-greatest-illuminated-extent-2/</link>
     <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/venus-brightest-greatest-brilliancy-greatest-illuminated-extent-2/</guid>
@@ -596,42 +671,6 @@ Summary: Check out Venus at its brightest in the morning sky this week. It&apos;
 Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
 Read the original article at the publisher: https://earthsky.org/astronomy-essentials/venus-brightest-greatest-brilliancy-greatest-illuminated-extent-2/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>Sun news: Hello, AR4584!</title>
-    <link>https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</link>
-    <guid isPermaLink="true">https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:24:58 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Sun news November 28, 2026: Meet sunspot region AR4584! It has just rounded the corner on the visible face of the sun, and it&apos;s blasting out C flares like crazy. The post Sun news: Hello, AR4584! first appeared on EarthSky .
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>Bellatrix is Orion’s 3rd-brightest star</title>
-    <link>https://earthsky.org/brightest-stars/bellatrix-3rd-brightest-star-in-orion/</link>
-    <guid isPermaLink="true">https://earthsky.org/brightest-stars/bellatrix-3rd-brightest-star-in-orion/</guid>
-    <pubDate>Fri, 27 Nov 2026 11:59:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Orion&apos;s shoulder star Bellatrix has a name that means &quot;female warrior.&quot; Bellatrix is one of the hottest stars you can see without optical aid. The post Bellatrix is Orion’s 3rd-brightest star first appeared on EarthSky .
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://earthsky.org/brightest-stars/bellatrix-3rd-brightest-star-in-orion/</description>
     <category>Astronomy and Night Sky</category>
     <category>Environmental Science</category>
     <category domain="geographic">Global</category>
@@ -695,55 +734,18 @@ Read the original article at the publisher: https://www.adirondackexplorer.org/e
     <author>Adirondack Explorer</author>
   </item>
   <item>
-    <title>The birth of conservation and the Christmas Bird Count</title>
-    <link>https://www.adirondackexplorer.org/environment/wildlife/the-birth-of-conservation-and-the-chrostmas-bird-count/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/environment/wildlife/the-birth-of-conservation-and-the-chrostmas-bird-count/</guid>
-    <pubDate>Fri, 27 Nov 2026 11:30:00 GMT</pubDate>
+    <title>Grants available for Saranac Lake Winter Carnival participation</title>
+    <link>https://www.adirondackexplorer.org/communities/grants-available-for-saranac-lake-winter-carnival-participation-2/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/grants-available-for-saranac-lake-winter-carnival-participation-2/</guid>
+    <pubDate>Fri, 27 Nov 2026 13:00:00 GMT</pubDate>
     <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
     <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
 
-Summary: A woman with feathers in her hat. Photo courtesy of the Library of Congress &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/11/Feather-master-pnp-cph-3b00000-3b08000-3b08900-3b08931u-e1794857079738.jpg?fit=780%2C762&amp;ssl=1&quot; /&gt; How a citizen project is growing each year to track bird populations.
+Summary: Construction of the ice palace for the 2023 Saranac Lake Winter Carnival. Photo by Tom French. &quot; data-image-caption=&quot; Construction of the ice palace for the 2023 Saranac Lake Winter Carnival. Photo by Tom French. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2024/12/IcePalace2023-164-1536x1024-1.jpg?fit=540%2C360&amp;ssl=1&quot; /&gt; Through a fund at Adirondack Community Foundation, community members can apply for grants of $250 to $500
 
-Waypoint’s Take: For someone heading outside in the Northeast, the useful question is observational: carry the reporting into patient birding — migration timing and cover matter more than a single sighting. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+Waypoint’s Take: An outdoor reader in the Adirondacks can treat this as field context — pair the report with live conditions so you do not over-trust a single headline. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
-Read the original article at the publisher: https://www.adirondackexplorer.org/environment/wildlife/the-birth-of-conservation-and-the-chrostmas-bird-count/</description>
-    <category>Birds</category>
-    <category>Conservation</category>
-    <category domain="geographic">Northeast</category>
-    <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>First tracks: Where to find early-season cross-country skiing</title>
-    <link>https://www.adirondackexplorer.org/recreation/snow-sports/first-tracks-where-to-find-early-season-cross-country-skiing/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/recreation/snow-sports/first-tracks-where-to-find-early-season-cross-country-skiing/</guid>
-    <pubDate>Thu, 26 Nov 2026 21:00:00 GMT</pubDate>
-    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
-
-Summary: Early skiing at Greenwood Park on Dec. 3, 2025. Photo courtesy of Jenn Woltjen. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/11/dc92d4c8-1f6c-45e7-9ada-be453607474f_2048x1536.webp?fit=780%2C585&amp;ssl=1&quot; /&gt; Experienced cross-country skier Jenn Woltjen offers suggestions for areas around the Adirondacks to begin the ski season
-
-Waypoint’s Take: For someone heading outside in the Adirondacks, the useful question is observational: use it as a planning note for footing, closures, and seasonal trail conditions. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.adirondackexplorer.org/recreation/snow-sports/first-tracks-where-to-find-early-season-cross-country-skiing/</description>
-    <category>Regional News</category>
-    <category>Conservation</category>
-    <category>Hiking and Trails</category>
-    <category domain="geographic">Adirondacks</category>
-    <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>Wild Lights, ice skating and other holiday activities in the Adirondacks</title>
-    <link>https://www.adirondackexplorer.org/events/wild-lights-ice-skating-and-other-holiday-activities-in-the-adirondacks/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/events/wild-lights-ice-skating-and-other-holiday-activities-in-the-adirondacks/</guid>
-    <pubDate>Thu, 26 Nov 2026 17:00:00 GMT</pubDate>
-    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
-
-Summary: Hopscotch Stickwork installation is illuminated by Wild Lights during the 2021-22 winter season. Photo courtesy of The Wild Center. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/11/WildLightsHopscotch-120421-006-1-scaled.jpg?fit=780%2C507&amp;ssl=1&quot; /&gt; Holiday events throughout the region this week include holiday markets, art exhibitions and Thanksgiving activities
-
-Waypoint’s Take: Outside in the Adirondacks, this matters because it can change what you watch for: weigh trail surface, water crossings, access, and recent weather before committing to a route. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.adirondackexplorer.org/events/wild-lights-ice-skating-and-other-holiday-activities-in-the-adirondacks/</description>
+Read the original article at the publisher: https://www.adirondackexplorer.org/communities/grants-available-for-saranac-lake-winter-carnival-participation-2/</description>
     <category>Regional News</category>
     <category>Conservation</category>
     <category>Hiking and Trails</category>
@@ -863,40 +865,20 @@ Read the original article at the publisher: https://phys.org/news/2026-11-barent
     <author>Phys.org</author>
   </item>
   <item>
-    <title>Fine particle pollution may weaken spring greening by clogging leaf pores</title>
-    <link>https://phys.org/news/2026-11-fine-particle-pollution-weaken-greening.html</link>
-    <guid isPermaLink="true">https://phys.org/news/2026-11-fine-particle-pollution-weaken-greening.html</guid>
-    <pubDate>Fri, 27 Nov 2026 18:20:10 GMT</pubDate>
+    <title>Ozone hole one of the largest in decades</title>
+    <link>https://phys.org/news/2026-11-ozone-hole-largest-decades.html</link>
+    <guid isPermaLink="true">https://phys.org/news/2026-11-ozone-hole-largest-decades.html</guid>
+    <pubDate>Fri, 27 Nov 2026 18:20:05 GMT</pubDate>
     <source url="https://phys.org/">Phys.org</source>
     <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Phys.org.
 
-Summary: Each spring, warmer temperatures can bring earlier leaf-out, while rising atmospheric carbon dioxide can stimulate plant growth, allowing land ecosystems to absorb more carbon. Yet a study published in Nature Plants on Nov. 27 finds that this climate-driven greening has an overlooked brake: fine particulate air pollution, or PM2.5.
+Summary: In contrast to the 2025 seasonal ozone hole above Antarctica, which was the fifth smallest since 1992, this year&apos;s ozone hole ranks as one of the largest in 48 years, based on long-term atmospheric observations, including data from the Copernicus Sentinel-5P satellite. While this may sound alarming, it is important to remember that the size of the ozone hole varies naturally from year to year, and the long-term recovery of the ozone layer remains on track.
 
-Waypoint’s Take: An outdoor reader can treat this as field context — read plant communities as living context, not background decoration. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+Waypoint’s Take: An outdoor reader can treat this as field context — let phenology guide attention outdoors without forcing a schedule on the land. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
-Read the original article at the publisher: https://phys.org/news/2026-11-fine-particle-pollution-weaken-greening.html</description>
-    <category>Climate</category>
-    <category>Forests and Plants</category>
+Read the original article at the publisher: https://phys.org/news/2026-11-ozone-hole-largest-decades.html</description>
+    <category>Seasonal Nature</category>
     <category domain="geographic">National</category>
-    <author>Phys.org</author>
-  </item>
-  <item>
-    <title>Q&amp;A: What matters most to homeowners facing flooding?</title>
-    <link>https://phys.org/news/2026-11-qa-homeowners.html</link>
-    <guid isPermaLink="true">https://phys.org/news/2026-11-qa-homeowners.html</guid>
-    <pubDate>Fri, 27 Nov 2026 16:20:15 GMT</pubDate>
-    <source url="https://phys.org/">Phys.org</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Phys.org.
-
-Summary: The annual amount of precipitation and the frequency of extreme events have increased in Pennsylvania in recent decades, and both are expected to continue increasing, leading to a higher flood risk. Most climate risk studies, however, reflect a limited understanding of how people interpret and act on flood risk.
-
-Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — compare the report with what streams and wetlands look like after recent weather. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://phys.org/news/2026-11-qa-homeowners.html</description>
-    <category>Climate</category>
-    <category>Rivers and Water</category>
-    <category domain="geographic">Northeast</category>
-    <category domain="geographic">Global</category>
     <author>Phys.org</author>
   </item>
   <item>
@@ -930,6 +912,24 @@ Summary: CSA (Canadian Space Agency) astronaut and Expedition 75 flight engineer
 Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
 Read the original article at the publisher: https://www.nasa.gov/image-detail/iss075e0253663/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
+  </item>
+  <item>
+    <title>NASA&apos;s CHAPEA Crew &quot;Returns&quot; to Earth</title>
+    <link>https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/</guid>
+    <pubDate>Mon, 02 Nov 2026 18:51:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: The four-member Crew Health and Performance Exploration Analog (CHAPEA) crew poses outside for the first time in more than a year following the end of their simulated Mars journey on Oct. 31, 2026.
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/</description>
     <category>Astronomy and Night Sky</category>
     <category>Nature Photography</category>
     <category domain="geographic">Global</category>
