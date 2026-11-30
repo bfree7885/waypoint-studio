@@ -5,7 +5,7 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:39:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:54:05 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-photography.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
@@ -550,24 +550,6 @@ Read the original article at the publisher: https://earthsky.org/astronomy-essen
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>Rocks under the lens: A simple microscope opens new possibilities for quantitative rock analysis</title>
-    <link>https://phys.org/news/2026-11-lens-simple-microscope-possibilities-quantitative.html</link>
-    <guid isPermaLink="true">https://phys.org/news/2026-11-lens-simple-microscope-possibilities-quantitative.html</guid>
-    <pubDate>Fri, 27 Nov 2026 23:20:10 GMT</pubDate>
-    <source url="https://phys.org/">Phys.org</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Phys.org.
-
-Summary: Rocks hold a wealth of information about Earth&apos;s history. The size, shape and orientation of the mineral grains that make them up can reveal how rocks formed, deformed and changed deep beneath the surface. However, collecting this information has traditionally required specialized equipment and time-consuming analysis.
-
-Waypoint’s Take: An outdoor reader can treat this as field context — look for outcrops, sediment, and drainage patterns that match the publisher’s context. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://phys.org/news/2026-11-lens-simple-microscope-possibilities-quantitative.html</description>
-    <category>Geology</category>
-    <category>Nature Photography</category>
-    <category domain="geographic">Global</category>
-    <author>Phys.org</author>
-  </item>
-  <item>
     <title>The Sun unleashed a monster storm. Earth may have made it worse</title>
     <link>https://www.sciencedaily.com/releases/2026/11/261111005905.htm</link>
     <guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/11/261111005905.htm</guid>
@@ -584,6 +566,24 @@ Read the original article at the publisher: https://www.sciencedaily.com/release
     <category>Astronomy and Night Sky</category>
     <category domain="geographic">Global</category>
     <author>ScienceDaily</author>
+  </item>
+  <item>
+    <title>Rocks under the lens: A simple microscope opens new possibilities for quantitative rock analysis</title>
+    <link>https://phys.org/news/2026-11-lens-simple-microscope-possibilities-quantitative.html</link>
+    <guid isPermaLink="true">https://phys.org/news/2026-11-lens-simple-microscope-possibilities-quantitative.html</guid>
+    <pubDate>Fri, 27 Nov 2026 23:20:10 GMT</pubDate>
+    <source url="https://phys.org/">Phys.org</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Phys.org.
+
+Summary: Rocks hold a wealth of information about Earth&apos;s history. The size, shape and orientation of the mineral grains that make them up can reveal how rocks formed, deformed and changed deep beneath the surface. However, collecting this information has traditionally required specialized equipment and time-consuming analysis.
+
+Waypoint’s Take: An outdoor reader can treat this as field context — look for outcrops, sediment, and drainage patterns that match the publisher’s context. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://phys.org/news/2026-11-lens-simple-microscope-possibilities-quantitative.html</description>
+    <category>Geology</category>
+    <category>Nature Photography</category>
+    <category domain="geographic">Global</category>
+    <author>Phys.org</author>
   </item>
   <item>
     <title>NASA&apos;s Hubble Marks Way for Roman Space Telescope</title>
