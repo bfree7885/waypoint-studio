@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "checkedAt": "2026-12-01T00:33:55.008Z",
+  "checkedAt": "2026-12-02T09:39:54.371Z",
   "status": "ok",
   "retainedPrevious": false,
   "feeds": [
@@ -11,7 +11,7 @@
       "itemCount": 25,
       "error": null,
       "warnings": [],
-      "ms": 205,
+      "ms": 145,
       "enabled": true
     },
     {
@@ -21,7 +21,7 @@
       "itemCount": 10,
       "error": null,
       "warnings": [],
-      "ms": 155,
+      "ms": 227,
       "enabled": true
     },
     {
@@ -61,7 +61,7 @@
       "itemCount": 25,
       "error": null,
       "warnings": [],
-      "ms": 135,
+      "ms": 60,
       "enabled": true
     },
     {
@@ -81,7 +81,7 @@
       "itemCount": 10,
       "error": null,
       "warnings": [],
-      "ms": 228,
+      "ms": 124,
       "enabled": true
     },
     {
@@ -131,7 +131,7 @@
       "itemCount": 10,
       "error": null,
       "warnings": [],
-      "ms": 94,
+      "ms": 318,
       "enabled": true
     },
     {
@@ -151,7 +151,7 @@
       "itemCount": 10,
       "error": null,
       "warnings": [],
-      "ms": 173,
+      "ms": 236,
       "enabled": true
     },
     {
@@ -181,7 +181,7 @@
       "itemCount": 20,
       "error": null,
       "warnings": [],
-      "ms": 118,
+      "ms": 256,
       "enabled": true
     },
     {
@@ -191,7 +191,7 @@
       "itemCount": 25,
       "error": null,
       "warnings": [],
-      "ms": 190,
+      "ms": 91,
       "enabled": true
     },
     {
@@ -211,7 +211,7 @@
       "itemCount": 25,
       "error": null,
       "warnings": [],
-      "ms": 267,
+      "ms": 270,
       "enabled": true
     },
     {
@@ -221,7 +221,7 @@
       "itemCount": 25,
       "error": null,
       "warnings": [],
-      "ms": 152,
+      "ms": 234,
       "enabled": true
     },
     {
@@ -231,7 +231,7 @@
       "itemCount": 2,
       "error": null,
       "warnings": [],
-      "ms": 342,
+      "ms": 190,
       "enabled": true
     },
     {
@@ -241,20 +241,20 @@
       "itemCount": 10,
       "error": null,
       "warnings": [],
-      "ms": 79,
+      "ms": 220,
       "enabled": true
     },
     {
       "id": "nws-burlington",
       "name": "NWS Burlington Area Headlines",
       "ok": true,
-      "itemCount": 1,
+      "itemCount": 2,
       "error": null,
       "warnings": [],
-      "ms": 220,
+      "ms": 251,
       "enabled": true
     }
   ],
   "articleCount": 120,
-  "staleAfter": "2026-12-01T12:33:55.008Z"
+  "staleAfter": "2026-12-02T21:39:54.371Z"
 }
