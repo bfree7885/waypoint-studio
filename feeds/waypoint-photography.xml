@@ -5,10 +5,28 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:02:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:54:26 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-photography.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
+  <item>
+    <title>Astronaut Installs IROSA</title>
+    <link>https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/</guid>
+    <pubDate>Thu, 03 Dec 2026 15:41:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: Astronaut Installs IROSA. In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW.
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
+  </item>
   <item>
     <title>Approach Above Africa</title>
     <link>https://www.nasa.gov/image-detail/iss075e0279522/</link>
@@ -64,6 +82,60 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/af
     <author>NASA</author>
   </item>
   <item>
+    <title>Sun news: Fast solar wind arrives, auroras possible tonight</title>
+    <link>https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</link>
+    <guid isPermaLink="true">https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</guid>
+    <pubDate>Fri, 04 Dec 2026 11:33:51 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Sun news December 4, 2026: Fast solar wind is arriving, and G1 storms could bring auroras tonight to the northern U.S. and beyond! The post Sun news: Fast solar wind arrives, auroras possible tonight first appeared on EarthSky .
+
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Orange Aldebaran is Taurus the Bull’s fiery eye</title>
+    <link>https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</link>
+    <guid isPermaLink="true">https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:15:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Aldebaran is an enormous star that marks one of the eyes of Taurus the Bull. It&apos;s best viewed in Northern Hemisphere winter and spring. The post Orange Aldebaran is Taurus the Bull’s fiery eye first appeared on EarthSky .
+
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>What are waterspouts and how do they form?</title>
+    <link>https://earthsky.org/earth/all-about-waterspouts/</link>
+    <guid isPermaLink="true">https://earthsky.org/earth/all-about-waterspouts/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:45:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Waterspouts are tornadoes over water. They are typically weaker than most tornadoes, but can cause serious damage. See more pics here. The post What are waterspouts and how do they form? first appeared on EarthSky .
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/earth/all-about-waterspouts/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
     <title>Landmark Gaia data release! New closest black hole to Earth, and much more</title>
     <link>https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/</link>
     <guid isPermaLink="true">https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/</guid>
@@ -76,24 +148,6 @@ Summary: The 1st principal data release from Gaia unveils billions of stars, new
 Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
 Read the original article at the publisher: https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>Sun news: Two M flares, auroras possible Friday night</title>
-    <link>https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</link>
-    <guid isPermaLink="true">https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</guid>
-    <pubDate>Thu, 03 Dec 2026 10:07:46 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Sun news December 3, 2026: A new region blasted out 2 M flares over the past day. Plus, fast solar wind could bring auroras Friday night. The post Sun news: Two M flares, auroras possible Friday night first appeared on EarthSky .
-
-Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</description>
     <category>Astronomy and Night Sky</category>
     <category>Environmental Science</category>
     <category domain="geographic">Global</category>
@@ -154,42 +208,6 @@ Read the original article at the publisher: https://earthsky.org/human-world/fcc
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>Open star clusters are loose groupings of stars</title>
-    <link>https://earthsky.org/astronomy-essentials/definition-examples-what-are-open-star-clusters/</link>
-    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/definition-examples-what-are-open-star-clusters/</guid>
-    <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Open star clusters are young, loosely bound gatherings of stars that may still be surrounded by the nebula - or space cloud - in which they were born. The post Open star clusters are loose groupings of stars first appeared on EarthSky .
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://earthsky.org/astronomy-essentials/definition-examples-what-are-open-star-clusters/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>December birthstone: turquoise, zircon or tanzanite</title>
-    <link>https://earthsky.org/human-world/december-birthstone-zircon-turquoise/</link>
-    <guid isPermaLink="true">https://earthsky.org/human-world/december-birthstone-zircon-turquoise/</guid>
-    <pubDate>Wed, 02 Dec 2026 09:01:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: December babies can choose between 3 gemstones: the exquisite blue-green turquoise, the dazzling zircon, or the magnificent blue-violet tanzanite. The post December birthstone: turquoise, zircon or tanzanite first appeared on EarthSky .
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://earthsky.org/human-world/december-birthstone-zircon-turquoise/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
     <title>Europa Clipper flies by Earth today en route to Jupiter!</title>
     <link>https://earthsky.org/space/europa-clipper-jupiters-icy-ocean-moon/</link>
     <guid isPermaLink="true">https://earthsky.org/space/europa-clipper-jupiters-icy-ocean-moon/</guid>
@@ -219,23 +237,6 @@ Summary: Visible planets and night sky guide: Tomorrow before dawn, the crescent
 Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
 Read the original article at the publisher: https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</description>
-    <category>Astronomy and Night Sky</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>See Mira the Wonderful in the evening sky now!</title>
-    <link>https://earthsky.org/brightest-stars/mira-quite-wonderful/</link>
-    <guid isPermaLink="true">https://earthsky.org/brightest-stars/mira-quite-wonderful/</guid>
-    <pubDate>Wed, 02 Dec 2026 10:05:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Catch elusive, wonderful Mira, a famous variable star in the constellation Cetus, at its maximum brightness in January 2027. The post See Mira the Wonderful in the evening sky now! first appeared on EarthSky .
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://earthsky.org/brightest-stars/mira-quite-wonderful/</description>
     <category>Astronomy and Night Sky</category>
     <category domain="geographic">Global</category>
     <author>EarthSky Communications</author>
@@ -420,24 +421,6 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/a-
     <author>NASA</author>
   </item>
   <item>
-    <title>The Sun unleashed a monster storm. Earth may have made it worse</title>
-    <link>https://www.sciencedaily.com/releases/2026/11/261111005905.htm</link>
-    <guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/11/261111005905.htm</guid>
-    <pubDate>Fri, 13 Nov 2026 09:49:36 GMT</pubDate>
-    <source url="https://www.sciencedaily.com/">ScienceDaily</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: ScienceDaily.
-
-Summary: The massive solar storm that illuminated skies worldwide in May 2024 has uncovered an unexpected twist: Earth&apos;s own atmosphere may have helped make the storm so powerful. Satellite measurements revealed that roughly 85% of the charged particles fueling the disturbance originated from Earth&apos;s upper atmosphere rather than the solar wind.
-
-Waypoint’s Take: For someone heading outside, the useful question is observational: use the report as a planning signal — precipitation, wind, and visibility change what is safe and worth noticing. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.sciencedaily.com/releases/2026/11/261111005905.htm</description>
-    <category>Weather</category>
-    <category>Astronomy and Night Sky</category>
-    <category domain="geographic">Global</category>
-    <author>ScienceDaily</author>
-  </item>
-  <item>
     <title>Midwestern City Lights</title>
     <link>https://www.nasa.gov/image-detail/iss075e0227352/</link>
     <guid isPermaLink="true">https://www.nasa.gov/image-detail/iss075e0227352/</guid>
@@ -546,22 +529,22 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/st
     <author>NASA</author>
   </item>
   <item>
-    <title>NASA&apos;s Neo Surveyor Sunshade</title>
-    <link>https://www.nasa.gov/image-detail/1-pia26715-bae-sunshade-inspection-2/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/1-pia26715-bae-sunshade-inspection-2/</guid>
-    <pubDate>Tue, 27 Oct 2026 18:02:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+    <title>The Sun unleashed a monster storm. Earth may have made it worse</title>
+    <link>https://www.sciencedaily.com/releases/2026/11/261111005905.htm</link>
+    <guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/11/261111005905.htm</guid>
+    <pubDate>Fri, 13 Nov 2026 09:49:36 GMT</pubDate>
+    <source url="https://www.sciencedaily.com/">ScienceDaily</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: ScienceDaily.
 
-Summary: The large sunshade of NASA’s Near-Earth Object Surveyor mission is inspected by a technician at BAE Systems Space &amp; Mission Systems in Boulder, Colorado, in late July.
+Summary: The massive solar storm that illuminated skies worldwide in May 2024 has uncovered an unexpected twist: Earth&apos;s own atmosphere may have helped make the storm so powerful. Satellite measurements revealed that roughly 85% of the charged particles fueling the disturbance originated from Earth&apos;s upper atmosphere rather than the solar wind.
 
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+Waypoint’s Take: For someone heading outside, the useful question is observational: use the report as a planning signal — precipitation, wind, and visibility change what is safe and worth noticing. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
-Read the original article at the publisher: https://www.nasa.gov/image-detail/1-pia26715-bae-sunshade-inspection-2/</description>
+Read the original article at the publisher: https://www.sciencedaily.com/releases/2026/11/261111005905.htm</description>
+    <category>Weather</category>
     <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
     <category domain="geographic">Global</category>
-    <author>NASA</author>
+    <author>ScienceDaily</author>
   </item>
   </channel>
 </rss>
