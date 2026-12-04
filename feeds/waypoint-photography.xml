@@ -5,10 +5,47 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:54:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:00:57 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-photography.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
+  <item>
+    <title>10 unusual sights captured by NOAA’s GOES-R satellites</title>
+    <link>https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</link>
+    <guid isPermaLink="true">https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</guid>
+    <pubDate>Fri, 04 Dec 2026 16:21:37 GMT</pubDate>
+    <source url="https://www.noaa.gov/">NOAA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NOAA.
+
+Summary: 10 unusual sights captured by NOAA’s GOES-R satellites GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 (Image credit: NOAA/CIRA) Download Image December 4, 2026 Satellites satellite images geostationary satellite (GOES) 0 Off
+
+Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</description>
+    <category>Astronomy and Night Sky</category>
+    <category domain="geographic">Northeast</category>
+    <category domain="geographic">National</category>
+    <category domain="geographic">Global</category>
+    <author>NOAA</author>
+  </item>
+  <item>
+    <title>Artemis III Crew Inspects Orion</title>
+    <link>https://www.nasa.gov/image-detail/afs-8-101-1331/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/afs-8-101-1331/</guid>
+    <pubDate>Fri, 04 Dec 2026 17:21:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/afs-8-101-1331/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
+  </item>
   <item>
     <title>Astronaut Installs IROSA</title>
     <link>https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/</link>
@@ -64,22 +101,22 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/55
     <author>NASA</author>
   </item>
   <item>
-    <title>Artemis III Astronaut Andre Douglas Visits VAB</title>
-    <link>https://www.nasa.gov/image-detail/afs-8-101-1328/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/afs-8-101-1328/</guid>
-    <pubDate>Fri, 27 Nov 2026 15:02:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+    <title>Can wooden satellites solve our space junk pollution problem?</title>
+    <link>https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</link>
+    <guid isPermaLink="true">https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:45:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
 
-Summary: NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.
+Summary: Could wooden satellites solve the space junk pollution issue? Scientists are testing wood at the ISS to see if it could replace aluminum in satellites. The post Can wooden satellites solve our space junk pollution problem? first appeared on EarthSky .
 
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
-Read the original article at the publisher: https://www.nasa.gov/image-detail/afs-8-101-1328/</description>
+Read the original article at the publisher: https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</description>
     <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
+    <category>Environmental Science</category>
     <category domain="geographic">Global</category>
-    <author>NASA</author>
+    <author>EarthSky Communications</author>
   </item>
   <item>
     <title>Sun news: Fast solar wind arrives, auroras possible tonight</title>
@@ -190,20 +227,19 @@ Read the original article at the publisher: https://earthsky.org/earth/what-is-a
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>FCC approves 1 million data centers in space. What does that mean for us and our planet?</title>
-    <link>https://earthsky.org/human-world/fcc-approves-one-million-data-centers-in-space/</link>
-    <guid isPermaLink="true">https://earthsky.org/human-world/fcc-approves-one-million-data-centers-in-space/</guid>
-    <pubDate>Wed, 02 Dec 2026 12:11:00 GMT</pubDate>
+    <title>Visible planets and December night sky guide</title>
+    <link>https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</link>
+    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:05:00 GMT</pubDate>
     <source url="https://earthsky.org/">EarthSky Communications</source>
     <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
 
-Summary: Astronomical organizations have responded with alarm after the FCC authorized SpaceX to deploy 1 million data centers in space. The post FCC approves 1 million data centers in space. What does that mean for us and our planet? first appeared on EarthSky .
+Summary: Visible planets and night sky guide: Before dawn tomorrow, look for the waning crescent moon near brilliant Venus. Plus, December meteor shower viewing tips. The post Visible planets and December night sky guide first appeared on EarthSky .
 
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
-Read the original article at the publisher: https://earthsky.org/human-world/fcc-approves-one-million-data-centers-in-space/</description>
+Read the original article at the publisher: https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</description>
     <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
     <category domain="geographic">Global</category>
     <author>EarthSky Communications</author>
   </item>
@@ -225,23 +261,6 @@ Read the original article at the publisher: https://earthsky.org/space/europa-cl
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>Visible planets and night sky guide for December</title>
-    <link>https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</link>
-    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</guid>
-    <pubDate>Thu, 03 Dec 2026 10:05:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Visible planets and night sky guide: Tomorrow before dawn, the crescent moon will shine near bright Venus. And watch a video here about upcoming meteor showers. The post Visible planets and night sky guide for December first appeared on EarthSky .
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</description>
-    <category>Astronomy and Night Sky</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
     <title>Hubble Studies Galaxy Similar to Milky Way</title>
     <link>https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/</link>
     <guid isPermaLink="true">https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/</guid>
@@ -255,6 +274,24 @@ Waypoint’s Take: An outdoor reader can treat this as field context — treat v
 
 Read the original article at the publisher: https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/</description>
     <category>Astronomy and Night Sky</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
+  </item>
+  <item>
+    <title>Artemis III Astronaut Andre Douglas Visits VAB</title>
+    <link>https://www.nasa.gov/image-detail/afs-8-101-1328/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/afs-8-101-1328/</guid>
+    <pubDate>Fri, 27 Nov 2026 15:02:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/afs-8-101-1328/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
     <category domain="geographic">Global</category>
     <author>NASA</author>
   </item>
@@ -403,24 +440,6 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/11
     <author>NASA</author>
   </item>
   <item>
-    <title>Outbursts from a Massive Star</title>
-    <link>https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/</guid>
-    <pubDate>Fri, 13 Nov 2026 16:41:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
-
-Summary: Outbursts from a Massive Star. Using Chandra, astronomers have discovered a previously hidden black hole or neutron star companion that is triggering repeated outbursts from a giant, unstable star.
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
-    <category domain="geographic">Global</category>
-    <author>NASA</author>
-  </item>
-  <item>
     <title>Midwestern City Lights</title>
     <link>https://www.nasa.gov/image-detail/iss075e0227352/</link>
     <guid isPermaLink="true">https://www.nasa.gov/image-detail/iss075e0227352/</guid>
@@ -436,6 +455,24 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/is
     <category>Astronomy and Night Sky</category>
     <category>Nature Photography</category>
     <category domain="geographic">National</category>
+    <author>NASA</author>
+  </item>
+  <item>
+    <title>Outbursts from a Massive Star</title>
+    <link>https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/</guid>
+    <pubDate>Fri, 13 Nov 2026 16:41:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: Outbursts from a Massive Star. Using Chandra, astronomers have discovered a previously hidden black hole or neutron star companion that is triggering repeated outbursts from a giant, unstable star.
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
+    <category domain="geographic">Global</category>
     <author>NASA</author>
   </item>
   <item>
@@ -505,24 +542,6 @@ Summary: The four-member Crew Health and Performance Exploration Analog (CHAPEA)
 Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
 Read the original article at the publisher: https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
-    <category domain="geographic">Global</category>
-    <author>NASA</author>
-  </item>
-  <item>
-    <title>Webb Sees Turbulent Star Nursery</title>
-    <link>https://www.nasa.gov/image-detail/stars-brewing-in-a-nebulous-cauldron/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/stars-brewing-in-a-nebulous-cauldron/</guid>
-    <pubDate>Wed, 28 Oct 2026 15:35:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
-
-Summary: In this Picture of the Month from the NASA/ESA James Webb Space Telescope, we visit a turbulent cauldron of star formation to see what is brewing inside dense clumps of gas.
-
-Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.nasa.gov/image-detail/stars-brewing-in-a-nebulous-cauldron/</description>
     <category>Astronomy and Night Sky</category>
     <category>Nature Photography</category>
     <category domain="geographic">Global</category>
