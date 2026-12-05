@@ -5,7 +5,7 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:00:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:59:47 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-science.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
@@ -48,25 +48,6 @@ Read the original article at the publisher: https://www.noaa.gov/news/10-unusual
     <author>NOAA</author>
   </item>
   <item>
-    <title>Audubon Upper Mississippi River Launches Adopt-a-Flyway Program to Enhance 700 acres of Migratory Bird Habitat in Minnesota</title>
-    <link>https://www.audubon.org/umr/news/audubon-upper-mississippi-river-launches-adopt-flyway-program-enhance-700-acres-of</link>
-    <guid isPermaLink="true">https://www.audubon.org/umr/news/audubon-upper-mississippi-river-launches-adopt-flyway-program-enhance-700-acres-of</guid>
-    <pubDate>Wed, 02 Dec 2026 21:00:00 GMT</pubDate>
-    <source url="https://www.audubon.org/">National Audubon Society</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
-
-Summary: Roseville, Minn. (Dec. 2, 2026) — Today, Audubon Upper Mississippi River officially launched its Adopt-a-Flyway program, partnering with private and public landowners across Minnesota to enhance...
-
-Waypoint’s Take: An outdoor reader can treat this as field context — look for habitat edges and stopover cues the story points toward, without assuming every bird will appear. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.audubon.org/umr/news/audubon-upper-mississippi-river-launches-adopt-flyway-program-enhance-700-acres-of</description>
-    <category>Birds</category>
-    <category>Wildlife</category>
-    <category>Rivers and Water</category>
-    <category domain="geographic">National</category>
-    <author>National Audubon Society</author>
-  </item>
-  <item>
     <title>Artemis III Crew Inspects Orion</title>
     <link>https://www.nasa.gov/image-detail/afs-8-101-1331/</link>
     <guid isPermaLink="true">https://www.nasa.gov/image-detail/afs-8-101-1331/</guid>
@@ -103,6 +84,25 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/gm
     <author>NASA</author>
   </item>
   <item>
+    <title>Congress Reforms the Permitting Process for Major Infrastructure</title>
+    <link>https://www.audubon.org/news/congress-reforms-permitting-process-major-infrastructure</link>
+    <guid isPermaLink="true">https://www.audubon.org/news/congress-reforms-permitting-process-major-infrastructure</guid>
+    <pubDate>Fri, 04 Dec 2026 22:51:16 GMT</pubDate>
+    <source url="https://www.audubon.org/">National Audubon Society</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
+
+Summary: The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), recently passed by Congress with bipartisan support, will significantly restructure federal permitting and environmental reviews of...
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: listen and watch for seasonal movement, calling, and habitat use on your usual walks. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.audubon.org/news/congress-reforms-permitting-process-major-infrastructure</description>
+    <category>Birds</category>
+    <category>Wildlife</category>
+    <category>Conservation</category>
+    <category domain="geographic">National</category>
+    <author>National Audubon Society</author>
+  </item>
+  <item>
     <title>A Big Comeback for Tiny Vireos—Plus Riparian “Magic” for Tricolored Blackbirds</title>
     <link>https://www.audubon.org/california/news/big-comeback-tiny-vireos-plus-riparian-magic-tricolored-blackbirds</link>
     <guid isPermaLink="true">https://www.audubon.org/california/news/big-comeback-tiny-vireos-plus-riparian-magic-tricolored-blackbirds</guid>
@@ -118,6 +118,25 @@ Read the original article at the publisher: https://www.audubon.org/california/n
     <category>Wildlife</category>
     <category>Rivers and Water</category>
     <category>Conservation</category>
+    <category domain="geographic">National</category>
+    <author>National Audubon Society</author>
+  </item>
+  <item>
+    <title>Audubon Upper Mississippi River Launches Adopt-a-Flyway Program to Enhance 700 acres of Migratory Bird Habitat in Minnesota</title>
+    <link>https://www.audubon.org/umr/news/audubon-upper-mississippi-river-launches-adopt-flyway-program-enhance-700-acres-of</link>
+    <guid isPermaLink="true">https://www.audubon.org/umr/news/audubon-upper-mississippi-river-launches-adopt-flyway-program-enhance-700-acres-of</guid>
+    <pubDate>Wed, 02 Dec 2026 21:00:00 GMT</pubDate>
+    <source url="https://www.audubon.org/">National Audubon Society</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
+
+Summary: Roseville, Minn. (Dec. 2, 2026) — Today, Audubon Upper Mississippi River officially launched its Adopt-a-Flyway program, partnering with private and public landowners across Minnesota to enhance...
+
+Waypoint’s Take: An outdoor reader can treat this as field context — look for habitat edges and stopover cues the story points toward, without assuming every bird will appear. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.audubon.org/umr/news/audubon-upper-mississippi-river-launches-adopt-flyway-program-enhance-700-acres-of</description>
+    <category>Birds</category>
+    <category>Wildlife</category>
+    <category>Rivers and Water</category>
     <category domain="geographic">National</category>
     <author>National Audubon Society</author>
   </item>
@@ -395,25 +414,6 @@ Read the original article at the publisher: https://www.audubon.org/california/n
     <author>National Audubon Society</author>
   </item>
   <item>
-    <title>CA Working Lands in 2026: One Million “Trike” Detections and $10 Million for BirdReturns</title>
-    <link>https://www.audubon.org/california/news/ca-working-lands-2026-one-million-trike-detections-and-10-million-birdreturns</link>
-    <guid isPermaLink="true">https://www.audubon.org/california/news/ca-working-lands-2026-one-million-trike-detections-and-10-million-birdreturns</guid>
-    <pubDate>Tue, 01 Dec 2026 00:59:15 GMT</pubDate>
-    <source url="https://www.audubon.org/">National Audubon Society</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
-
-Summary: Adventurous flocks of Tricolored Blackbirds spend much of the breeding season building nests next door to Central Valley dairies, and occasionally, vibrant yellow fields of mustard. In privately...
-
-Waypoint’s Take: For someone heading outside, the useful question is observational: carry the reporting into patient birding — migration timing and cover matter more than a single sighting. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.audubon.org/california/news/ca-working-lands-2026-one-million-trike-detections-and-10-million-birdreturns</description>
-    <category>Birds</category>
-    <category>Wildlife</category>
-    <category>Conservation</category>
-    <category domain="geographic">National</category>
-    <author>National Audubon Society</author>
-  </item>
-  <item>
     <title>$1.69 Million Award Advances Long-Term Effort to Restore Sunken Meadow Salt Marsh</title>
     <link>https://www.audubon.org/news/169-million-award-advances-long-term-effort-restore-sunken-meadow-salt-marsh</link>
     <guid isPermaLink="true">https://www.audubon.org/news/169-million-award-advances-long-term-effort-restore-sunken-meadow-salt-marsh</guid>
@@ -521,25 +521,6 @@ Read the original article at the publisher: https://www.adirondackexplorer.org/r
     <category>Hiking and Trails</category>
     <category domain="geographic">Adirondacks</category>
     <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>NOAA advances the future of fire detection</title>
-    <link>https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection</link>
-    <guid isPermaLink="true">https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection</guid>
-    <pubDate>Wed, 02 Dec 2026 21:20:29 GMT</pubDate>
-    <source url="https://www.noaa.gov/">NOAA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NOAA.
-
-Summary: NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the Norte Fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods.
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: compare forecast cues with what the sky, wind, and ground feel like before you commit to a route. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection</description>
-    <category>Weather</category>
-    <category>Climate</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">National</category>
-    <author>NOAA</author>
   </item>
   <item>
     <title>Service Seeks Comment on Proposed Actions to Address Invasive Rats in the Aleutian Islands</title>
@@ -735,6 +716,24 @@ Summary: NASA’s James Webb Space Telescope reveals the hot dust that makes up 
 Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
 Read the original article at the publisher: https://www.nasa.gov/image-detail/cas-a-webb-miri/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
+  </item>
+  <item>
+    <title>Studying Cancer Cells in Microgravity</title>
+    <link>https://www.nasa.gov/image-detail/jsc2026e426880/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/jsc2026e426880/</guid>
+    <pubDate>Mon, 23 Nov 2026 17:29:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: Studying Cancer Cells in Microgravity. The Encapsulate-1 investigation studies patient-derived tumor samples aboard the International Space Station to better understand how cancer cells move and interact in microgravity.
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/jsc2026e426880/</description>
     <category>Astronomy and Night Sky</category>
     <category>Nature Photography</category>
     <category domain="geographic">Global</category>
