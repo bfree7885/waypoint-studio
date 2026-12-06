@@ -5,7 +5,7 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:40:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:36:54 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-articles.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
@@ -27,43 +27,6 @@ Read the original article at the publisher: https://www.fws.gov/press-release/20
     <category>Conservation</category>
     <category domain="geographic">National</category>
     <author>U.S. Fish and Wildlife Service</author>
-  </item>
-  <item>
-    <title>10 unusual sights captured by NOAA’s GOES-R satellites</title>
-    <link>https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</link>
-    <guid isPermaLink="true">https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</guid>
-    <pubDate>Fri, 04 Dec 2026 16:21:37 GMT</pubDate>
-    <source url="https://www.noaa.gov/">NOAA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NOAA.
-
-Summary: 10 unusual sights captured by NOAA’s GOES-R satellites GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 (Image credit: NOAA/CIRA) Download Image December 4, 2026 Satellites satellite images geostationary satellite (GOES) 0 Off
-
-Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</description>
-    <category>Astronomy and Night Sky</category>
-    <category domain="geographic">Northeast</category>
-    <category domain="geographic">National</category>
-    <category domain="geographic">Global</category>
-    <author>NOAA</author>
-  </item>
-  <item>
-    <title>Artemis III Crew Inspects Orion</title>
-    <link>https://www.nasa.gov/image-detail/afs-8-101-1331/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/afs-8-101-1331/</guid>
-    <pubDate>Fri, 04 Dec 2026 17:21:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
-
-Summary: The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.nasa.gov/image-detail/afs-8-101-1331/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
-    <category domain="geographic">Global</category>
-    <author>NASA</author>
   </item>
   <item>
     <title>Congress Reforms the Permitting Process for Major Infrastructure</title>
@@ -121,6 +84,43 @@ Read the original article at the publisher: https://www.audubon.org/umr/news/aud
     <category>Rivers and Water</category>
     <category domain="geographic">National</category>
     <author>National Audubon Society</author>
+  </item>
+  <item>
+    <title>Artemis III Crew Inspects Orion</title>
+    <link>https://www.nasa.gov/image-detail/afs-8-101-1331/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/afs-8-101-1331/</guid>
+    <pubDate>Fri, 04 Dec 2026 17:21:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/afs-8-101-1331/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
+  </item>
+  <item>
+    <title>10 unusual sights captured by NOAA’s GOES-R satellites</title>
+    <link>https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</link>
+    <guid isPermaLink="true">https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</guid>
+    <pubDate>Fri, 04 Dec 2026 16:21:37 GMT</pubDate>
+    <source url="https://www.noaa.gov/">NOAA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NOAA.
+
+Summary: 10 unusual sights captured by NOAA’s GOES-R satellites GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 (Image credit: NOAA/CIRA) Download Image December 4, 2026 Satellites satellite images geostationary satellite (GOES) 0 Off
+
+Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</description>
+    <category>Astronomy and Night Sky</category>
+    <category domain="geographic">Northeast</category>
+    <category domain="geographic">National</category>
+    <category domain="geographic">Global</category>
+    <author>NOAA</author>
   </item>
   <item>
     <title>Astronaut Installs IROSA</title>
@@ -196,54 +196,72 @@ Read the original article at the publisher: https://www.fws.gov/story/2026-11/po
     <author>U.S. Fish and Wildlife Service</author>
   </item>
   <item>
-    <title>Can wooden satellites solve our space junk pollution problem?</title>
-    <link>https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</link>
-    <guid isPermaLink="true">https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</guid>
-    <pubDate>Fri, 04 Dec 2026 12:45:00 GMT</pubDate>
+    <title>China collects asteroid sample from 2016 HO3 Kamo’oalewa</title>
+    <link>https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/</link>
+    <guid isPermaLink="true">https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/</guid>
+    <pubDate>Sun, 06 Dec 2026 13:01:00 GMT</pubDate>
     <source url="https://earthsky.org/">EarthSky Communications</source>
     <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
 
-Summary: Could wooden satellites solve the space junk pollution issue? Scientists are testing wood at the ISS to see if it could replace aluminum in satellites. The post Can wooden satellites solve our space junk pollution problem? first appeared on EarthSky .
+Summary: China has become the 3rd nation on Earth to collect an asteroid sample. On December 5, 2026, its Tianwen-2 probe sampled the surface of asteroid Kamo?oalewa. The post China collects asteroid sample from 2016 HO3 Kamo’oalewa first appeared on EarthSky .
 
-Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
-Read the original article at the publisher: https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</description>
+Read the original article at the publisher: https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/</description>
     <category>Astronomy and Night Sky</category>
     <category>Environmental Science</category>
     <category domain="geographic">Global</category>
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>Orange Aldebaran is Taurus the Bull’s fiery eye</title>
-    <link>https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</link>
-    <guid isPermaLink="true">https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</guid>
-    <pubDate>Fri, 04 Dec 2026 10:15:00 GMT</pubDate>
+    <title>What are these weird rows of boulders on Mars?</title>
+    <link>https://earthsky.org/space/mysterious-rows-of-boulders-on-mars-mro-geology/</link>
+    <guid isPermaLink="true">https://earthsky.org/space/mysterious-rows-of-boulders-on-mars-mro-geology/</guid>
+    <pubDate>Sun, 06 Dec 2026 12:24:00 GMT</pubDate>
     <source url="https://earthsky.org/">EarthSky Communications</source>
     <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
 
-Summary: Aldebaran is an enormous star that marks one of the eyes of Taurus the Bull. It&apos;s best viewed in Northern Hemisphere winter and spring. The post Orange Aldebaran is Taurus the Bull’s fiery eye first appeared on EarthSky .
-
-Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>What are waterspouts and how do they form?</title>
-    <link>https://earthsky.org/earth/all-about-waterspouts/</link>
-    <guid isPermaLink="true">https://earthsky.org/earth/all-about-waterspouts/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:45:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Waterspouts are tornadoes over water. They are typically weaker than most tornadoes, but can cause serious damage. See more pics here. The post What are waterspouts and how do they form? first appeared on EarthSky .
+Summary: In 2024, NASA&apos;s Mars Reconnaissance Orbiter discovered mysterious rows of boulders on Mars resembling a Zen garden. How did they form? The post What are these weird rows of boulders on Mars? first appeared on EarthSky .
 
 Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
-Read the original article at the publisher: https://earthsky.org/earth/all-about-waterspouts/</description>
+Read the original article at the publisher: https://earthsky.org/space/mysterious-rows-of-boulders-on-mars-mro-geology/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Sun news: The sun’s record-breaking radio shout</title>
+    <link>https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</link>
+    <guid isPermaLink="true">https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</guid>
+    <pubDate>Sun, 06 Dec 2026 11:18:55 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Sun news December 6, 2026: 20 years ago today, a quiet sun let out a record radio burst that jammed GPS across half the planet. Here&apos;s what happened. The post Sun news: The sun’s record-breaking radio shout first appeared on EarthSky .
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Thinking of buying a telescope? Read these tips 1st</title>
+    <link>https://earthsky.org/astronomy-essentials/how-to-choose-1st-telescope-binoculars/</link>
+    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/how-to-choose-1st-telescope-binoculars/</guid>
+    <pubDate>Sun, 06 Dec 2026 11:00:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Are you thinking of buying a telescope? Here&apos;s how to know if you&apos;re ready, with tips on what 1st-time buyers should look for. The post Thinking of buying a telescope? Read these tips 1st first appeared on EarthSky .
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/astronomy-essentials/how-to-choose-1st-telescope-binoculars/</description>
     <category>Astronomy and Night Sky</category>
     <category>Environmental Science</category>
     <category domain="geographic">Global</category>
@@ -306,32 +324,14 @@ Read the original article at the publisher: https://www.audubon.org/california/n
     <author>National Audubon Society</author>
   </item>
   <item>
-    <title>As El Nino menaces, NOAA debuts ocean forecast for northeast Pacific</title>
-    <link>https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-pacific-ext</link>
-    <guid isPermaLink="true">https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-pacific-ext</guid>
-    <pubDate>Fri, 04 Dec 2026 15:39:00 GMT</pubDate>
-    <source url="https://www.noaa.gov/">NOAA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NOAA.
-
-Summary: As El Nino menaces, NOAA debuts ocean forecast for northeast Pacific Marine heatwaves can drive up strandings of sea lions by disrupting their prey, increasing harmful algal blooms, and driving up strandings and mortality. (Image credit: NOAA Monterey Bay National Marine Sanctuary) Download Image December 4, 2026 Research Ocean &amp; Coasts El Nino, La Nina, ENSO Pacific Ocean forecasts 0 Off
-
-Waypoint’s Take: Outside in the Northeast, this matters because it can change what you watch for: compare forecast cues with what the sky, wind, and ground feel like before you commit to a route. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-pacific-ext</description>
-    <category>Weather</category>
-    <category domain="geographic">Northeast</category>
-    <category domain="geographic">National</category>
-    <author>NOAA</author>
-  </item>
-  <item>
     <title>Visible planets and December night sky guide</title>
     <link>https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</link>
     <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:05:00 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 09:05:00 GMT</pubDate>
     <source url="https://earthsky.org/">EarthSky Communications</source>
     <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
 
-Summary: Visible planets and night sky guide: Before dawn, look for Mercury, Venus, Mars and Jupiter. And get ready for the Geminid meteors - see video tips here! The post Visible planets and December night sky guide first appeared on EarthSky .
+Summary: Visible planets and night sky guide: Tomorrow before sunrise, the thin crescent moon gleams near Mercury at the horizon. Venus shines above. The post Visible planets and December night sky guide first appeared on EarthSky .
 
 Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
@@ -339,24 +339,6 @@ Read the original article at the publisher: https://earthsky.org/astronomy-essen
     <category>Astronomy and Night Sky</category>
     <category domain="geographic">Global</category>
     <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>$1.69 Million Award Advances Long-Term Effort to Restore Sunken Meadow Salt Marsh</title>
-    <link>https://www.audubon.org/news/169-million-award-advances-long-term-effort-restore-sunken-meadow-salt-marsh</link>
-    <guid isPermaLink="true">https://www.audubon.org/news/169-million-award-advances-long-term-effort-restore-sunken-meadow-salt-marsh</guid>
-    <pubDate>Fri, 04 Dec 2026 18:19:09 GMT</pubDate>
-    <source url="https://www.audubon.org/">National Audubon Society</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
-
-Summary: KINGS PARK, N.Y. – The National Audubon Society has been awarded $1,690,172 through New York State&apos;s Water Quality Improvement Project (WQIP) grant program to support the final planned phase of the...
-
-Waypoint’s Take: Outside in the Northeast, this matters because it can change what you watch for: listen and watch for seasonal movement, calling, and habitat use on your usual walks. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.audubon.org/news/169-million-award-advances-long-term-effort-restore-sunken-meadow-salt-marsh</description>
-    <category>Birds</category>
-    <category>Rivers and Water</category>
-    <category domain="geographic">Northeast</category>
-    <author>National Audubon Society</author>
   </item>
   <item>
     <title>Vote Yes on Question 6 to Protect Massachusetts’ Outdoors</title>
@@ -376,6 +358,63 @@ Read the original article at the publisher: https://www.outdoors.org/resources/a
     <category>Seasonal Nature</category>
     <category domain="geographic">Northeast</category>
     <author>Appalachian Mountain Club</author>
+  </item>
+  <item>
+    <title>19th century Moriah: Layoffs at the mines</title>
+    <link>https://www.adirondackexplorer.org/communities/history/19th-century-moriah-layoffs-at-the-mines/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/history/19th-century-moriah-layoffs-at-the-mines/</guid>
+    <pubDate>Sun, 06 Dec 2026 17:00:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: Miners work in Moriah. Photo courtesy of Adirondack History Museum. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2025/09/moriahminers-edited.jpg?fit=780%2C609&amp;ssl=1&quot; /&gt; In the late 1880s, in Moriah, nearly 100 single workers were laid off, with the goal to retain married men as employees
+
+Waypoint’s Take: Outside in the Adirondacks, this matters because it can change what you watch for: weigh trail surface, water crossings, access, and recent weather before committing to a route. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/communities/history/19th-century-moriah-layoffs-at-the-mines/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Adirondacks</category>
+    <author>Adirondack Explorer</author>
+  </item>
+  <item>
+    <title>Latest news headlines</title>
+    <link>https://www.adirondackexplorer.org/adirondacks-almanack/latest-news-headlines-185/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/adirondacks-almanack/latest-news-headlines-185/</guid>
+    <pubDate>Sun, 06 Dec 2026 13:00:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: Available feed details are too limited to form a reliable summary. Open the original article for the publisher’s full reporting.
+
+Waypoint’s Take: No Waypoint analysis is available — the feed provided too little context to ground a field take.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/adirondacks-almanack/latest-news-headlines-185/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Adirondacks</category>
+    <author>Adirondack Explorer</author>
+  </item>
+  <item>
+    <title>Food insecurity on the rise in the North Country</title>
+    <link>https://www.adirondackexplorer.org/communities/government/food-insecurity-on-the-rise-in-the-north-country/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/government/food-insecurity-on-the-rise-in-the-north-country/</guid>
+    <pubDate>Sun, 06 Dec 2026 11:30:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: Volunteers at the Lake Placid Thrive and Thrift food pantry distributing Thanksgiving meals. Photo provided by Jim Koenig &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/12/Thrive-and-Thrift-2.jpg?fit=780%2C585&amp;ssl=1&quot; /&gt; Local organizations report generosity, even as SNAP changes strain local governments and families.
+
+Waypoint’s Take: For someone heading outside in the Adirondacks, the useful question is observational: use it as a planning note for footing, closures, and seasonal trail conditions. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/communities/government/food-insecurity-on-the-rise-in-the-north-country/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Adirondacks</category>
+    <author>Adirondack Explorer</author>
   </item>
   <item>
     <title>Registration open for third annual Adirondack Winter Pride Weekend</title>
@@ -409,25 +448,6 @@ Summary: Amanda Zullo and Kevin Litchfield make their pitch for Happy Hermit Tea
 Waypoint’s Take: For someone heading outside in the Adirondacks, the useful question is observational: use it as a planning note for footing, closures, and seasonal trail conditions. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
 Read the original article at the publisher: https://www.adirondackexplorer.org/communities/adirondackers-people/pitching-the-future-of-tech-in-the-adirondacks/</description>
-    <category>Regional News</category>
-    <category>Conservation</category>
-    <category>Hiking and Trails</category>
-    <category domain="geographic">Adirondacks</category>
-    <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>Adirondack Stories: Gene Tunney</title>
-    <link>https://www.adirondackexplorer.org/communities/history/adirondack-stories-gene-tunney/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/history/adirondack-stories-gene-tunney/</guid>
-    <pubDate>Fri, 04 Dec 2026 13:00:00 GMT</pubDate>
-    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
-
-Summary: Adirondack Stories: Gene Tunney. World champion boxer Gene Tunney trained in Speculator in the 1920s and 30s, enjoying the natural surroundings of the area
-
-Waypoint’s Take: For someone heading outside in the Adirondacks, the useful question is observational: use it as a planning note for footing, closures, and seasonal trail conditions. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.adirondackexplorer.org/communities/history/adirondack-stories-gene-tunney/</description>
     <category>Regional News</category>
     <category>Conservation</category>
     <category>Hiking and Trails</category>
@@ -598,22 +618,58 @@ Read the original article at the publisher: https://www.fws.gov/story/2026-11/in
     <author>U.S. Fish and Wildlife Service</author>
   </item>
   <item>
-    <title>Growing a bird-friendly Tucson</title>
-    <link>https://www.audubon.org/news/growing-bird-friendly-tucson</link>
-    <guid isPermaLink="true">https://www.audubon.org/news/growing-bird-friendly-tucson</guid>
-    <pubDate>Fri, 04 Dec 2026 18:40:00 GMT</pubDate>
-    <source url="https://www.audubon.org/">National Audubon Society</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
+    <title>Can wooden satellites solve our space junk pollution problem?</title>
+    <link>https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</link>
+    <guid isPermaLink="true">https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:45:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
 
-Summary: While developed communities account for only about three percent of U.S. land area, they punch above their weight in providing habitat for migrating birds: nearly half of spring and fall migratory...
+Summary: Could wooden satellites solve the space junk pollution issue? Scientists are testing wood at the ISS to see if it could replace aluminum in satellites. The post Can wooden satellites solve our space junk pollution problem? first appeared on EarthSky .
 
-Waypoint’s Take: Outside, this matters because it can change what you watch for: listen and watch for seasonal movement, calling, and habitat use on your usual walks. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
-Read the original article at the publisher: https://www.audubon.org/news/growing-bird-friendly-tucson</description>
-    <category>Birds</category>
-    <category>Wildlife</category>
-    <category domain="geographic">National</category>
-    <author>National Audubon Society</author>
+Read the original article at the publisher: https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Orange Aldebaran is Taurus the Bull’s fiery eye</title>
+    <link>https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</link>
+    <guid isPermaLink="true">https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:15:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Aldebaran is an enormous star that marks one of the eyes of Taurus the Bull. It&apos;s best viewed in Northern Hemisphere winter and spring. The post Orange Aldebaran is Taurus the Bull’s fiery eye first appeared on EarthSky .
+
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>What are waterspouts and how do they form?</title>
+    <link>https://earthsky.org/earth/all-about-waterspouts/</link>
+    <guid isPermaLink="true">https://earthsky.org/earth/all-about-waterspouts/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:45:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Waterspouts are tornadoes over water. They are typically weaker than most tornadoes, but can cause serious damage. See more pics here. The post What are waterspouts and how do they form? first appeared on EarthSky .
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/earth/all-about-waterspouts/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
   </item>
   <item>
     <title>Landmark Gaia data release! New closest black hole to Earth, and much more</title>
@@ -628,42 +684,6 @@ Summary: The 1st principal data release from Gaia unveils billions of stars, new
 Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
 Read the original article at the publisher: https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>Andromeda Galaxy: Find it by star-hopping from Pegasus</title>
-    <link>https://earthsky.org/tonight/star-hop-from-great-square-of-pegasus-to-andromeda-galaxy/</link>
-    <guid isPermaLink="true">https://earthsky.org/tonight/star-hop-from-great-square-of-pegasus-to-andromeda-galaxy/</guid>
-    <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: The 4 stars of the Great Square of Pegasus are easy to find, and they can help you locate the Andromeda Galaxy. Are you ready? Let&apos;s star-hop! The post Andromeda Galaxy: Find it by star-hopping from Pegasus first appeared on EarthSky .
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://earthsky.org/tonight/star-hop-from-great-square-of-pegasus-to-andromeda-galaxy/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>Have you ever seen a white rainbow? That’s a fogbow!</title>
-    <link>https://earthsky.org/earth/what-is-a-fogbow/</link>
-    <guid isPermaLink="true">https://earthsky.org/earth/what-is-a-fogbow/</guid>
-    <pubDate>Thu, 03 Dec 2026 09:30:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Have you ever seen a rainbow but without any color? That&apos;s a fogbow, also called a white rainbow or ghost rainbow. Here&apos;s how they form. The post Have you ever seen a white rainbow? That’s a fogbow! first appeared on EarthSky .
-
-Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://earthsky.org/earth/what-is-a-fogbow/</description>
     <category>Astronomy and Night Sky</category>
     <category>Environmental Science</category>
     <category domain="geographic">Global</category>
@@ -850,21 +870,22 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/11
     <author>NASA</author>
   </item>
   <item>
-    <title>Europa Clipper flies by Earth today en route to Jupiter!</title>
-    <link>https://earthsky.org/space/europa-clipper-jupiters-icy-ocean-moon/</link>
-    <guid isPermaLink="true">https://earthsky.org/space/europa-clipper-jupiters-icy-ocean-moon/</guid>
-    <pubDate>Thu, 03 Dec 2026 11:03:04 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+    <title>As El Nino menaces, NOAA debuts ocean forecast for northeast Pacific</title>
+    <link>https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-pacific-ext</link>
+    <guid isPermaLink="true">https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-pacific-ext</guid>
+    <pubDate>Fri, 04 Dec 2026 15:39:00 GMT</pubDate>
+    <source url="https://www.noaa.gov/">NOAA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NOAA.
 
-Summary: Europa Clipper will perform a flyby of Earth today to get a gravity boost on its way to Jupiter. It will explore the icy ocean moon Europa, starting in 2030. The post Europa Clipper flies by Earth today en route to Jupiter! first appeared on EarthSky .
+Summary: As El Nino menaces, NOAA debuts ocean forecast for northeast Pacific Marine heatwaves can drive up strandings of sea lions by disrupting their prey, increasing harmful algal blooms, and driving up strandings and mortality. (Image credit: NOAA Monterey Bay National Marine Sanctuary) Download Image December 4, 2026 Research Ocean &amp; Coasts El Nino, La Nina, ENSO Pacific Ocean forecasts 0 Off
 
-Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+Waypoint’s Take: Outside in the Northeast, this matters because it can change what you watch for: compare forecast cues with what the sky, wind, and ground feel like before you commit to a route. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
-Read the original article at the publisher: https://earthsky.org/space/europa-clipper-jupiters-icy-ocean-moon/</description>
-    <category>Astronomy and Night Sky</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
+Read the original article at the publisher: https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-pacific-ext</description>
+    <category>Weather</category>
+    <category domain="geographic">Northeast</category>
+    <category domain="geographic">National</category>
+    <author>NOAA</author>
   </item>
   <item>
     <title>NOAA advances the future of fire detection</title>
@@ -903,24 +924,6 @@ Read the original article at the publisher: https://www.noaa.gov/news/test-noaa-
     <category>Environmental Science</category>
     <category domain="geographic">National</category>
     <author>NOAA</author>
-  </item>
-  <item>
-    <title>A Wonderful Year for Warblers, Wood Thrush, and Woodlands!</title>
-    <link>https://www.audubon.org/connecticut/news/wonderful-year-warblers-wood-thrush-and-woodlands</link>
-    <guid isPermaLink="true">https://www.audubon.org/connecticut/news/wonderful-year-warblers-wood-thrush-and-woodlands</guid>
-    <pubDate>Fri, 04 Dec 2026 20:03:25 GMT</pubDate>
-    <source url="https://www.audubon.org/">National Audubon Society</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
-
-Summary: 2026 was a year of remarkable growth for the Bent of the River Audubon Center, in no small part thanks to our incredible community! Volunteers, staff, partners, and supporters of all kinds are a...
-
-Waypoint’s Take: An outdoor reader can treat this as field context — look for habitat edges and stopover cues the story points toward, without assuming every bird will appear. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.audubon.org/connecticut/news/wonderful-year-warblers-wood-thrush-and-woodlands</description>
-    <category>Birds</category>
-    <category>Rivers and Water</category>
-    <category domain="geographic">National</category>
-    <author>National Audubon Society</author>
   </item>
   </channel>
 </rss>
