@@ -5,7 +5,7 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:36:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:58:23 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-science.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
@@ -27,25 +27,6 @@ Read the original article at the publisher: https://www.fws.gov/press-release/20
     <category>Conservation</category>
     <category domain="geographic">National</category>
     <author>U.S. Fish and Wildlife Service</author>
-  </item>
-  <item>
-    <title>Congress Reforms the Permitting Process for Major Infrastructure</title>
-    <link>https://www.audubon.org/news/congress-reforms-permitting-process-major-infrastructure</link>
-    <guid isPermaLink="true">https://www.audubon.org/news/congress-reforms-permitting-process-major-infrastructure</guid>
-    <pubDate>Fri, 04 Dec 2026 22:51:16 GMT</pubDate>
-    <source url="https://www.audubon.org/">National Audubon Society</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
-
-Summary: The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), recently passed by Congress with bipartisan support, will significantly restructure federal permitting and environmental reviews of...
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: listen and watch for seasonal movement, calling, and habitat use on your usual walks. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.audubon.org/news/congress-reforms-permitting-process-major-infrastructure</description>
-    <category>Birds</category>
-    <category>Wildlife</category>
-    <category>Conservation</category>
-    <category domain="geographic">National</category>
-    <author>National Audubon Society</author>
   </item>
   <item>
     <title>A Big Comeback for Tiny Vireos—Plus Riparian “Magic” for Tricolored Blackbirds</title>
@@ -284,6 +265,25 @@ Read the original article at the publisher: https://www.fws.gov/story/2026-11/pr
     <category>Rivers and Water</category>
     <category domain="geographic">National</category>
     <author>U.S. Fish and Wildlife Service</author>
+  </item>
+  <item>
+    <title>Congress Reforms the Permitting Process for Major Infrastructure</title>
+    <link>https://www.audubon.org/news/congress-reforms-permitting-process-major-infrastructure</link>
+    <guid isPermaLink="true">https://www.audubon.org/news/congress-reforms-permitting-process-major-infrastructure</guid>
+    <pubDate>Fri, 04 Dec 2026 22:51:16 GMT</pubDate>
+    <source url="https://www.audubon.org/">National Audubon Society</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
+
+Summary: The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), recently passed by Congress with bipartisan support, will significantly restructure federal permitting and environmental reviews of...
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: listen and watch for seasonal movement, calling, and habitat use on your usual walks. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.audubon.org/news/congress-reforms-permitting-process-major-infrastructure</description>
+    <category>Birds</category>
+    <category>Wildlife</category>
+    <category>Conservation</category>
+    <category domain="geographic">National</category>
+    <author>National Audubon Society</author>
   </item>
   <item>
     <title>County Coordinators Protect Eagles and the Places They Need</title>
