@@ -1,9 +1,15 @@
 #!/usr/bin/env node
 /**
  * Public portfolio reconciliation helpers.
- * - Slim nav-registry to the five active efforts
- * - Embed nav-registry into wds-app-nav-config.js
- * - Replace discontinued public HTML with silent redirects
+ *
+ * design-system/ecosystem/nav-registry.json is the source of truth.
+ * The "nav" command only embeds that file into wds-app-nav-config.js.
+ * It does not rewrite studioPrimaryNav, app entries, or publicAppIds.
+ * Portfolio, the dedicated Shed Hunting host, and the other current
+ * primary items must already be in the registry or the command fails.
+ *
+ * The "redirects" command still replaces discontinued public HTML with
+ * silent redirects. It does not touch portfolio/.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -60,69 +66,47 @@ const DISCONTINUED_TREES = [
   "apps/cyber"
 ];
 
+const PRIMARY_CONTRACT = [
+  { id: "portfolio", label: "Portfolio", href: "/portfolio/" },
+  { id: "dashboard", label: "Dashboard", href: "/apps/dashboard/" },
+  { id: "sheds", label: "Shed Hunting", href: "https://shedhunting.org/" },
+  { id: "deck", label: "Deck", href: "/side-trails/waypoint-deck/" },
+  { id: "articles", label: "Articles", href: "/articles/" },
+  { id: "support", label: "Support", href: "/support.html" },
+  { id: "about", label: "About", href: "/about.html" }
+];
+
+function assertNavContract(nav) {
+  const primary = nav.studioPrimaryNav || [];
+  const labels = primary.map((item) => item.label);
+  const expected = PRIMARY_CONTRACT.map((item) => item.label);
+  if (labels.join("|") !== expected.join("|")) {
+    throw new Error("studioPrimaryNav is not the current public contract: " + labels.join("|"));
+  }
+  for (const required of PRIMARY_CONTRACT) {
+    const item = primary.find((entry) => entry.id === required.id);
+    if (!item || item.href !== required.href) {
+      throw new Error("Primary nav item drifted: " + required.id);
+    }
+  }
+  if (primary.some((item) => item.id === "scenes" || item.label === "Scenes")) {
+    throw new Error("Scenes must stay out of primary navigation");
+  }
+  const labelsField = (nav.architectureNavLabels || []).join("|");
+  if (labelsField !== expected.join("|")) {
+    throw new Error("architectureNavLabels drifted from studioPrimaryNav");
+  }
+  if (!fs.existsSync(path.join(ROOT, "portfolio/index.html"))) {
+    throw new Error("portfolio/index.html is missing");
+  }
+}
+
 const command = process.argv[2] || "all";
 
 if (command === "nav" || command === "all") {
   const navPath = path.join(ROOT, "design-system/ecosystem/nav-registry.json");
   const nav = JSON.parse(fs.readFileSync(navPath, "utf8"));
-  nav.version = "3.0.0";
-  nav.studioPrimaryNav = [
-    { id: "dashboard", label: "Dashboard", href: "/apps/dashboard/", hint: "What’s happening outside today" },
-    { id: "scenes", label: "Scenes", href: "/apps/scenes/", hint: "Explore and understand what you see" },
-    { id: "sheds", label: "Sheds", href: "/apps/shed-hunting/map/", hint: "Map-first shed hunting" },
-    { id: "deck", label: "Deck", href: "/side-trails/waypoint-deck/", hint: "Offline field computing" },
-    { id: "articles", label: "Articles", href: "/articles/", hint: "Stories and field reading" },
-    { id: "support", label: "Support", href: "/support.html", hint: "Help and honest answers" },
-    { id: "about", label: "About", href: "/about.html", hint: "Studio mission" }
-  ];
-  nav.architectureNavLabels = ["Dashboard", "Scenes", "Sheds", "Deck", "Articles", "Support", "About"];
-  nav.homePrimary = ["dashboard", "scenes", "sheds"];
-  nav.homeIncubator = [];
-  nav.homeSideTrails = [];
-  nav.homeSupporting = [];
-  nav.homePaused = [];
-  nav.homeDeck = ["waypoint-deck"];
-  nav.publicAppIds = ["dashboard", "scenes", "sheds", "waypoint-deck"];
-
-  const keep = new Set(["dashboard", "scenes", "sheds"]);
-  nav.apps = (nav.apps || []).filter((a) => keep.has(a.id)).map((a) => {
-    const next = { ...a };
-    next.related = (a.related || []).filter((id) => keep.has(id));
-    next.publicSurface = true;
-    return next;
-  });
-
-  if (!nav.apps.some((a) => a.id === "waypoint-deck")) {
-    nav.apps.push({
-      id: "waypoint-deck",
-      title: "Waypoint Deck",
-      shortTitle: "Deck",
-      icon: "deck",
-      route: "side-trails/waypoint-deck/",
-      match: ["/side-trails/waypoint-deck"],
-      category: "outdoor",
-      description: "Offline-first Linux field computer — local maps, knowledge, and field tools when the network is optional.",
-      status: "in-development",
-      features: [
-        {
-          id: "overview",
-          label: "Overview",
-          href: "side-trails/waypoint-deck/"
-        }
-      ],
-      purpose: "A local-first field computer, distinct from Waypoint Studio’s web apps.",
-      maturity: "In development",
-      startHere: {
-        label: "Read Waypoint Deck",
-        href: "side-trails/waypoint-deck/"
-      },
-      journeys: ["observe", "understand"],
-      related: ["dashboard", "scenes", "sheds"],
-      publicSurface: true
-    });
-  }
-
-  fs.writeFileSync(navPath, JSON.stringify(nav, null, 2) + "\n");
+  assertNavContract(nav);
 
   const configJs = `/**
  * Waypoint Studio — App navigation config (embedded from nav-registry.json)
@@ -135,7 +119,7 @@ if (command === "nav" || command === "all") {
 })(typeof window !== "undefined" ? window : globalThis);
 `;
   fs.writeFileSync(path.join(ROOT, "design-system/js/platform/wds-app-nav-config.js"), configJs);
-  console.log("Updated nav-registry.json and wds-app-nav-config.js");
+  console.log("Embedded nav-registry.json into wds-app-nav-config.js without rewriting the registry");
 }
 
 if (command === "redirects" || command === "all") {

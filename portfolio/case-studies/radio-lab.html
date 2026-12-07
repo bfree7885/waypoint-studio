@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Published amateur-radio lessons that simulate exam topics. The public site does not key a transmitter.">
+  <meta name="robots" content="index,follow">
+  <title>Radio Lab — Portfolio — Waypoint Studio</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../design-system/css/wds.css">
+  <link rel="stylesheet" href="../../design-system/css/wds-studio-v2.css?v=studio-v2">
+  <link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+  <a class="wds-skip" href="#main">Skip to content</a>
+  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="2">
+    <div data-wds-app-global data-shell-depth="2"></div>
+    <main id="main" class="pf pf-case">
+      <p class="pf-kicker"><a href="../">Portfolio</a> · Case study</p>
+      <h1>Radio Lab</h1>
+      <p><span class="pf-status">Available</span></p>
+      <p class="pf-lead">Published amateur-radio lessons that simulate exam topics. The public site does not key a transmitter.</p>
+      <section>
+        <h2>Executive summary</h2>
+        <p>Radio Lab is a set of browser lessons for FCC Technician material, published at radio.waypointstudio.org. The published site runs in simulation. Hardware transmit switches in the source are off.</p>
+      </section>
+      <section>
+        <h2>Research question or problem</h2>
+        <p>How do you teach radio procedure and exam ideas in a browser without implying that the page is on the air?</p>
+      </section>
+      <section>
+        <h2>Objectives</h2>
+        <ul class="pf-list"><li>Walk through Technician topics in short labs.</li><li>Keep the published mode in simulation.</li><li>Separate the published site from newer local commits.</li></ul>
+      </section>
+      <section>
+        <h2>Methodology</h2>
+        <p>Lessons are static pages and scripts. A lab mode flag selects simulation. The capability file for hardware lists transmit-related options as disabled.</p>
+      </section>
+      <section>
+        <h2>Data sources and provenance</h2>
+        <p>Lesson content is original instructional material in the Radio Lab repository. It is not a live RF capture and it does not claim to be an official FCC course.</p>
+      </section>
+      <section>
+        <h2>Technical implementation</h2>
+        <p>Python and static web pages. Public site: <a href="https://radio.waypointstudio.org/">radio.waypointstudio.org</a>. Source: <a href="https://github.com/bfree7885/radio-lab">radio-lab</a>. The published site tracks remote master at f8867a1. Two later local commits, through 27d8165, are not what the public site is serving. This page describes the published simulation, not those unpublished commits, and not employment as a radio instructor.</p>
+      </section>
+      <section>
+        <h2>Findings and demonstrated results</h2>
+        <p>Demonstrated result: the public lab opens in simulation and the source refuses transmit. No exam-outcome statistic is claimed. A completed lesson-effectiveness study is planned work.</p>
+      </section>
+      <section>
+        <h2>Limitations</h2>
+        <p>Simulation is not a radio. Local commits ahead of the published branch must not be described as live. The lab does not log into a radio or a call-sign database.</p>
+      </section>
+      <section>
+        <h2>Professional competencies demonstrated</h2>
+        <p>Technical instruction, safety boundaries, and a clear split between published and unpublished versions.</p>
+      </section>
+      <section>
+        <h2>Version and verification date</h2>
+        <p>Verified from local source and public pages on 6 December 2026. This page records what the software does. It does not add findings that the project has not produced.</p>
+      </section>
+      <p class="pf-note"><a href="../">Back to the portfolio</a></p>
+    </main>
+    <div data-wds-app-footer data-shell-depth="2"></div>
+  </div>
+  <script src="../../design-system/js/wds-build.js?v=50be5d3"></script>
+  <script src="../../design-system/js/wds.js?v=50be5d3" defer></script>
+</body>
+</html>

@@ -45,7 +45,7 @@ assert("dashboard is Rebuild host", /wds-dashboard-rebuild\.css/.test(dashHtml) 
 assert("dashboard labels Dashboard", /data-product-name="Dashboard"/.test(dashHtml) && /<title>Dashboard/.test(dashHtml));
 assert("dashboard canonical /apps/dashboard/", /canonical[^>]*apps\/dashboard\//.test(dashHtml));
 const primaryNavBlock = (navCfg.match(/"studioPrimaryNav"\s*:\s*\[[\s\S]*?\]/) || [""])[0];
-assert("primary nav is Dashboard·Shed Hunting·Deck·Articles·Support·About", /"id": "dashboard"[\s\S]*"Shed Hunting"[\s\S]*"Deck"[\s\S]*"Articles"[\s\S]*"Support"[\s\S]*"About"/s.test(navCfg) && !/"label": "Scenes"/.test(primaryNavBlock));
+assert("primary nav is Portfolio·Dashboard·Shed Hunting·Deck·Articles·Support·About", /"id": "portfolio"[\s\S]*"id": "dashboard"[\s\S]*"Shed Hunting"[\s\S]*"Deck"[\s\S]*"Articles"[\s\S]*"Support"[\s\S]*"About"/s.test(navCfg) && !/"label": "Scenes"/.test(primaryNavBlock));
 assert("primary nav omits Volunteer", !/"id": "volunteer"/.test(navCfg.split("studioPrimaryNav")[1].slice(0, 1200)));
 assert("primary nav omits SignalTerrain as peer", !/"SignalTerrain"|Volunteer|ForageCast|Fieldry|Steepleaf/i.test(primaryNavBlock));
 assert("primary nav includes Deck", /"Deck"/.test(primaryNavBlock));
@@ -205,7 +205,7 @@ const primary = sandbox.WDS.APP_NAV_CONFIG.studioPrimaryNav.map(function (i) {
 });
 assert(
   "nav labels exact set",
-  primary.join("|") === "Dashboard|Shed Hunting|Deck|Articles|Support|About",
+  primary.join("|") === "Portfolio|Dashboard|Shed Hunting|Deck|Articles|Support|About",
   primary.join("|")
 );
 

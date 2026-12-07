@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="A deployed field tool for conditions and search priority. It helps decide whether to go out. It does not predict a find.">
+  <meta name="robots" content="index,follow">
+  <title>Shed Hunting — Portfolio — Waypoint Studio</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../design-system/css/wds.css">
+  <link rel="stylesheet" href="../../design-system/css/wds-studio-v2.css?v=studio-v2">
+  <link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+  <a class="wds-skip" href="#main">Skip to content</a>
+  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="2">
+    <div data-wds-app-global data-shell-depth="2"></div>
+    <main id="main" class="pf pf-case">
+      <p class="pf-kicker"><a href="../">Portfolio</a> · Case study</p>
+      <h1>Shed Hunting</h1>
+      <p><span class="pf-status">Available</span></p>
+      <p class="pf-lead">A deployed field tool for conditions and search priority. It helps decide whether to go out. It does not predict a find.</p>
+      <section>
+        <h2>Executive summary</h2>
+        <p>Shed Hunting is the public product at shedhunting.org. It combines weather, access, and a search-priority view for antler hunting. Search priority is decision support. It is not a probability that an antler is at a coordinate.</p>
+      </section>
+      <section>
+        <h2>Research question or problem</h2>
+        <p>What should a hunter check before leaving, and how do you show that guidance without pretending the map knows where a shed is?</p>
+      </section>
+      <section>
+        <h2>Objectives</h2>
+        <ul class="pf-list"><li>Answer whether conditions support going out.</li><li>Keep personal tracks on the device.</li><li>Label the difference between a priority and a prediction.</li></ul>
+      </section>
+      <section>
+        <h2>Methodology</h2>
+        <p>The site loads public weather and place information and renders a map. Tracks and observations stay in browser storage. No account is required.</p>
+      </section>
+      <section>
+        <h2>Data sources and provenance</h2>
+        <p>Public weather and geocoding providers used by the studio outdoor tools, including Open-Meteo. Personal tracks are local to the browser. An older experiment that trained a heatmap toward one observation is not this product and is not described as a model here.</p>
+      </section>
+      <section>
+        <h2>Technical implementation</h2>
+        <p>Static site with Leaflet. Public application: <a href="https://shedhunting.org/">shedhunting.org</a>, including the map page. Studio source is in the public Waypoint Studio repository. The dedicated site repository is <a href="https://github.com/bfree7885/sheds-site">sheds-site</a>.</p>
+      </section>
+      <section>
+        <h2>Findings and demonstrated results</h2>
+        <p>Demonstrated result: the public site and map respond. No field study of find rates has been completed. A season log that compares priority scores with actual finds is planned work.</p>
+      </section>
+      <section>
+        <h2>Limitations</h2>
+        <p>The tool cannot see snow cover under the canopy or private land boundaries beyond what the map source shows. Local tracks do not sync to an account. The map page build stamp has read as local, which is a deployment-label issue, not a second product.</p>
+      </section>
+      <section>
+        <h2>Professional competencies demonstrated</h2>
+        <p>Field GIS, environmental decision support, and restraint about predictive claims.</p>
+      </section>
+      <section>
+        <h2>Version and verification date</h2>
+        <p>Verified from local source and public pages on 6 December 2026. This page records what the software does. It does not add findings that the project has not produced.</p>
+      </section>
+      <p class="pf-note"><a href="../">Back to the portfolio</a></p>
+    </main>
+    <div data-wds-app-footer data-shell-depth="2"></div>
+  </div>
+  <script src="../../design-system/js/wds-build.js?v=50be5d3"></script>
+  <script src="../../design-system/js/wds.js?v=50be5d3" defer></script>
+</body>
+</html>

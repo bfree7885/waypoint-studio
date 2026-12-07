@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="A local map of one PennDOT snapshot for Pike, Monroe, and Wayne counties. It is not deployed, and this page does not link to a demonstration.">
+  <meta name="robots" content="index,follow">
+  <title>OpenPA — Portfolio — Waypoint Studio</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../design-system/css/wds.css">
+  <link rel="stylesheet" href="../../design-system/css/wds-studio-v2.css?v=studio-v2">
+  <link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+  <a class="wds-skip" href="#main">Skip to content</a>
+  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="2">
+    <div data-wds-app-global data-shell-depth="2"></div>
+    <main id="main" class="pf pf-case">
+      <p class="pf-kicker"><a href="../">Portfolio</a> · Case study</p>
+      <h1>OpenPA</h1>
+      <p><span class="pf-status">In Development</span></p>
+      <p class="pf-lead">A local map of one PennDOT snapshot for Pike, Monroe, and Wayne counties. It is not deployed, and this page does not link to a demonstration.</p>
+      <section>
+        <h2>Executive summary</h2>
+        <p>OpenPA reads a saved catalog of PennDOT road and bridge projects and shows them on a map with a methodology page. The catalog was generated on 22 August 2026. Change detection has no second snapshot yet, so the change file is empty.</p>
+        <p>The work sits on a local branch and is not merged into the published studio site. There is no public demonstration.</p>
+      </section>
+      <section>
+        <h2>Research question or problem</h2>
+        <p>What can a person learn from one public PennDOT project layer for three counties, and which questions does that single snapshot leave unanswered?</p>
+      </section>
+      <section>
+        <h2>Objectives</h2>
+        <ul class="pf-list"><li>Keep the original project records.</li><li>Show county counts and project identity without invented names.</li><li>Say which comparisons the data cannot support.</li></ul>
+      </section>
+      <section>
+        <h2>Methodology</h2>
+        <p>A script queried the public PennDOT Road and Bridge Projects map service and wrote a local catalog, a snapshot file, and an empty change file. The app reads those files. It does not live-query PennDOT in the browser.</p>
+      </section>
+      <section>
+        <h2>Data sources and provenance</h2>
+        <p>Source: PennDOT Road and Bridge Projects ArcGIS MapServer, public read. Generated 22 August 2026. Counts in the catalog: Pike 57, Monroe 113, Wayne 79, 249 projects total, 1,102 snapshot rows. The honesty flag for synthetic projects is false. Legislator name fields were omitted. Contractor is not on the layers that were queried.</p>
+        <p>Current contract amount and phase estimate are different fields. They are not a before-and-after cost comparison.</p>
+      </section>
+      <section>
+        <h2>Technical implementation</h2>
+        <p>Static HTML, Leaflet 1.9.4 stored with the app, and JSON data files. An automated check was run against the local branch on 6 December 2026. Catalog, county, snapshot, and methodology checks passed. Two integration checks failed: the studio navigation config has no OpenPA entry, and the Side Trails catalog has no OpenPA card. Those failures are expected while the branch stays separate.</p>
+        <p>No public demo link. The files are not on the published main branch, so this page does not link to a GitHub path that does not contain them.</p>
+      </section>
+      <section>
+        <h2>Findings and demonstrated results</h2>
+        <p>Demonstrated result: a three-county catalog can be browsed from the saved snapshot, and the app refuses guilt scores and unavailable cost-increase claims. No investigation of a specific project, contractor, or legislator has been completed. That analysis is planned work.</p>
+      </section>
+      <section>
+        <h2>Limitations</h2>
+        <p>There is one collection date, 22 August 2026. No change between collections has been verified, because a second snapshot does not exist. The investigations page is a placeholder. The geographic scope is three counties. A missing field is not evidence that the fact is false. Integration into the studio homepage is proposed and not done.</p>
+      </section>
+      <section>
+        <h2>Professional competencies demonstrated</h2>
+        <p>Public-records GIS, data-dictionary care, and honest empty states. Independent project work, not transportation-agency employment.</p>
+      </section>
+      <section>
+        <h2>Version and verification date</h2>
+        <p>Local branch project/openpa, reviewed 6 December 2026. Not merged. Not deployed.</p>
+      </section>
+      <p class="pf-note"><a href="../">Back to the portfolio</a></p>
+    </main>
+    <div data-wds-app-footer data-shell-depth="2"></div>
+  </div>
+  <script src="../../design-system/js/wds-build.js?v=50be5d3"></script>
+  <script src="../../design-system/js/wds.js?v=50be5d3" defer></script>
+</body>
+</html>

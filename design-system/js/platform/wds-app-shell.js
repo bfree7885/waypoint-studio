@@ -141,6 +141,7 @@
         activeId === "dashboard" || /\/apps\/dashboard(\/|$)/i.test(pathNow);
       var onDeck = /\/side-trails\/waypoint-deck(\/|$)/i.test(pathNow) || activeId === "waypoint-deck";
       var current =
+        (item.id === "portfolio" && /\/portfolio(\/|$)/.test(pathNow)) ||
         ((item.id === "home" || item.id === "dashboard") && onDashboard) ||
         (item.id === "scenes" && (activeId === "scenes" || activeId === "photo-coach")) ||
         (item.id === "sheds" && activeId === "sheds") ||

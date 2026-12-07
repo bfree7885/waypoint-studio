@@ -232,9 +232,9 @@ assert(
 );
 assert("Scenes still omitted from primary nav", !nav.studioPrimaryNav.some((i) => i.id === "scenes"));
 assert(
-  "nav order Dashboard, Shed Hunting, Deck, Articles, Support, About",
+  "nav order Portfolio, Dashboard, Shed Hunting, Deck, Articles, Support, About",
   nav.studioPrimaryNav.map((i) => i.label).join("|") ===
-    "Dashboard|Shed Hunting|Deck|Articles|Support|About"
+    "Portfolio|Dashboard|Shed Hunting|Deck|Articles|Support|About"
 );
 
 if (failures.length) {
