@@ -4,7 +4,7 @@
  * Authority: docs/product/waypoint-studio-nav-architecture-owner-review.md
  *
  * Asserts shared nav config + directory surfaces expose the current
- * public architecture labels (Dashboard, Shed Hunting, Deck,
+ * public architecture labels (Portfolio, Dashboard, Shed Hunting, Deck,
  * Articles, Support, About). Scenes remains reachable as an experiment
  * in the Studio gallery but is not a primary-nav peer.
  * Dashboard is one Studio project — not the definition of the whole workshop.
@@ -17,7 +17,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const REQUIRED = ["Dashboard", "Shed Hunting", "Deck", "Articles", "Support", "About"];
+const REQUIRED = ["Portfolio", "Dashboard", "Shed Hunting", "Deck", "Articles", "Support", "About"];
 const OLD_PRIMARY_PEERS = ["Volunteer", "SignalTerrain", "Steepleaf", "Savant", "Fieldry", "ForageCast", "Side Trails"];
 
 let passed = 0;
@@ -194,6 +194,7 @@ assert("index is front door HTML", /was-home-hero/.test(read("index.html")) && !
 
 
 const shell = read("design-system/js/platform/wds-app-shell.js");
+assert("shell marks Portfolio active", /portfolio/.test(shell));
 assert("shell marks Deck active", /waypoint-deck/.test(shell));
 assert("shell marks Support active", /support\\.html/.test(shell));
 assert(

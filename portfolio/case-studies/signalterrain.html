@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="An unlisted field test of a summit coverage sheet for one Summits on the Air region. This page does not link the unlisted host.">
+  <meta name="robots" content="index,follow">
+  <title>SignalTerrain SOTA — Portfolio — Waypoint Studio</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../design-system/css/wds.css">
+  <link rel="stylesheet" href="../../design-system/css/wds-studio-v2.css?v=studio-v2">
+  <link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+  <a class="wds-skip" href="#main">Skip to content</a>
+  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="2">
+    <div data-wds-app-global data-shell-depth="2"></div>
+    <main id="main" class="pf pf-case">
+      <p class="pf-kicker"><a href="../">Portfolio</a> · Case study</p>
+      <h1>SignalTerrain SOTA</h1>
+      <p><span class="pf-status">Field Test</span></p>
+      <p class="pf-lead">An unlisted field test of a summit coverage sheet for one Summits on the Air region. This page does not link the unlisted host.</p>
+      <section>
+        <h2>Executive summary</h2>
+        <p>SignalTerrain SOTA is a summit sheet for radio activators. The default data is a committed fixture for the W2/GC Greater Catskills region. An optional live read can request that same region from the public SOTA API and falls back to the fixture if the request fails.</p>
+        <p>The host is intentionally unlisted. Linking it here would publish it, so this case study does not include the address.</p>
+      </section>
+      <section>
+        <h2>Research question or problem</h2>
+        <p>What coverage and access information can be shown for one summit catalog region without scraping the catalog or implying an official affiliation?</p>
+      </section>
+      <section>
+        <h2>Objectives</h2>
+        <ul class="pf-list"><li>Show a usable summit sheet offline from the fixture.</li><li>Allow one optional live refresh for the same region.</li><li>State that the readiness label is about information completeness, not safety.</li></ul>
+      </section>
+      <section>
+        <h2>Methodology</h2>
+        <p>The page loads the fixture first. A live flag requests the W2/GC region endpoint. Neighboring regions are not loaded. The sheet does not scrape SOTA.</p>
+      </section>
+      <section>
+        <h2>Data sources and provenance</h2>
+        <p>Committed W2/GC fixture in the field-test source. Optional live source: the public SOTA API for region W2/GC only. Waypoint Studio is not affiliated with Summits on the Air. This project is not the retired studio cybersecurity exercise.</p>
+      </section>
+      <section>
+        <h2>Technical implementation</h2>
+        <p>Static HTML and JavaScript on an unlisted GitHub Pages host, built from a studio branch that is not the published homepage. The host address is omitted here so this page does not publish an unlisted field test.</p>
+      </section>
+      <section>
+        <h2>Findings and demonstrated results</h2>
+        <p>Demonstrated result: the field test opens with fixture data for one region, and the live path is limited to that region. No propagation study or activation report has been written. That analysis is planned work.</p>
+      </section>
+      <section>
+        <h2>Limitations</h2>
+        <p>One region only. Fixture data can be older than the live catalog. A complete information label is not a safety judgment. The host is unlisted on purpose.</p>
+      </section>
+      <section>
+        <h2>Professional competencies demonstrated</h2>
+        <p>Geospatial presentation of a public radio catalog, fallback behavior, and clear non-affiliation.</p>
+      </section>
+      <section>
+        <h2>Version and verification date</h2>
+        <p>Verified from local source and public pages on 6 December 2026. This page records what the software does. It does not add findings that the project has not produced.</p>
+      </section>
+      <p class="pf-note"><a href="../">Back to the portfolio</a></p>
+    </main>
+    <div data-wds-app-footer data-shell-depth="2"></div>
+  </div>
+  <script src="../../design-system/js/wds-build.js?v=50be5d3"></script>
+  <script src="../../design-system/js/wds.js?v=50be5d3" defer></script>
+</body>
+</html>

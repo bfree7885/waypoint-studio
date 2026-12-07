@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="A private desktop utility for copying camera files into a dated library and checking the copy. No public demonstration and no public source link.">
+  <meta name="robots" content="index,follow">
+  <title>Waypoint Importer — Portfolio — Waypoint Studio</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../design-system/css/wds.css">
+  <link rel="stylesheet" href="../../design-system/css/wds-studio-v2.css?v=studio-v2">
+  <link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+  <a class="wds-skip" href="#main">Skip to content</a>
+  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="2">
+    <div data-wds-app-global data-shell-depth="2"></div>
+    <main id="main" class="pf pf-case">
+      <p class="pf-kicker"><a href="../">Portfolio</a> · Case study</p>
+      <h1>Waypoint Importer</h1>
+      <p><span class="pf-status">In Development</span></p>
+      <p class="pf-lead">A private desktop utility for copying camera files into a dated library and checking the copy. No public demonstration and no public source link.</p>
+      <section>
+        <h2>Executive summary</h2>
+        <p>Waypoint Importer is a desktop application for getting photographs and video off a camera card and into a year-and-date library, with a check that the copied bytes match the source. The repository is private. This page describes behavior only.</p>
+        <p>It is not a public website. It is not connected to this portfolio as a download.</p>
+      </section>
+      <section>
+        <h2>Research question or problem</h2>
+        <p>How do you import camera media without silently dropping a file, and how do you notice a file that is already in the library?</p>
+      </section>
+      <section>
+        <h2>Objectives</h2>
+        <ul class="pf-list"><li>Recognize a camera-card folder layout.</li><li>Copy new files into a dated library.</li><li>Record a hash for the copy.</li><li>Avoid reading or changing an existing personal photo library during tests.</li></ul>
+      </section>
+      <section>
+        <h2>Methodology</h2>
+        <p>The app scans a mounted volume for camera folders, fingerprints files against a local index, and copies new files through a hash-checked write. Tests for this review used temporary directories and synthetic files only.</p>
+      </section>
+      <section>
+        <h2>Data sources and provenance</h2>
+        <p>The intended source is a camera card on the local machine. Cloud-mirror tests use a fake rclone binary and temporary files. They do not talk to Google Drive. No personal photographs, cloud files, removable drives, or personal application data were read.</p>
+      </section>
+      <section>
+        <h2>Technical implementation</h2>
+        <p>A private Electron and TypeScript application. Public source is not linked because the repository is private. The test command runs every existing TypeScript test under electron/ and src/. On 6 December 2026 those tests passed in temporary directories with synthetic files. Packaging as an installable desktop entry is not finished. This page describes software behavior, not a completed archive audit and not employment.</p>
+      </section>
+      <section>
+        <h2>Findings and demonstrated results</h2>
+        <p>Demonstrated result: hash-checked copy and synthetic card tests exercise the import path without a personal library. No audit of a real photo archive is claimed. That audit is planned work and would need separate permission.</p>
+      </section>
+      <section>
+        <h2>Limitations</h2>
+        <p>Duplicate detection can miss a renamed file when it relies on name, size, and time. A destination setting may not persist. The cloud mirror has not been verified against a live account. The passing cloud tests use a fake rclone binary. There is no public demo.</p>
+      </section>
+      <section>
+        <h2>Professional competencies demonstrated</h2>
+        <p>File integrity, careful test isolation, and a boundary between a private tool and a public description.</p>
+      </section>
+      <section>
+        <h2>Version and verification date</h2>
+        <p>Private repository, reviewed 6 December 2026 from local source and synthetic tests. Implementation details and credentials are omitted.</p>
+      </section>
+      <p class="pf-note"><a href="../">Back to the portfolio</a></p>
+    </main>
+    <div data-wds-app-footer data-shell-depth="2"></div>
+  </div>
+  <script src="../../design-system/js/wds-build.js?v=50be5d3"></script>
+  <script src="../../design-system/js/wds.js?v=50be5d3" defer></script>
+</body>
+</html>

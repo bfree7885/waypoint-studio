@@ -345,7 +345,14 @@ assert("sheds map feature link", /category=feature/.test(shedsMap));
 
 const home = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
 assert("home noscript links about/contact", /about\.html/.test(home) && /contact\.html/.test(home));
-assert("home static markup omits support footer path", !/support\.html/.test(home));
+assert(
+  "home studio links include Support",
+  /<a href="support\.html">Support<\/a>/.test(home)
+);
+assert(
+  "home shell footer mount stays empty",
+  /<div data-wds-app-footer[^>]*>\s*<\/div>/.test(home)
+);
 
 const shellCss = fs.readFileSync(path.join(ROOT, "design-system/css/wds-app-shell.css"), "utf8");
 assert("footer links styled in shell css", /was-footer__links/.test(shellCss));

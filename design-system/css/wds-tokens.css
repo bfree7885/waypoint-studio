@@ -426,6 +426,8 @@
 [data-product="shed-hunting"],
 [data-product="sheds"] {
   /* ShedHunting.org forest field brand — cream type, olive secondary, terracotta accent */
+  --wp-sage: #6f7d5f;
+  --wp-warm: var(--wp-sage);
   --wp-bg: #121f18;
   --wp-surface: #1a2b21;
   --wp-elevated: #22362a;
@@ -437,11 +439,9 @@
   --wp-accent: #c45a3c;
   --wp-accent-dim: rgba(196, 90, 60, 0.18);
   --wp-accent-bright: #d46a4a;
-  --wp-warm: #6f7d5f;
   --wp-warm-dim: rgba(111, 125, 95, 0.22);
   --wp-clay: #a84a32;
   --wp-clay-bright: #c45a3c;
-  --wp-sage: #6f7d5f;
   --wp-sage-deep: #556348;
   --wp-product-glow: rgba(196, 90, 60, 0.14);
   --wp-on-accent: #efe6d4;

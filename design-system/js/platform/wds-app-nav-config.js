@@ -18,6 +18,12 @@
   },
   "studioPrimaryNav": [
     {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "href": "/portfolio/",
+      "hint": "Professional portfolio"
+    },
+    {
       "id": "dashboard",
       "label": "Dashboard",
       "href": "/apps/dashboard/",
@@ -55,6 +61,7 @@
     }
   ],
   "architectureNavLabels": [
+    "Portfolio",
     "Dashboard",
     "Shed Hunting",
     "Deck",

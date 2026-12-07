@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="The studio outdoor workspace: instruments for weather, alerts, water, air, and nearby places, each with a named source.">
+  <meta name="robots" content="index,follow">
+  <title>Dashboard — Portfolio — Waypoint Studio</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../design-system/css/wds.css">
+  <link rel="stylesheet" href="../../design-system/css/wds-studio-v2.css?v=studio-v2">
+  <link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+  <a class="wds-skip" href="#main">Skip to content</a>
+  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="2">
+    <div data-wds-app-global data-shell-depth="2"></div>
+    <main id="main" class="pf pf-case">
+      <p class="pf-kicker"><a href="../">Portfolio</a> · Case study</p>
+      <h1>Dashboard</h1>
+      <p><span class="pf-status">Available</span></p>
+      <p class="pf-lead">The studio outdoor workspace: instruments for weather, alerts, water, air, and nearby places, each with a named source.</p>
+      <section>
+        <h2>Executive summary</h2>
+        <p>Dashboard is the live workspace on waypointstudio.org. A visitor can arrange instruments and read a short summary of conditions. It is a browser tool. It does not require an account.</p>
+      </section>
+      <section>
+        <h2>Research question or problem</h2>
+        <p>How do you put several environmental feeds in one view without implying that a saved snapshot is the visitor’s current location?</p>
+      </section>
+      <section>
+        <h2>Objectives</h2>
+        <ul class="pf-list"><li>Show current public conditions.</li><li>Name the provider on the instrument.</li><li>Let the visitor choose which instruments stay on the page.</li></ul>
+      </section>
+      <section>
+        <h2>Methodology</h2>
+        <p>Browser scripts request public APIs when the page is open. A checked-in live.json file is an older snapshot used as fallback context, not as proof of the visitor’s weather.</p>
+      </section>
+      <section>
+        <h2>Data sources and provenance</h2>
+        <p>Coded live reads include Open-Meteo forecast, elevation, and air quality; National Weather Service alerts; USGS water data; Nominatim place search; and OpenStreetMap Overpass. An IP lookup is used for a starting place. eBird is not active in the browser instrument set. A July 2026 snapshot file is editorial context, not a live observation.</p>
+      </section>
+      <section>
+        <h2>Technical implementation</h2>
+        <p>Static HTML, CSS, and JavaScript in the Waypoint Studio repository. Public page: <a href="https://waypointstudio.org/apps/dashboard/">waypointstudio.org/apps/dashboard/</a>. Repository: <a href="https://github.com/bfree7885/waypoint-studio">waypoint-studio</a>.</p>
+      </section>
+      <section>
+        <h2>Findings and demonstrated results</h2>
+        <p>Demonstrated result: the dashboard is deployed and the instruments name their providers. No environmental research finding is claimed from the dashboard itself. Using it as the front end of a written environmental analysis is planned work.</p>
+      </section>
+      <section>
+        <h2>Limitations</h2>
+        <p>Public APIs can fail or rate-limit. The starting location from an IP lookup can be wrong. The page does not store a research notebook. Provider availability is not a guarantee that every instrument has data for every coordinate.</p>
+      </section>
+      <section>
+        <h2>Professional competencies demonstrated</h2>
+        <p>Multi-source environmental display, integrity labels, and separation of live reads from saved snapshots.</p>
+      </section>
+      <section>
+        <h2>Version and verification date</h2>
+        <p>Verified from local source and public pages on 6 December 2026. This page records what the software does. It does not add findings that the project has not produced.</p>
+      </section>
+      <p class="pf-note"><a href="../">Back to the portfolio</a></p>
+    </main>
+    <div data-wds-app-footer data-shell-depth="2"></div>
+  </div>
+  <script src="../../design-system/js/wds-build.js?v=50be5d3"></script>
+  <script src="../../design-system/js/wds.js?v=50be5d3" defer></script>
+</body>
+</html>

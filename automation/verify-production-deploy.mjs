@@ -28,6 +28,17 @@ function resolveExpectedShort() {
 
 const CRITICAL = [
   "/",
+  "/portfolio/",
+  "/portfolio/case-studies/global-watch.html",
+  "/portfolio/case-studies/civic-trails.html",
+  "/portfolio/case-studies/openpa.html",
+  "/portfolio/case-studies/shed-hunting.html",
+  "/portfolio/case-studies/dashboard.html",
+  "/portfolio/case-studies/signalterrain.html",
+  "/portfolio/case-studies/waypoint-importer.html",
+  "/portfolio/case-studies/radio-lab.html",
+  "/portfolio/case-studies/terrainbound.html",
+  "/portfolio/case-studies/deep-forest-dispatch.html",
   "/contact.html",
   "/support.html",
   "/apps/dashboard/",

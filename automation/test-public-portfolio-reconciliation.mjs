@@ -3,6 +3,7 @@
  * Public portfolio reconciliation — five active efforts only.
  * Run: node automation/test-public-portfolio-reconciliation.mjs
  */
+import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -44,7 +45,7 @@ function isSilentRedirect(html) {
   );
 }
 
-const REQUIRED_NAV = ["Dashboard", "Shed Hunting", "Deck", "Articles", "Support", "About"];
+const REQUIRED_NAV = ["Portfolio", "Dashboard", "Shed Hunting", "Deck", "Articles", "Support", "About"];
 const DISCONTINUED = [
   "OpenRoad",
   "Civic Trails",
@@ -80,6 +81,12 @@ assert("Deck href is waypoint-deck", nav.studioPrimaryNav.some((i) => i.id === "
 assert("public apps are studio + sheds + deck", JSON.stringify(nav.publicAppIds) === JSON.stringify(["dashboard", "sheds", "waypoint-deck"]));
 assert("Scenes is not a publicAppId", !nav.publicAppIds.includes("scenes"));
 assert("Shed Hunting href is dedicated-host overview", nav.studioPrimaryNav.some((i) => i.id === "sheds" && i.href === "https://shedhunting.org/"));
+assert(
+  "Portfolio href is /portfolio/",
+  nav.studioPrimaryNav.some((i) => i.id === "portfolio" && i.label === "Portfolio" && i.href === "/portfolio/")
+);
+assert("professional portfolio page exists", fs.existsSync(path.join(ROOT, "portfolio/index.html")));
+assert("homepage links the professional portfolio", /href="portfolio\/"/.test(read("index.html")));
 
 for (const file of publicFiles) {
   const html = read(file);
@@ -99,7 +106,26 @@ assert("DFD preserved", fs.existsSync(path.join(ROOT, "deep-forest-dispatch/inde
 assert("Deck honest status", /In development/.test(read("side-trails/waypoint-deck/index.html")));
 assert("Deck omits genealogy", !/Global Signals|archived Cyber|derived from/.test(read("side-trails/waypoint-deck/index.html")));
 
-assert("side-trails index redirects to Deck", isSilentRedirect(read("side-trails/index.html")) && /waypoint-deck/.test(read("side-trails/index.html")));
+const sideTrailsPage = read("side-trails/index.html");
+assert(
+  "side-trails index is the catalog, not a Deck redirect",
+  !isSilentRedirect(sideTrailsPage) &&
+    /wds-side-trails\.js/.test(sideTrailsPage) &&
+    /id="wst-grid-active"/.test(sideTrailsPage) &&
+    /noindex/i.test(sideTrailsPage)
+);
+const sideCatalog = JSON.parse(read("data/side-trails/catalog.json"));
+assert(
+  "side-trails catalog lists Deck and Global Watch",
+  Array.isArray(sideCatalog.projects) &&
+    sideCatalog.projects.some((p) => p.id === "waypoint-deck" && /waypoint-deck/.test(p.url || "")) &&
+    sideCatalog.projects.some((p) => p.id === "global-watch" && /global-watch/.test(p.url || ""))
+);
+assert(
+  "reconcile redirects leave the Side Trails catalog in place",
+  !/silentRedirectHtml\(DECK\)/.test(read("scripts/reconcile-public-portfolio.mjs")) &&
+    !/writeFileSync\(sideTrailsIndex/.test(read("scripts/reconcile-public-portfolio.mjs"))
+);
 assert("incubator is silent redirect", isSilentRedirect(read("incubator/index.html")));
 
 const trees = [
@@ -169,6 +195,50 @@ assert("fieldry JS preserved internally", fs.existsSync(path.join(ROOT, "apps/fi
 assert("foragecast JS preserved internally", fs.existsSync(path.join(ROOT, "apps/foragecast/js/foragecast-today.js")));
 assert("signalterrain JS preserved internally", fs.existsSync(path.join(ROOT, "apps/signalterrain/js/signalterrain-models.js")));
 assert("public workflows omit discontinued names", !/Fieldry|ForageCast|SignalTerrain|Volunteer/.test(read("design-system/js/platform/wds-platform-workflows.js")));
+
+const caseStudies = [
+  "global-watch",
+  "civic-trails",
+  "openpa",
+  "shed-hunting",
+  "dashboard",
+  "signalterrain",
+  "waypoint-importer",
+  "radio-lab",
+  "terrainbound",
+  "deep-forest-dispatch"
+];
+for (const slug of caseStudies) {
+  assert("case study exists " + slug, fs.existsSync(path.join(ROOT, "portfolio/case-studies/" + slug + ".html")));
+}
+const openPaHrefs = [...read("portfolio/case-studies/openpa.html").matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+assert(
+  "OpenPA case study has no public demonstration link",
+  openPaHrefs.every((href) => !/^https?:/.test(href) || /fonts\.(googleapis|gstatic)\.com/.test(href))
+);
+assert("SignalTerrain case study does not publish the unlisted host", !/github\.io/.test(read("portfolio/case-studies/signalterrain.html")));
+assert("Importer case study does not link the private repository", !/github\.com\/bfree7885\/waypoint-importer/.test(read("portfolio/case-studies/waypoint-importer.html")));
+
+const appsBefore = JSON.parse(read("design-system/ecosystem/nav-registry.json")).apps.length;
+const reconcile = spawnSync(process.execPath, ["scripts/reconcile-public-portfolio.mjs", "nav"], {
+  cwd: ROOT,
+  encoding: "utf8"
+});
+assert("reconcile nav exits 0", reconcile.status === 0, reconcile.stderr || reconcile.stdout);
+const afterNav = JSON.parse(read("design-system/ecosystem/nav-registry.json"));
+assert("reconcile does not rewrite the registry app list", afterNav.apps.length === appsBefore, String(afterNav.apps.length));
+assert(
+  "reconcile keeps Portfolio in the registry",
+  afterNav.studioPrimaryNav[0] && afterNav.studioPrimaryNav[0].id === "portfolio" && afterNav.studioPrimaryNav[0].href === "/portfolio/"
+);
+assert(
+  "reconcile keeps the Shed Hunting host",
+  afterNav.studioPrimaryNav.some((i) => i.id === "sheds" && i.href === "https://shedhunting.org/")
+);
+const embedded = read("design-system/js/platform/wds-app-nav-config.js");
+assert("embedded nav still contains Portfolio", /"id": "portfolio"/.test(embedded) && /\/portfolio\//.test(embedded));
+assert("embedded nav still points Shed Hunting at the dedicated host", /https:\/\/shedhunting\.org\//.test(embedded));
+assert("reconcile did not put Scenes back in primary nav", !/"label": "Scenes"/.test(embedded.slice(0, embedded.indexOf('"apps"'))));
 
 if (failures.length) {
   console.error("\n" + failures.length + " failure(s).");

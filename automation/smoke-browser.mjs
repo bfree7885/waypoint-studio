@@ -368,7 +368,27 @@ async function testPage(client, page, bag) {
         ? 15000
         : 12000;
 
-  const ready = await waitReady(client, page.ready, timeout);
+  let ready = await waitReady(client, page.ready, timeout);
+  const onStudioHome = await evaluateValue(
+    client,
+    `!!document.querySelector('.was-home, [data-product="studio-home"]')`,
+    2000
+  ).catch(() => false);
+  if (onStudioHome && page.ready !== "studio") {
+    const homeReady = await waitReady(client, "studio", timeout);
+    if (homeReady && homeReady.ok) ready = homeReady;
+  }
+  await evaluateValue(
+    client,
+    `new Promise((resolve) => {
+      const finish = () => requestAnimationFrame(() => requestAnimationFrame(() => resolve(true)));
+      const stylesReady = Array.from(document.styleSheets).length > 0;
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(finish);
+      else if (stylesReady) finish();
+      else finish();
+    })`,
+    8000
+  ).catch(() => {});
 
   if (LIVE && page.name === "dashboard") {
     for (let i = 0; i < 20; i++) {

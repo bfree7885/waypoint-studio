@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="An evidence-first map workstation for public records. The application shell works. The record collections are empty on purpose.">
+  <meta name="robots" content="index,follow">
+  <title>Civic Trails — Portfolio — Waypoint Studio</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../design-system/css/wds.css">
+  <link rel="stylesheet" href="../../design-system/css/wds-studio-v2.css?v=studio-v2">
+  <link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+  <a class="wds-skip" href="#main">Skip to content</a>
+  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="2">
+    <div data-wds-app-global data-shell-depth="2"></div>
+    <main id="main" class="pf pf-case">
+      <p class="pf-kicker"><a href="../">Portfolio</a> · Case study</p>
+      <h1>Civic Trails</h1>
+      <p><span class="pf-status">Functional Prototype</span></p>
+      <p class="pf-lead">An evidence-first map workstation for public records. The application shell works. The record collections are empty on purpose.</p>
+      <section>
+        <h2>Executive summary</h2>
+        <p>Civic Trails is a fullscreen map for public-service records. It does not score parties, rank candidates, or invent sample officials. The checked-in release has zero populated records and zero citations. The services are a working shell with empty data contracts, not a completed records investigation.</p>
+        <p>There is no public demonstration URL. The source is public. Deployment has not been set up.</p>
+      </section>
+      <section>
+        <h2>Research question or problem</h2>
+        <p>How do you build a civic map that can accept public records later without shipping fake records now?</p>
+      </section>
+      <section>
+        <h2>Objectives</h2>
+        <ul class="pf-list"><li>Open on a map, not a marketing page.</li><li>Load only declared layers.</li><li>Keep evidence citations separate from geometry.</li><li>Leave map viewing anonymous.</li></ul>
+      </section>
+      <section>
+        <h2>Methodology</h2>
+        <p>A layer registry points at empty GeoJSON collections. Record, search, timeline, and evidence services return an explicit empty status instead of sample features. Theme and layer visibility are stored in the browser.</p>
+      </section>
+      <section>
+        <h2>Data sources and provenance</h2>
+        <p>No public-record source is connected. The three declared layers are public-service records, administrative boundaries, and civic projects, each with zero features. Evidence citations: zero. Basemap styles are CARTO dark-matter and positron, loaded through MapLibre. An example environment file exists and contains no credentials.</p>
+      </section>
+      <section>
+        <h2>Technical implementation</h2>
+        <p>Vanilla JavaScript, MapLibre GL JS, and static JSON. Automated checks on 6 December 2026: 5 service-contract tests passed and 3 structure checks passed. Continuous integration runs those same checks. There is no Pages deploy workflow in the repository.</p>
+        <p>Source: <a href="https://github.com/bfree7885/civic-trails">github.com/bfree7885/civic-trails</a>, branch feature/gis-platform. No public demo is linked because none is deployed.</p>
+      </section>
+      <section>
+        <h2>Findings and demonstrated results</h2>
+        <p>Demonstrated result: the services report empty collections and the tests lock that behavior in. No civic investigation has been run. A first records investigation is planned work.</p>
+      </section>
+      <section>
+        <h2>Limitations</h2>
+        <p>Search has nothing to match until a source is connected. The timeline stays inactive without dated records. Authentication is an anonymous stub. The continental view is a map frame, not a jurisdiction of study.</p>
+      </section>
+      <section>
+        <h2>Professional competencies demonstrated</h2>
+        <p>GIS application structure, evidence contracts, and refusal to fabricate public records. Independent project work, not government employment.</p>
+      </section>
+      <section>
+        <h2>Version and verification date</h2>
+        <p>Verified from local source and public pages on 6 December 2026. This page records what the software does. It does not add findings that the project has not produced.</p>
+      </section>
+      <p class="pf-note"><a href="../">Back to the portfolio</a></p>
+    </main>
+    <div data-wds-app-footer data-shell-depth="2"></div>
+  </div>
+  <script src="../../design-system/js/wds-build.js?v=50be5d3"></script>
+  <script src="../../design-system/js/wds.js?v=50be5d3" defer></script>
+</body>
+</html>

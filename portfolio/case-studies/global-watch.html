@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="A public field test that watches open hazard and movement feeds and keeps a source attached to each watch item.">
+  <meta name="robots" content="index,follow">
+  <title>Global Watch — Portfolio — Waypoint Studio</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../design-system/css/wds.css">
+  <link rel="stylesheet" href="../../design-system/css/wds-studio-v2.css?v=studio-v2">
+  <link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+  <a class="wds-skip" href="#main">Skip to content</a>
+  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="2">
+    <div data-wds-app-global data-shell-depth="2"></div>
+    <main id="main" class="pf pf-case">
+      <p class="pf-kicker"><a href="../">Portfolio</a> · Case study</p>
+      <h1>Global Watch</h1>
+      <p><span class="pf-status">Field Test</span></p>
+      <p class="pf-lead">A public field test that watches open hazard and movement feeds and keeps a source attached to each watch item.</p>
+      <section>
+        <h2>Executive summary</h2>
+        <p>Global Watch is a browser watch board for open hazard and movement information. The public site is a field test titled V1.6.1. It is not a crime-analysis system and it is not a finished intelligence product.</p>
+        <p>A newer local branch exists and is not the version on the public site. This case study describes the public field test, and it says so when a behavior belongs only to unpublished local work.</p>
+      </section>
+      <section>
+        <h2>Research question or problem</h2>
+        <p>How can several public feeds be placed on one map without hiding which feed a marker came from, and without treating a missing feed as a quiet success?</p>
+      </section>
+      <section>
+        <h2>Objectives</h2>
+        <ul class="pf-list"><li>Show earthquakes, fire detections, natural-event notices, aviation, and a regional ship feed on one board.</li><li>Keep source names visible.</li><li>Separate a watch item from a finished assessment.</li></ul>
+      </section>
+      <section>
+        <h2>Methodology</h2>
+        <p>The published field test, commit b2348a2, collects from named public adapters and normalizes them into watch items. Some workspaces, including maritime, include a map. The separate /map route is marked future in that same commit. It is not a finished map product. The public host is marked noindex. Local V1.7 is a later unpublished branch and is not what the public site serves.</p>
+      </section>
+      <section>
+        <h2>Data sources and provenance</h2>
+        <p>Adapters present in the published V1.6.1 commit include NASA FIRMS fire detections, NASA EONET, USGS earthquakes, GDELT documents, OpenSky aircraft, Digitraffic Finland AIS, and Element84 STAC search. A FIRMS key, when used, stays on the server. A bundled sample dataset also exists and is not a live feed. Nothing on this page is a completed investigation.</p>
+      </section>
+      <section>
+        <h2>Technical implementation</h2>
+        <p>Vite, TypeScript, React, and Leaflet, with a small Node server for collection. Public repository: <a href="https://github.com/bfree7885/global-watch">github.com/bfree7885/global-watch</a>. Public field test: <a href="https://global-watch-nine.vercel.app/">global-watch-nine.vercel.app</a>.</p>
+      </section>
+      <section>
+        <h2>Findings and demonstrated results</h2>
+        <p>Demonstrated result: the public site loads as a V1.6.1 field test and the source contains the adapters named above. No completed intelligence assessment is claimed. A written investigation using this board is planned work, not a result.</p>
+      </section>
+      <section>
+        <h2>Limitations</h2>
+        <p>The /map route in V1.6.1 is marked future. The public page asks not to be indexed. Local V1.7 is unpublished and is not described here as deployed functionality. Feeds can be empty, rate-limited, or geographically narrow. Finnish AIS does not describe worldwide shipping. This is independent software, not investigative employment.</p>
+      </section>
+      <section>
+        <h2>Professional competencies demonstrated</h2>
+        <p>Source fusion, explicit provenance, and a distinction between a monitor and a conclusion. This is independent project work, not investigative employment.</p>
+      </section>
+      <section>
+        <h2>Version and verification date</h2>
+        <p>Verified from local source and public pages on 6 December 2026. This page records what the software does. It does not add findings that the project has not produced.</p>
+      </section>
+      <p class="pf-note"><a href="../">Back to the portfolio</a></p>
+    </main>
+    <div data-wds-app-footer data-shell-depth="2"></div>
+  </div>
+  <script src="../../design-system/js/wds-build.js?v=50be5d3"></script>
+  <script src="../../design-system/js/wds.js?v=50be5d3" defer></script>
+</body>
+</html>
