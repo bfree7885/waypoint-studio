@@ -29,6 +29,7 @@ function walkHtml(dir, files = []) {
 }
 
 function silentRedirectHtml(canonical) {
+  const destination = canonical === "https://waypointstudio.org/" ? "/" : canonical;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -36,12 +37,12 @@ function silentRedirectHtml(canonical) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="${canonical}">
-  <meta http-equiv="refresh" content="0;url=${canonical}">
+  <meta http-equiv="refresh" content="0;url=${destination}">
   <title>Waypoint Studio</title>
-  <script>location.replace(${JSON.stringify(canonical)});</script>
+  <script>location.replace(${JSON.stringify(destination)});</script>
 </head>
 <body>
-  <p><a href="${canonical}">Continue to Waypoint Studio</a></p>
+  <p><a href="${destination}">Continue to Waypoint Studio</a></p>
 </body>
 </html>
 `;
