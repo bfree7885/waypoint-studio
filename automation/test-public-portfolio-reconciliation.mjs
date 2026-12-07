@@ -106,7 +106,26 @@ assert("DFD preserved", fs.existsSync(path.join(ROOT, "deep-forest-dispatch/inde
 assert("Deck honest status", /In development/.test(read("side-trails/waypoint-deck/index.html")));
 assert("Deck omits genealogy", !/Global Signals|archived Cyber|derived from/.test(read("side-trails/waypoint-deck/index.html")));
 
-assert("side-trails index redirects to Deck", isSilentRedirect(read("side-trails/index.html")) && /waypoint-deck/.test(read("side-trails/index.html")));
+const sideTrailsPage = read("side-trails/index.html");
+assert(
+  "side-trails index is the catalog, not a Deck redirect",
+  !isSilentRedirect(sideTrailsPage) &&
+    /wds-side-trails\.js/.test(sideTrailsPage) &&
+    /id="wst-grid-active"/.test(sideTrailsPage) &&
+    /noindex/i.test(sideTrailsPage)
+);
+const sideCatalog = JSON.parse(read("data/side-trails/catalog.json"));
+assert(
+  "side-trails catalog lists Deck and Global Watch",
+  Array.isArray(sideCatalog.projects) &&
+    sideCatalog.projects.some((p) => p.id === "waypoint-deck" && /waypoint-deck/.test(p.url || "")) &&
+    sideCatalog.projects.some((p) => p.id === "global-watch" && /global-watch/.test(p.url || ""))
+);
+assert(
+  "reconcile redirects leave the Side Trails catalog in place",
+  !/silentRedirectHtml\(DECK\)/.test(read("scripts/reconcile-public-portfolio.mjs")) &&
+    !/writeFileSync\(sideTrailsIndex/.test(read("scripts/reconcile-public-portfolio.mjs"))
+);
 assert("incubator is silent redirect", isSilentRedirect(read("incubator/index.html")));
 
 const trees = [

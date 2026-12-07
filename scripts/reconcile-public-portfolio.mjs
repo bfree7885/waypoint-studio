@@ -9,7 +9,8 @@
  * primary items must already be in the registry or the command fails.
  *
  * The "redirects" command still replaces discontinued public HTML with
- * silent redirects. It does not touch portfolio/.
+ * silent redirects. It does not touch portfolio/ or the Side Trails catalog.
+ * side-trails/index.html is the public catalog. It is not a Deck redirect.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -47,7 +48,6 @@ function silentRedirectHtml(canonical) {
 }
 
 const HOME = "https://waypointstudio.org/";
-const DECK = "https://waypointstudio.org/side-trails/waypoint-deck/";
 
 const DISCONTINUED_TREES = [
   "incubator",
@@ -131,8 +131,6 @@ if (command === "redirects" || command === "all") {
       count += 1;
     }
   }
-  const sideTrailsIndex = path.join(ROOT, "side-trails/index.html");
-  fs.writeFileSync(sideTrailsIndex, silentRedirectHtml(DECK));
-  count += 1;
-  console.log("Wrote silent redirects for", count, "HTML files");
+  console.log("Wrote silent redirects for", count, "discontinued HTML files");
+  console.log("Left side-trails/index.html as the Side Trails catalog");
 }
