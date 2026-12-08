@@ -5,7 +5,7 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:55:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:43:44 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-photography.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
@@ -101,36 +101,72 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/is
     <author>NASA</author>
   </item>
   <item>
-    <title>Hubble Spots Sea of Stars</title>
-    <link>https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/</guid>
-    <pubDate>Tue, 01 Dec 2026 16:14:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
-
-Summary: Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
-    <category domain="geographic">Global</category>
-    <author>NASA</author>
-  </item>
-  <item>
-    <title>Nancy Grace Roman space telescope 1st images released Monday!</title>
+    <title>Nancy Grace Roman space telescope 1st images revealed!</title>
     <link>https://earthsky.org/space/nancy-grace-roman-space-telescope/</link>
     <guid isPermaLink="true">https://earthsky.org/space/nancy-grace-roman-space-telescope/</guid>
-    <pubDate>Mon, 07 Dec 2026 21:37:56 GMT</pubDate>
+    <pubDate>Tue, 08 Dec 2026 11:53:14 GMT</pubDate>
     <source url="https://earthsky.org/">EarthSky Communications</source>
     <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
 
-Summary: NASA revealed the 1st images from the Nancy Grace Roman Space Telescope today! See the stunning images of our galaxy and beyond here. The post Nancy Grace Roman space telescope 1st images released Monday! first appeared on EarthSky .
+Summary: NASA has revealed the 1st images from the Nancy Grace Roman Space Telescope! See the stunning images of our galaxy and beyond here. The post Nancy Grace Roman space telescope 1st images revealed! first appeared on EarthSky .
 
 Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
 Read the original article at the publisher: https://earthsky.org/space/nancy-grace-roman-space-telescope/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Your earliest sunset comes before the winter solstice</title>
+    <link>https://earthsky.org/tonight/earliest-sunset-today-but-not-shortest-day/</link>
+    <guid isPermaLink="true">https://earthsky.org/tonight/earliest-sunset-today-but-not-shortest-day/</guid>
+    <pubDate>Tue, 08 Dec 2026 11:24:40 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: The solstice comes on December 21, 2026, at 20:50 UTC. Does that coincide with your earliest sunset? Probably not. It depends on where you live. The post Your earliest sunset comes before the winter solstice first appeared on EarthSky .
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/tonight/earliest-sunset-today-but-not-shortest-day/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Sun news: The spacecraft that sailed on sunlight</title>
+    <link>https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</link>
+    <guid isPermaLink="true">https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</guid>
+    <pubDate>Tue, 08 Dec 2026 10:40:40 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Sun news December 8, 2026: 16 years ago today, the IKAROS solar sail cruised past Venus, pushed by sunlight alone. How can light push a spacecraft? The post Sun news: The spacecraft that sailed on sunlight first appeared on EarthSky .
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>The Orion Nebula (M42) is a starry nursery</title>
+    <link>https://earthsky.org/clusters-nebulae-galaxies/orion-nebula-jewel-in-orions-sword/</link>
+    <guid isPermaLink="true">https://earthsky.org/clusters-nebulae-galaxies/orion-nebula-jewel-in-orions-sword/</guid>
+    <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: You can see the Orion Nebula as a fuzzy spot in the sky using just your eyes. It&apos;s really a vast cloud in space where new stars are forming. Learn more. The post The Orion Nebula (M42) is a starry nursery first appeared on EarthSky .
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/clusters-nebulae-galaxies/orion-nebula-jewel-in-orions-sword/</description>
     <category>Astronomy and Night Sky</category>
     <category>Environmental Science</category>
     <category domain="geographic">Global</category>
@@ -155,20 +191,19 @@ Read the original article at the publisher: https://earthsky.org/earth/the-tarsi
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>Sun news: 2 Blue Marbles, 54 years apart</title>
-    <link>https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</link>
-    <guid isPermaLink="true">https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</guid>
-    <pubDate>Mon, 07 Dec 2026 10:44:15 GMT</pubDate>
+    <title>Visible planets and December night sky guide</title>
+    <link>https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</link>
+    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</guid>
+    <pubDate>Tue, 08 Dec 2026 11:45:00 GMT</pubDate>
     <source url="https://earthsky.org/">EarthSky Communications</source>
     <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
 
-Summary: Sun news December 7, 2026: In 1972, Apollo 17 saw a sunlit Earth. In 2026, Artemis II saw its night side, crowned with auroras. Two Blue Marbles! The post Sun news: 2 Blue Marbles, 54 years apart first appeared on EarthSky .
+Summary: Visible planets and night sky guide: The Geminid meteor shower is one of the year’s best. Here&apos;s how to spot the most meteors. The post Visible planets and December night sky guide first appeared on EarthSky .
 
-Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
-Read the original article at the publisher: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</description>
+Read the original article at the publisher: https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</description>
     <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
     <category domain="geographic">Global</category>
     <author>EarthSky Communications</author>
   </item>
@@ -227,23 +262,6 @@ Read the original article at the publisher: https://earthsky.org/astronomy-essen
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>Visible planets and December night sky guide</title>
-    <link>https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</link>
-    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:46 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Visible planets and night sky guide: The Geminid meteor shower is one of the year’s best. Here&apos;s how to spot the most meteors. The post Visible planets and December night sky guide first appeared on EarthSky .
-
-Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</description>
-    <category>Astronomy and Night Sky</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
     <title>Can wooden satellites solve our space junk pollution problem?</title>
     <link>https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</link>
     <guid isPermaLink="true">https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</guid>
@@ -262,22 +280,22 @@ Read the original article at the publisher: https://earthsky.org/space/wooden-sa
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>Orange Aldebaran is Taurus the Bull’s fiery eye</title>
-    <link>https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</link>
-    <guid isPermaLink="true">https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</guid>
-    <pubDate>Fri, 04 Dec 2026 10:15:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+    <title>Hubble Spots Sea of Stars</title>
+    <link>https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/</guid>
+    <pubDate>Tue, 01 Dec 2026 16:14:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
 
-Summary: Aldebaran is an enormous star that marks one of the eyes of Taurus the Bull. It&apos;s best viewed in Northern Hemisphere winter and spring. The post Orange Aldebaran is Taurus the Bull’s fiery eye first appeared on EarthSky .
+Summary: Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.
 
-Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
-Read the original article at the publisher: https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodshot-eye/</description>
+Read the original article at the publisher: https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/</description>
     <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
+    <category>Nature Photography</category>
     <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
+    <author>NASA</author>
   </item>
   <item>
     <title>Artemis III Astronaut Andre Douglas Visits VAB</title>
@@ -406,24 +424,6 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/na
     <author>NASA</author>
   </item>
   <item>
-    <title>Space Selfie</title>
-    <link>https://www.nasa.gov/image-detail/iss075e0253155/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/iss075e0253155/</guid>
-    <pubDate>Tue, 17 Nov 2026 16:52:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
-
-Summary: Space Selfie. NASA astronaut and Expedition 75 flight engineer Anil Menon takes an out-of-this-world “space selfie.”
-
-Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.nasa.gov/image-detail/iss075e0253155/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
-    <category domain="geographic">Global</category>
-    <author>NASA</author>
-  </item>
-  <item>
     <title>Midwestern City Lights</title>
     <link>https://www.nasa.gov/image-detail/iss075e0227352/</link>
     <guid isPermaLink="true">https://www.nasa.gov/image-detail/iss075e0227352/</guid>
@@ -455,6 +455,24 @@ Waypoint’s Take: An outdoor reader can treat this as field context — treat v
 
 Read the original article at the publisher: https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/</description>
     <category>Astronomy and Night Sky</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
+  </item>
+  <item>
+    <title>Space Selfie</title>
+    <link>https://www.nasa.gov/image-detail/iss075e0253155/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/iss075e0253155/</guid>
+    <pubDate>Tue, 17 Nov 2026 16:52:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: Space Selfie. NASA astronaut and Expedition 75 flight engineer Anil Menon takes an out-of-this-world “space selfie.”
+
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/iss075e0253155/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
     <category domain="geographic">Global</category>
     <author>NASA</author>
   </item>

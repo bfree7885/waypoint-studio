@@ -5,29 +5,10 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint-curated regional outdoor and environmental reporting for the Hudson Valley, Catskills, Poconos, and Northeast. Original publishers remain the destination.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:55:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:43:44 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-local.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
-  <item>
-    <title>As El Niño looms, NOAA debuts experimental northeast Pacific regional ocean forecast</title>
-    <link>https://phys.org/news/2026-12-el-nio-looms-noaa-debuts.html</link>
-    <guid isPermaLink="true">https://phys.org/news/2026-12-el-nio-looms-noaa-debuts.html</guid>
-    <pubDate>Mon, 07 Dec 2026 19:00:01 GMT</pubDate>
-    <source url="https://phys.org/">Phys.org</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Phys.org.
-
-Summary: As the strongest El Niño on record builds to peak intensity, NOAA has launched its first-ever experimental, high-resolution seasonal ocean forecasts for the northeast Pacific, including the entire west coast of North America.
-
-Waypoint’s Take: Outside in the Northeast, this matters because it can change what you watch for: compare forecast cues with what the sky, wind, and ground feel like before you commit to a route. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://phys.org/news/2026-12-el-nio-looms-noaa-debuts.html</description>
-    <category>Weather</category>
-    <category>Seasonal Nature</category>
-    <category domain="geographic">Northeast</category>
-    <category domain="geographic">National</category>
-    <author>Phys.org</author>
-  </item>
   <item>
     <title>10 unusual sights captured by NOAA’s GOES-R satellites</title>
     <link>https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext</link>
@@ -67,6 +48,25 @@ Read the original article at the publisher: https://www.outdoors.org/resources/a
     <author>Appalachian Mountain Club</author>
   </item>
   <item>
+    <title>Adirondack food resources: Pantries, drives and community dinners</title>
+    <link>https://www.adirondackexplorer.org/communities/food-and-farms/adirondack-food-resources-pantries-drives-and-community-dinners/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/food-and-farms/adirondack-food-resources-pantries-drives-and-community-dinners/</guid>
+    <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: A collaboration between The Heart Network and the Tupper Lake Community Food Pantry has enhanced health options at the pantry, as well as the installation of new shelving that helps staff and volunteers better organize food items. &quot; data-image-caption=&quot; Food pantry shelves. Explorer file photo.
+
+Waypoint’s Take: For someone heading outside in the Adirondacks, the useful question is observational: use it as a planning note for footing, closures, and seasonal trail conditions. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/communities/food-and-farms/adirondack-food-resources-pantries-drives-and-community-dinners/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Adirondacks</category>
+    <author>Adirondack Explorer</author>
+  </item>
+  <item>
     <title>Adirondack communities declare state of emergency following overnight storm</title>
     <link>https://www.adirondackexplorer.org/communities/overnight-storm-closes-route-86-between-lake-placid-saranac-lake/</link>
     <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/overnight-storm-closes-route-86-between-lake-placid-saranac-lake/</guid>
@@ -74,7 +74,7 @@ Read the original article at the publisher: https://www.outdoors.org/resources/a
     <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
     <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
 
-Summary: On State Route 86 in Ray Brook, crews clean up debris on road between Saranac Lake and Lake Placid. Photo by Carol MacKinnon &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/12/IMG_4475-scaled-e1796661814446.png?fit=780%2C520&amp;ssl=1&quot; /&gt; Fallen trees close Route 86 between Lake Placid, Saranac Lake as thousands across Adirondacks are without power.
+Summary: Knocked down power lines. Photo by Nancie Battaglia &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/12/IMG_4539.jpg?fit=780%2C514&amp;ssl=1&quot; /&gt; Fallen trees close Route 86 between Lake Placid, Saranac Lake as thousands across Adirondacks are without power.
 
 Waypoint’s Take: For someone heading outside in the Adirondacks, the useful question is observational: use the report as a planning signal — precipitation, wind, and visibility change what is safe and worth noticing. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
@@ -96,63 +96,6 @@ Summary: Boat builder Allsion Warner works on an Adirondack Guideboat at the Adi
 Waypoint’s Take: An outdoor reader in the Adirondacks can treat this as field context — pair the report with live conditions so you do not over-trust a single headline. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
 Read the original article at the publisher: https://www.adirondackexplorer.org/communities/history/guiding-the-craft-forward-the-history-of-the-adirondack-guideboat/</description>
-    <category>Regional News</category>
-    <category>Conservation</category>
-    <category>Hiking and Trails</category>
-    <category domain="geographic">Adirondacks</category>
-    <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>19th century Moriah: Layoffs at the mines</title>
-    <link>https://www.adirondackexplorer.org/communities/history/19th-century-moriah-layoffs-at-the-mines/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/history/19th-century-moriah-layoffs-at-the-mines/</guid>
-    <pubDate>Sun, 06 Dec 2026 17:00:00 GMT</pubDate>
-    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
-
-Summary: Miners work in Moriah. Photo courtesy of Adirondack History Museum. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2025/09/moriahminers-edited.jpg?fit=780%2C609&amp;ssl=1&quot; /&gt; In the late 1880s, in Moriah, nearly 100 single workers were laid off, with the goal to retain married men as employees
-
-Waypoint’s Take: Outside in the Adirondacks, this matters because it can change what you watch for: weigh trail surface, water crossings, access, and recent weather before committing to a route. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.adirondackexplorer.org/communities/history/19th-century-moriah-layoffs-at-the-mines/</description>
-    <category>Regional News</category>
-    <category>Conservation</category>
-    <category>Hiking and Trails</category>
-    <category domain="geographic">Adirondacks</category>
-    <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>Latest news headlines</title>
-    <link>https://www.adirondackexplorer.org/adirondacks-almanack/latest-news-headlines-185/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/adirondacks-almanack/latest-news-headlines-185/</guid>
-    <pubDate>Sun, 06 Dec 2026 13:00:00 GMT</pubDate>
-    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
-
-Summary: Available feed details are too limited to form a reliable summary. Open the original article for the publisher’s full reporting.
-
-Waypoint’s Take: No Waypoint analysis is available — the feed provided too little context to ground a field take.
-
-Read the original article at the publisher: https://www.adirondackexplorer.org/adirondacks-almanack/latest-news-headlines-185/</description>
-    <category>Regional News</category>
-    <category>Conservation</category>
-    <category>Hiking and Trails</category>
-    <category domain="geographic">Adirondacks</category>
-    <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>Food insecurity on the rise in the North Country</title>
-    <link>https://www.adirondackexplorer.org/communities/government/food-insecurity-on-the-rise-in-the-north-country/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/government/food-insecurity-on-the-rise-in-the-north-country/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:30:00 GMT</pubDate>
-    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
-
-Summary: Volunteers at the Lake Placid Thrive and Thrift food pantry distributing Thanksgiving meals. Photo provided by Jim Koenig &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/12/Thrive-and-Thrift-2.jpg?fit=780%2C585&amp;ssl=1&quot; /&gt; Local organizations report generosity, even as SNAP changes strain local governments and families.
-
-Waypoint’s Take: For someone heading outside in the Adirondacks, the useful question is observational: use it as a planning note for footing, closures, and seasonal trail conditions. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.adirondackexplorer.org/communities/government/food-insecurity-on-the-rise-in-the-north-country/</description>
     <category>Regional News</category>
     <category>Conservation</category>
     <category>Hiking and Trails</category>
@@ -232,6 +175,63 @@ Read the original article at the publisher: https://www.outdoors.org/resources/a
     <author>Appalachian Mountain Club</author>
   </item>
   <item>
+    <title>Inspector general finds systemic failures at SUNY Canton</title>
+    <link>https://www.adirondackexplorer.org/adirondacks-almanack/suny-canton-failings/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/adirondacks-almanack/suny-canton-failings/</guid>
+    <pubDate>Tue, 08 Dec 2026 20:23:33 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: Inspector general finds systemic failures at SUNY Canton. SUNY Canton logo &quot; data-image-caption=&quot;&quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/12/images.png?fit=250%2C250&amp;ssl=1&quot; /&gt; Findings reveal mishandling of faculty misconduct; recommendations include requiring public integrity training across state government
+
+Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — pair the report with live conditions so you do not over-trust a single headline. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/adirondacks-almanack/suny-canton-failings/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Northeast</category>
+    <author>Adirondack Explorer</author>
+  </item>
+  <item>
+    <title>Headed to Congress, Anthony Constantino stepping down as Sticker Mule CEO</title>
+    <link>https://www.adirondackexplorer.org/communities/government/headed-to-congress-anthony-constantino-stepping-down-as-sticker-mule-ceo/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/government/headed-to-congress-anthony-constantino-stepping-down-as-sticker-mule-ceo/</guid>
+    <pubDate>Tue, 08 Dec 2026 15:45:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: Anthony Constantino, congressman-elect in New York’s 21st District, will be stepping down as CEO of Sticker Mule. Photo by Jim Franco/Times Union &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/12/ac4.webp?fit=780%2C520&amp;ssl=1&quot; /&gt; The CEO said he is resigning to focus on his newly elected role as a member of Congress.
+
+Waypoint’s Take: For someone heading outside in the Northeast, the useful question is observational: use it as a planning note for footing, closures, and seasonal trail conditions. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/communities/government/headed-to-congress-anthony-constantino-stepping-down-as-sticker-mule-ceo/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Northeast</category>
+    <author>Adirondack Explorer</author>
+  </item>
+  <item>
+    <title>COMMENTARY: Most who smoke are told to quit but only half are offered help</title>
+    <link>https://www.adirondackexplorer.org/commentary/commentary-most-who-smoke-are-told-to-quit-but-only-half-are-offered-help/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/commentary/commentary-most-who-smoke-are-told-to-quit-but-only-half-are-offered-help/</guid>
+    <pubDate>Tue, 08 Dec 2026 13:00:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
+
+Summary: Adult smoking has dropped more than 9% in New York State. Photo courtesy of Wikimedia Commons. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/04/E-Cigarette-Electronic_Cigarette-E-Cigs-E-Liquid-Vaping-Stop_Smoking-Quit_Smoking_16272143521.jpg?fit=640%2C427&amp;ssl=1&quot; /&gt; Getting help is an essential part of quitting smoking, particularly in more isolated, rural areas such as the North Country
+
+Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — pair the report with live conditions so you do not over-trust a single headline. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.adirondackexplorer.org/commentary/commentary-most-who-smoke-are-told-to-quit-but-only-half-are-offered-help/</description>
+    <category>Regional News</category>
+    <category>Conservation</category>
+    <category>Hiking and Trails</category>
+    <category domain="geographic">Northeast</category>
+    <author>Adirondack Explorer</author>
+  </item>
+  <item>
     <title>NCCC to host SUNY Reconnect info sessions</title>
     <link>https://www.adirondackexplorer.org/communities/nccc-to-host-suny-reconnect-info-sessions/</link>
     <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/nccc-to-host-suny-reconnect-info-sessions/</guid>
@@ -244,44 +244,6 @@ Summary: SUNY Reconnect provides free associates degrees. Photo courtesy of NCCC
 Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — pair the report with live conditions so you do not over-trust a single headline. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
 Read the original article at the publisher: https://www.adirondackexplorer.org/communities/nccc-to-host-suny-reconnect-info-sessions/</description>
-    <category>Regional News</category>
-    <category>Conservation</category>
-    <category>Hiking and Trails</category>
-    <category domain="geographic">Northeast</category>
-    <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>A Twin Ponds fishing account from 1875</title>
-    <link>https://www.adirondackexplorer.org/communities/history/longitudinal-a-twin-ponds-fishing-account-from-1875/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/history/longitudinal-a-twin-ponds-fishing-account-from-1875/</guid>
-    <pubDate>Sun, 06 Dec 2026 21:00:00 GMT</pubDate>
-    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
-
-Summary: The original fishing account appeared in the Malone Palladium in 1875. Photo courtesy of J. Kelly Nolan. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-9.11.10-AM.png?fit=780%2C877&amp;ssl=1&quot; /&gt; An original account of fishing from the 1870s provides a picture of an idyllic experience and more than 500 catches
-
-Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — pair the report with live conditions so you do not over-trust a single headline. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.adirondackexplorer.org/communities/history/longitudinal-a-twin-ponds-fishing-account-from-1875/</description>
-    <category>Regional News</category>
-    <category>Conservation</category>
-    <category>Hiking and Trails</category>
-    <category domain="geographic">Northeast</category>
-    <author>Adirondack Explorer</author>
-  </item>
-  <item>
-    <title>Where I went this week: North Creek</title>
-    <link>https://www.adirondackexplorer.org/communities/where-i-went-this-week-north-creek/</link>
-    <guid isPermaLink="true">https://www.adirondackexplorer.org/communities/where-i-went-this-week-north-creek/</guid>
-    <pubDate>Sat, 05 Dec 2026 21:00:00 GMT</pubDate>
-    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
-
-Summary: The Ski Bowl Lodge in North Creek features a restaurant, seating area and space for skiers to unpack their gear. Photo by Ezra Maille. &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2026/12/DSC6030.jpg?fit=780%2C520&amp;ssl=1&quot; /&gt; A tour of the Ski Bowl lodge and a first look at the zipcoaster
-
-Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — pair the report with live conditions so you do not over-trust a single headline. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://www.adirondackexplorer.org/communities/where-i-went-this-week-north-creek/</description>
     <category>Regional News</category>
     <category>Conservation</category>
     <category>Hiking and Trails</category>
@@ -306,6 +268,24 @@ Read the original article at the publisher: https://www.weather.gov/safety/</des
     <author>National Weather Service Albany</author>
   </item>
   <item>
+    <title>2026 Top Wins for Birds in the Mid-Atlantic</title>
+    <link>https://www.audubon.org/mid-atlantic/news/2026-top-wins-birds-mid-atlantic</link>
+    <guid isPermaLink="true">https://www.audubon.org/mid-atlantic/news/2026-top-wins-birds-mid-atlantic</guid>
+    <pubDate>Mon, 07 Dec 2026 19:40:26 GMT</pubDate>
+    <source url="https://www.audubon.org/">National Audubon Society</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
+
+Summary: Over the past year, we achieved significant milestones across the Mid-Atlantic region in support of the National Audubon Society&apos;s Flight Plan to reverse the global decline of birds. From advancing...
+
+Waypoint’s Take: An outdoor reader in the Northeast can treat this as field context — look for habitat edges and stopover cues the story points toward, without assuming every bird will appear. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.audubon.org/mid-atlantic/news/2026-top-wins-birds-mid-atlantic</description>
+    <category>Birds</category>
+    <category domain="geographic">Northeast</category>
+    <category domain="geographic">Global</category>
+    <author>National Audubon Society</author>
+  </item>
+  <item>
     <title>A Summer of Science: AMC’s 2026 Research Interns</title>
     <link>https://www.outdoors.org/resources/amc-outdoors/conservation-and-climate/amcs-2026-research-interns/</link>
     <guid isPermaLink="true">https://www.outdoors.org/resources/amc-outdoors/conservation-and-climate/amcs-2026-research-interns/</guid>
@@ -323,24 +303,6 @@ Read the original article at the publisher: https://www.outdoors.org/resources/a
     <category>Seasonal Nature</category>
     <category domain="geographic">Northeast</category>
     <author>Appalachian Mountain Club</author>
-  </item>
-  <item>
-    <title>Intermittent Phone Outages at BTV</title>
-    <link>https://www.weather.gov/btv/contactus</link>
-    <guid isPermaLink="true">https://www.weather.gov/btv/contactus</guid>
-    <pubDate>Sat, 12 Feb 2022 13:41:10 GMT</pubDate>
-    <source url="https://www.weather.gov/btv/">National Weather Service Burlington</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Weather Service Burlington.
-
-Summary: Available feed details are too limited to form a reliable summary. Open the original article for the publisher’s full reporting.
-
-Waypoint’s Take: No Waypoint analysis is available — the feed provided too little context to ground a field take.
-
-Read the original article at the publisher: https://www.weather.gov/btv/contactus</description>
-    <category>Weather</category>
-    <category>Outdoor Safety</category>
-    <category domain="geographic">Northeast</category>
-    <author>National Weather Service Burlington</author>
   </item>
   <item>
     <title>2026-2027 Winter Skywarn Spotter Training Schedule</title>
@@ -361,22 +323,21 @@ Read the original article at the publisher: https://www.weather.gov/aly/skywarn<
     <author>National Weather Service Albany</author>
   </item>
   <item>
-    <title>Wind Advisory in Effect for Parts of Northern New York and South Central Vermont Until 4 AM Tuesday</title>
-    <link>https://www.weather.gov/btv/headline1</link>
-    <guid isPermaLink="true">https://www.weather.gov/btv/headline1</guid>
-    <pubDate>Mon, 24 Apr 2017 17:00:19 GMT</pubDate>
-    <source url="https://www.weather.gov/btv/">National Weather Service Burlington</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Weather Service Burlington.
+    <title>Good news for hemlocks: Adelgid-eating beetles are thriving on Lake George</title>
+    <link>https://www.adirondackexplorer.org/environment/invasive-species/predator-beetles-thriving-in-fight-against-hemlock-woolly-adelgid/</link>
+    <guid isPermaLink="true">https://www.adirondackexplorer.org/environment/invasive-species/predator-beetles-thriving-in-fight-against-hemlock-woolly-adelgid/</guid>
+    <pubDate>Tue, 08 Dec 2026 11:30:00 GMT</pubDate>
+    <source url="https://www.adirondackexplorer.org/">Adirondack Explorer</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Adirondack Explorer.
 
-Summary: The feed provided a headline only. Waypoint cannot form a reliable summary from that alone — open the original publisher page for details.
+Summary: Jasmine Schmidt, with the New York State Hemlock Intiative, releases predator beetles to eat invasive hemlock woolly adlegid on Oct. 27, 2022 at Paradise Bay on Lake George. Photo by Gwendolyn Craig &quot; data-large-file=&quot;https://i0.wp.com/www.adirondackexplorer.org/wp-content/uploads/2022/10/paradisebay11-scaled.jpg?fit=780%2C520&amp;ssl=1&quot; /&gt; The New York State Hemlock Initiative plans more beetle releases before year’s end
 
-Waypoint’s Take: Outside in the Northeast, this matters because it can change what you watch for: compare forecast cues with what the sky, wind, and ground feel like before you commit to a route. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+Waypoint’s Take: Outside in the Northeast, this matters because it can change what you watch for: compare leaf stage, understory color, and canopy density with your usual routes. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
-Read the original article at the publisher: https://www.weather.gov/btv/headline1</description>
-    <category>Weather</category>
-    <category>Outdoor Safety</category>
+Read the original article at the publisher: https://www.adirondackexplorer.org/environment/invasive-species/predator-beetles-thriving-in-fight-against-hemlock-woolly-adelgid/</description>
+    <category>Forests and Plants</category>
     <category domain="geographic">Northeast</category>
-    <author>National Weather Service Burlington</author>
+    <author>Adirondack Explorer</author>
   </item>
   <item>
     <title>Northeast Fall Foliage Tracker 2026: When and Where to See Peak Colors</title>
