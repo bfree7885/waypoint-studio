@@ -5,7 +5,7 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:43:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:20:47 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-articles.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
@@ -902,22 +902,23 @@ Read the original article at the publisher: https://www.audubon.org/news/169-mil
     <author>National Audubon Society</author>
   </item>
   <item>
-    <title>No Hurricanes Last Season Provides a Nesting Boost</title>
-    <link>https://www.audubon.org/florida/news/no-hurricanes-last-season-provides-nesting-boost</link>
-    <guid isPermaLink="true">https://www.audubon.org/florida/news/no-hurricanes-last-season-provides-nesting-boost</guid>
-    <pubDate>Wed, 02 Dec 2026 06:03:39 GMT</pubDate>
-    <source url="https://www.audubon.org/">National Audubon Society</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: National Audubon Society.
+    <title>Blazed Trails and Blaze Orange: Hiker Safety During Hunting Season</title>
+    <link>https://www.outdoors.org/resources/amc-outdoors/outdoor-resources/hiker-safety-during-hunting-season/</link>
+    <guid isPermaLink="true">https://www.outdoors.org/resources/amc-outdoors/outdoor-resources/hiker-safety-during-hunting-season/</guid>
+    <pubDate>Tue, 20 Oct 2026 14:53:31 GMT</pubDate>
+    <source url="https://www.outdoors.org/">Appalachian Mountain Club</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: Appalachian Mountain Club.
 
-Summary: In what has become rare in the Sunshine State, hurricanes did not cause negative impacts in Florida during the 2025-2026 Bald Eagle nesting season. Lack of disturbance combined with cold weather...
+Summary: At work, AMC director of trails Alex DeLucia demonstrates how to safely wield dangerous equipment; chainsaws and bowsaws, pickaxes and Pulaskis. On his days off, he trades power tools for a bow and arrow and... Read More The post Blazed Trails and Blaze Orange: Hiker Safety During Hunting Season appeared first on Appalachian Mountain Club (AMC) .
 
-Waypoint’s Take: For someone heading outside, the useful question is observational: use the report as a planning signal — precipitation, wind, and visibility change what is safe and worth noticing. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+Waypoint’s Take: Outside in the Northeast, this matters because it can change what you watch for: treat the notice as a caution to verify conditions, access, and gear before you go out. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
 
-Read the original article at the publisher: https://www.audubon.org/florida/news/no-hurricanes-last-season-provides-nesting-boost</description>
-    <category>Weather</category>
-    <category>Birds</category>
-    <category domain="geographic">National</category>
-    <author>National Audubon Society</author>
+Read the original article at the publisher: https://www.outdoors.org/resources/amc-outdoors/outdoor-resources/hiker-safety-during-hunting-season/</description>
+    <category>Hiking and Trails</category>
+    <category>Outdoor Safety</category>
+    <category>Seasonal Nature</category>
+    <category domain="geographic">Northeast</category>
+    <author>Appalachian Mountain Club</author>
   </item>
   </channel>
 </rss>
