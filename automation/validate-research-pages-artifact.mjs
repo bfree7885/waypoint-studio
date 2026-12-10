@@ -138,8 +138,19 @@ function main() {
       }
       if (!existsTarget(abs)) fail(errors, rel + " missing dependency: " + ref);
     }
-    if (/terrain-schematic|assets\/images\/hero\.jpg|WSI-\d/.test(text)) {
-      fail(errors, rel + " contains a removed graphic, missing hero image, or investigation identifier");
+    if (/terrain-schematic|assets\/images\/hero\.jpg/.test(text)) {
+      fail(errors, rel + " contains a removed graphic or missing hero image");
+    }
+    const identifiers = text.match(/WSI-\d+/g) || [];
+    const identifierPages = new Set(["investigations/index.html", "investigations/wsi-005/index.html"]);
+    if (identifiers.some((id) => id !== "WSI-005")) {
+      fail(errors, rel + " publishes an investigation other than WSI-005");
+    }
+    if (identifiers.length && !identifierPages.has(rel)) {
+      fail(errors, rel + " publishes an investigation identifier");
+    }
+    if (/WaypointResearch|EVIDENCE_REGISTER|guilty plea|Lacey Act|\$[0-9]/.test(text)) {
+      fail(errors, rel + " publishes restricted research material");
     }
     if (/BEGIN (RSA |OPENSSH )?PRIVATE KEY|AKIA[0-9A-Z]{16}|xox[baprs]-/.test(text)) {
       fail(errors, rel + " contains a credential pattern");

@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://waypointstudio.org/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://waypointstudio.org/investigations/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://waypointstudio.org/investigations/wsi-005/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://waypointstudio.org/research/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://waypointstudio.org/intelligence/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://waypointstudio.org/case-updates/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>

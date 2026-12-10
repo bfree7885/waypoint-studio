@@ -29,6 +29,7 @@ function resolveExpectedShort() {
 const CRITICAL = [
   "/",
   "/investigations/",
+  "/investigations/wsi-005/",
   "/research/",
   "/intelligence/",
   "/case-updates/",

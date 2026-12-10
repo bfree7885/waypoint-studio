@@ -202,10 +202,9 @@ assert(
 );
 
 assert("Scenes omitted from primary nav", !navReg.studioPrimaryNav.some((i) => i.id === "scenes"));
-assert("Scenes still a contact app", (contact.apps || []).some((a) => a.id === "scenes"));
 assert(
-  "contact documents Scenes compatibility",
-  /unpublished Scenes URLs stay reachable/i.test(contact.scenesContactCompatibility || "")
+  "contact app menu omits unpublished Scenes",
+  !(contact.apps || []).some((a) => a.id === "scenes" || a.id === "photo-coach" || a.id === "scene-builder")
 );
 
 const articles = JSON.parse(read("data/articles/articles.json"));

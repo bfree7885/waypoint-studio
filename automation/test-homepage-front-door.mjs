@@ -49,8 +49,10 @@ async function staticChecks() {
   else pass("Shed Hunting entry");
   if (/apps\/scenes\//.test(html)) fail("homepage still features Scenes");
   else pass("Scenes omitted from homepage");
-  if (!/No investigation has been published/.test(html)) fail("missing honest empty state");
-  else pass("honest empty state");
+  if (!/American Eel Trafficking/.test(html) || !/href="investigations\/wsi-005\/"/.test(html)) fail("missing featured investigation");
+  else pass("featured investigation");
+  if (/No investigation has been published/.test(html)) fail("homepage still says nothing is published");
+  else pass("homepage no longer claims an empty investigation list");
   if (/side-trails\/waypoint-deck\//.test(html)) fail("homepage still features Deck");
   else pass("Deck omitted from homepage");
   if (/side-trails\/openroad-pa|OpenRoad PA —|SignalTerrain<\/a>|Global Signals<\/a>/.test(html) &&
@@ -139,7 +141,7 @@ async function browserChecks() {
           nav,
           hasMission: /Environmental & Wildlife Investigations/.test(text),
           hasShedHunting: /Shed Hunting/.test(text),
-          hasEmpty: /No investigation has been published/.test(text),
+          hasFeatured: /American Eel Trafficking/.test(text),
           hasCreed: /Public sources\. Transparent methodology\. Evidence-based research\./.test(text),
           footer: [...document.querySelectorAll('.was-footer a')].map(a => a.textContent.trim()).join('|')
         };
@@ -155,7 +157,7 @@ async function browserChecks() {
       fail(`research nav incomplete @${w}: ${v.nav}`);
     } else pass(`research nav @${w}`);
     if (v.hOverflow) fail(`horizontal overflow @${w}`); else pass(`no h-overflow @${w}`);
-    if (!v.hasMission || !v.hasShedHunting || !v.hasEmpty || !v.hasCreed) fail(`content incomplete @${w}`);
+    if (!v.hasMission || !v.hasShedHunting || !v.hasFeatured || !v.hasCreed) fail(`content incomplete @${w}`);
     else pass(`content complete @${w}`);
     if (v.footer !== "Contact|Support|Privacy|Terms") fail(`footer @${w}: ${v.footer}`);
     else pass(`footer @${w}`);

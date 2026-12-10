@@ -13,6 +13,7 @@ const pages = [
   "index.html",
   "about.html",
   "investigations/index.html",
+  "investigations/wsi-005/index.html",
   "research/index.html",
   "intelligence/index.html",
   "case-updates/index.html",
@@ -49,8 +50,10 @@ if (!/Research Methodology/.test(home) || !/href="methodology\/"/.test(home)) fa
 else pass("home methodology action");
 if (/data-rs-visual=|<svg[\s>]|terrain-schematic/.test(home)) fail("homepage graphic still present");
 else pass("homepage graphic removed");
-if (!/No investigation has been published/.test(home)) fail("home publication status");
-else pass("home publication status");
+if (!/American Eel Trafficking/.test(home) || !/href="investigations\/wsi-005\/"/.test(home)) fail("home featured investigation");
+else pass("home featured investigation");
+if (/No investigation has been published/.test(home)) fail("home still says nothing is published");
+else pass("home no longer claims an empty investigation list");
 if (!/Public sources\. Transparent methodology\. Evidence-based research\./.test(home)) fail("home methodology statement");
 else pass("home methodology statement");
 if (!/https:\/\/shedhunting\.org\//.test(home)) fail("home missing Shed Hunting");
@@ -118,17 +121,36 @@ if (!studioNav.some((item) => item.id === "sheds" && item.href === "https://shed
 } else pass("Shed Hunting host link preserved");
 
 const publicPages = pages.concat(["support.html", "contact.html", "privacy.html", "terms.html"]);
+const identifierPages = new Set(["investigations/index.html", "investigations/wsi-005/index.html"]);
 for (const rel of publicPages) {
   const html = read(rel);
-  if (/WSI-\d/.test(html)) fail(rel + " publishes an investigation identifier");
+  const identifiers = html.match(/WSI-\d+/g) || [];
+  if (identifiers.some((id) => id !== "WSI-005")) fail(rel + " publishes an unpublished investigation identifier");
+  else if (identifiers.length && !identifierPages.has(rel)) fail(rel + " publishes an investigation identifier");
+  else if (identifierPages.has(rel) && !identifiers.includes("WSI-005")) fail(rel + " missing WSI-005");
 }
+const investigation = read("investigations/wsi-005/index.html");
+for (const fact of [
+  "American Eel Trafficking",
+  "Wildlife Crime and Conservation",
+  "Active Investigation",
+  "December 2026",
+  "Operation Broken Glass",
+  "No final investigative conclusions have been published."
+]) {
+  if (!investigation.includes(fact)) fail("investigation page missing " + fact);
+  else pass("investigation page " + fact);
+}
+if (/WaypointResearch|EVIDENCE_REGISTER|guilty plea|Lacey Act|\$[0-9]/.test(investigation)) {
+  fail("investigation page publishes restricted research material");
+} else pass("investigation page omits restricted research material");
 const aboutHits = publicPages.filter((rel) => /not a law enforcement agency/i.test(read(rel)));
 if (aboutHits.length !== 1 || aboutHits[0] !== "about.html") {
   fail("law-enforcement disclaimer appears on " + aboutHits.join(","));
 } else pass("disclaimer only on about");
 
 const sitemap = read("sitemap.xml");
-for (const loc of ["/investigations/", "/research/", "/intelligence/", "/case-updates/", "/tools/", "/methodology/", "/about.html"]) {
+for (const loc of ["/investigations/", "/investigations/wsi-005/", "/research/", "/intelligence/", "/case-updates/", "/tools/", "/methodology/", "/about.html"]) {
   if (!sitemap.includes("https://waypointstudio.org" + loc)) fail("sitemap missing " + loc);
   else pass("sitemap " + loc);
 }
