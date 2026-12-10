@@ -139,22 +139,17 @@ assert(
 );
 
 const about = read("about.html");
-REQUIRED.forEach((label) => {
-  assert("about mentions " + label, about.includes(label));
-});
-assert("about links Deck", /side-trails\/waypoint-deck\//.test(about));
+assert("about is the research biography", /Bryan Freeman/.test(about) && /Castleton State College/.test(about));
 assert("about does not list Scenes as an active product heading", !/<strong>Scenes<\/strong>/.test(about));
 assert("about does not list Volunteer as primary peer heading", !/<strong>Volunteer<\/strong>/.test(about));
 
 const support = read("support.html");
-REQUIRED.forEach((label) => {
-  assert("support experiences include " + label, new RegExp("<strong>" + label + "</strong>").test(support));
-});
-assert("support links Deck", /side-trails\/waypoint-deck\//.test(support));
+assert("support does not promote legacy studio products", !/apps\/dashboard\/|side-trails\/waypoint-deck\/|portfolio\/|articles\/|Global Watch/.test(support));
+assert("support still links Shed Hunting", /https:\/\/shedhunting\.org\//.test(support));
 assert("support demotes Coming later from peer cards", !/<strong>Coming later<\/strong>/.test(support));
 
 const notFound = read("404.html");
-REQUIRED.forEach((label) => {
+["Home", "Investigations", "Research", "Intelligence", "Case Updates", "Tools", "Methodology", "About", "Contact"].forEach((label) => {
   assert("404 includes " + label, notFound.includes(">" + label + "<"));
 });
 assert("404 omits old primary peers", !OLD_PRIMARY_PEERS.some((p) => notFound.includes(">" + p + "<")));
@@ -164,9 +159,9 @@ assert("incubator is a silent redirect", /noindex/i.test(incubator) && /location
 assert("incubator does not catalog experiments", !/Steepleaf|Savant|Fieldry|Volunteer/.test(incubator));
 
 const sitemap = read("sitemap.xml");
-assert("sitemap includes waypoint-deck", /waypointstudio\.org\/side-trails\/waypoint-deck\//.test(sitemap));
+assert("sitemap lists the research site", /waypointstudio\.org\/investigations\//.test(sitemap) && /waypointstudio\.org\/methodology\//.test(sitemap));
 assert("sitemap omits legacy Studio shed-hunting URLs", !/waypointstudio\.org\/apps\/shed-hunting\//.test(sitemap));
-assert("sitemap includes scenes hub", /https:\/\/waypointstudio\.org\/apps\/scenes\//.test(sitemap));
+assert("sitemap omits legacy product promotions", !/waypoint-deck|\/apps\/scenes\/|deep-forest-dispatch\/|\/portfolio\/|\/articles\//.test(sitemap));
 assert("sitemap omits scenes tool surfaces", !/\/apps\/scenes\/photo-coach\//.test(sitemap) && !/\/apps\/photo-coach\//.test(sitemap));
 assert("sitemap omits incubator", !/\/incubator\//.test(sitemap));
 assert("sitemap omits discontinued apps", !/\/apps\/fieldry\/|\/apps\/foragecast\/|\/side-trails\/openroad-pa\//.test(sitemap));

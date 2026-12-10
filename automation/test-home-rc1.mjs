@@ -37,9 +37,9 @@ const supportHtml = fs.readFileSync(path.join(ROOT, "support.html"), "utf8");
 const dashRedirect = fs.readFileSync(path.join(ROOT, "dashboard.html"), "utf8");
 const manifest = fs.readFileSync(path.join(ROOT, "site.webmanifest"), "utf8");
 
-assert("root is studio front door", /data-product="studio-home"/.test(rootHtml) && /studio-home\.js/.test(rootHtml));
+assert("root is research front door", /data-product="studio-home"/.test(rootHtml) && /data-research-site="true"/.test(rootHtml) && /wds-app-shell\.js/.test(rootHtml));
 assert("root is not outdoor Dashboard boot", !/home-boot\.js|wds-content-engine/.test(rootHtml));
-assert("root maker positioning present", /Independent software|I had an idea|worth building/i.test(rootHtml));
+assert("root research mission present", /Environmental &amp; Wildlife Investigations/.test(rootHtml));
 assert("root shell depth 0", /data-shell-depth="0"/.test(rootHtml));
 assert("dashboard is Rebuild host", /wds-dashboard-rebuild\.css/.test(dashHtml) && /home-boot\.js/.test(dashHtml));
 assert("dashboard labels Dashboard", /data-product-name="Dashboard"/.test(dashHtml) && /<title>Dashboard/.test(dashHtml));
@@ -68,8 +68,8 @@ assert(
   )
 );
 assert("kiosk chrome has no user Kiosk label", !/>Kiosk</.test(fs.readFileSync(path.join(ROOT, "design-system/js/dashboard/rebuild/wds-dashboard-rebuild-kiosk.js"), "utf8")) && !/Exit kiosk/.test(fs.readFileSync(path.join(ROOT, "design-system/js/dashboard/rebuild/wds-dashboard-rebuild-kiosk.js"), "utf8")));
-assert("about primary includes Dashboard architecture", /<strong>Dashboard<\/strong>/.test(fs.readFileSync(path.join(ROOT, "about.html"), "utf8")) && /<strong>Waypoint Deck<\/strong>/.test(fs.readFileSync(path.join(ROOT, "about.html"), "utf8")));
-assert("support experiences are studio architecture", /<strong>Dashboard<\/strong>/.test(supportHtml) && /<strong>Deck<\/strong>/.test(supportHtml) && /<strong>Support<\/strong>/.test(supportHtml) && !/<strong>Coming later<\/strong>|<strong>Volunteer<\/strong>|<strong>SignalTerrain<\/strong>/.test(supportHtml));
+assert("about is the researcher biography", /Bryan Freeman/.test(fs.readFileSync(path.join(ROOT, "about.html"), "utf8")) && /thirteen years/.test(fs.readFileSync(path.join(ROOT, "about.html"), "utf8")));
+assert("support is research help", /Shed Hunting/.test(supportHtml) && /https:\/\/shedhunting\.org\//.test(supportHtml) && !/<strong>Dashboard<\/strong>|<strong>Deck<\/strong>|<strong>Coming later<\/strong>|<strong>Volunteer<\/strong>|<strong>SignalTerrain<\/strong>|Global Watch/.test(supportHtml));
 const dashMatchBlock = (navCfg.match(/"id": "dashboard"[\s\S]*?"match":\s*\[[\s\S]*?\]/) || [""])[0];
 assert("dashboard match is /apps/dashboard", /\/apps\/dashboard/.test(dashMatchBlock) && !/\^\/\$/.test(dashMatchBlock));
 assert("wds loads deepeners", /wds-dashboard-rebuild-deepeners\.js/.test(wdsJs));

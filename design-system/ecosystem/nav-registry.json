@@ -53,6 +53,56 @@
       "hint": "Studio mission"
     }
   ],
+  "researchPrimaryNav": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/",
+      "hint": "Research mission"
+    },
+    {
+      "id": "investigations",
+      "label": "Investigations",
+      "href": "/investigations/",
+      "hint": "Environmental and wildlife investigations"
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "href": "/research/",
+      "hint": "Scientific and geospatial research"
+    },
+    {
+      "id": "intelligence",
+      "label": "Intelligence",
+      "href": "/intelligence/",
+      "hint": "Monitoring and public-source awareness"
+    },
+    {
+      "id": "case-updates",
+      "label": "Case Updates",
+      "href": "/case-updates/",
+      "hint": "Published updates and corrections"
+    },
+    {
+      "id": "tools",
+      "label": "Tools",
+      "href": "/tools/",
+      "hint": "Research tools, including Shed Hunting"
+    },
+    {
+      "id": "methodology",
+      "label": "Methodology",
+      "href": "/methodology/",
+      "hint": "Evidence standards"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "href": "/about.html",
+      "hint": "Independent researcher"
+    }
+  ],
   "architectureNavLabels": [
     "Portfolio",
     "Dashboard",

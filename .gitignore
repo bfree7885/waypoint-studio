@@ -49,4 +49,7 @@ private/university/server/.env.*
 # Dedicated Shed Hunting host artifact (generated; published to companion repo)
 dist/shedhunting/
 
+# Research-site Pages staging directory (generated; not source)
+_pages/
+
 node_modules/

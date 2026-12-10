@@ -1,35 +1,34 @@
 <!DOCTYPE html>
-<html lang="en" data-product="studio-home">
+<html lang="en" data-product="studio-home" data-research-site="true">
 <head>
   <meta charset="UTF-8">
-  <meta name="waypoint-build" content="50be5d3">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Contact Waypoint Studio — ask a question, report a bug, request a feature, or share a scientific correction.">
+  <meta name="description" content="Contact Waypoint Studio about the research website, Shed Hunting, or a correction.">
   <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#142025">
   <link rel="canonical" href="https://waypointstudio.org/contact.html">
   <meta property="og:title" content="Contact — Waypoint Studio">
-  <meta property="og:description" content="A quiet way to reach the person building these tools.">
+  <meta property="og:description" content="Questions, bug reports, and corrections for Waypoint Studio.">
   <meta property="og:url" content="https://waypointstudio.org/contact.html">
-  <meta property="og:image" content="https://waypointstudio.org/assets/images/hero.jpg">
   <title>Contact — Waypoint Studio</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="design-system/css/wds.css">
-  <link rel="stylesheet" href="design-system/css/wds-studio-v2.css?v=studio-v2">
-  <link rel="stylesheet" href="design-system/css/wds-contact.css?v=studio-v2">
+  <link rel="stylesheet" href="design-system/css/wds-research.css">
+  <link rel="stylesheet" href="design-system/css/wds-contact.css">
 </head>
 <body>
   <a class="wds-skip" href="#main">Skip to content</a>
-  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="0">
+  <div class="wds-app was-shell" data-wds-app-shell data-research-site="true" data-product="studio-home" data-product-name="Waypoint Studio" data-hide-local="true" data-hide-apps="true" data-shell-depth="0">
     <div data-wds-app-global data-shell-depth="0"></div>
 
     <main id="main" class="wcs-page">
       <header class="wcs-hero">
-        <p class="wds-eyebrow">Waypoint Studio</p>
+        <p class="rs-kicker">Contact</p>
         <h1>Contact</h1>
-        <p>A quiet way to reach the person building these tools — questions, bugs, features, corrections, and collaborations.</p>
+        <p>Questions, bug reports, feature notes, and corrections for this research website and for Shed Hunting.</p>
         <p class="wcs-meta">
           <span>Email: <a id="wcs-email-display" href="mailto:contact@waypointstudio.org">contact@waypointstudio.org</a></span>
           <span id="wcs-response-time">Usually within a few days. Often sooner.</span>
@@ -38,8 +37,8 @@
 
       <section class="wcs-section" aria-labelledby="who-title">
         <h2 id="who-title">Who you’ll reach</h2>
-        <p>I’m Bryan. Waypoint Studio is a small independent project: outdoor and observation tools meant to stay private by default, without ads, rankings, or engagement tricks.</p>
-        <p>If something is unclear, wrong, or missing — write. Honest notes help more than polished ones.</p>
+        <p>Messages reach Bryan Freeman. Waypoint Studio is an independent environmental and wildlife research initiative.</p>
+        <p>If a page is unclear or a source looks wrong, write. A specific page and source are more useful than a general note.</p>
       </section>
 
       <section class="wcs-section" aria-labelledby="form-title">
@@ -72,7 +71,7 @@
           </div>
           <div class="wds-field">
             <label class="wds-label" for="message">Message</label>
-            <textarea class="wds-textarea" id="message" name="message" required maxlength="8000" rows="8" placeholder="What happened, what you expected, and anything that helps reproduce it…"></textarea>
+            <textarea class="wds-textarea" id="message" name="message" required maxlength="8000" rows="8"></textarea>
           </div>
           <label class="wcs-check">
             <input type="checkbox" name="includeTech" value="1">
@@ -80,7 +79,7 @@
           </label>
           <label class="wcs-check">
             <input type="checkbox" name="consent" value="1" required>
-            <span>I understand this message is sent by email to the developer, and I’m not uploading private field observations or precise sensitive locations in the text.</span>
+            <span>I understand this message is sent by email to the researcher, and I’m not uploading private field observations or precise sensitive locations in the text.</span>
           </label>
           <div class="wcs-actions">
             <button type="submit" class="wds-btn wds-btn--primary">Send message</button>
@@ -92,18 +91,18 @@
 
       <section class="wcs-section" aria-labelledby="privacy-note-title">
         <h2 id="privacy-note-title">Privacy</h2>
-        <p>Your message travels through FormSubmit to <strong>contact@waypointstudio.org</strong> (Namecheap Private Email). It is not published as a public database. Field apps keep observations on-device by default — this form is separate and only sends what you type here. See the <a href="privacy.html">Privacy</a> page for what we claim and what we don’t.</p>
+        <p>Your message travels through FormSubmit to <strong>contact@waypointstudio.org</strong> (Namecheap Private Email). It is not published as a public database. Shed Hunting keeps field observations on-device by default — this form is separate and only sends what you type here. See the <a href="privacy.html">Privacy</a> page for what we claim and what we don’t.</p>
       </section>
     </main>
 
     <div data-wds-app-footer data-shell-depth="0"></div>
   </div>
 
-  <script src="design-system/js/platform/wds-app-nav-config.js?v=50be5d3" defer></script>
-  <script src="design-system/js/platform/wds-app-nav.js?v=50be5d3" defer></script>
-  <script src="design-system/js/platform/wds-platform-resilience.js?v=local" defer></script>
-  <script src="design-system/js/platform/wds-platform-ui.js?v=local" defer></script>
-  <script src="design-system/js/platform/wds-app-shell.js?v=50be5d3" defer></script>
-  <script src="design-system/js/platform/wds-contact.js?v=local" defer></script>
+  <script src="design-system/js/platform/wds-app-nav-config.js" defer></script>
+  <script src="design-system/js/platform/wds-app-nav.js" defer></script>
+  <script src="design-system/js/platform/wds-platform-resilience.js" defer></script>
+  <script src="design-system/js/platform/wds-platform-ui.js" defer></script>
+  <script src="design-system/js/platform/wds-app-shell.js" defer></script>
+  <script src="design-system/js/platform/wds-contact.js" defer></script>
 </body>
 </html>

@@ -1,21 +1,12 @@
 name: Articles feed refresh
 
-# Scheduled curated-article refresh for GitHub Pages static data.
-# Safety:
-# - concurrency group prevents overlapping refreshes
-# - commits only known artifact paths
-# - skips commit when artifacts unchanged
-# - refuses to commit an empty article set (preserves last good data in git)
-# - 12-hour cadence bounds Pages redeploys from artifact commits on main
-# - no secrets required
-#
-# Note: when this workflow runs on main, a successful artifact commit can
-# trigger pages.yml. That is intentional and rate-limited (~0–2/day when
-# content changes), not a loop from pages back into refresh.
+# Archived curated-article refresh.
+# Scheduled execution is disabled. Case Updates are original research notes,
+# not an automatically refreshed news feed. The workflow file and the existing
+# article data remain in the repository. Manual dispatch is the only trigger,
+# and it is not part of publication.
 
 on:
-  schedule:
-    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 concurrency:

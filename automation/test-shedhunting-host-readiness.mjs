@@ -182,9 +182,8 @@ assert("robots still disallows scenes", /Disallow: \/apps\/scenes\//.test(read("
 
 const publicHrefRoots = [
   "index.html",
-  "about.html",
+  "tools/index.html",
   "support.html",
-  "404.html",
   "js/studio-home.js"
 ];
 for (const rel of publicHrefRoots) {

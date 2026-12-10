@@ -1,43 +1,42 @@
 <!DOCTYPE html>
-<html lang="en" data-product="studio-home">
+<html lang="en" data-product="studio-home" data-research-site="true">
 <head>
   <meta charset="UTF-8">
-  <meta name="waypoint-build" content="50be5d3">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Waypoint Studio privacy — what stays on your device, what third parties may see, and what we do not collect.">
+  <meta name="description" content="What Waypoint Studio and Shed Hunting keep on your device, and what third parties may see.">
   <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#142025">
   <link rel="canonical" href="https://waypointstudio.org/privacy.html">
   <meta property="og:title" content="Privacy — Waypoint Studio">
-  <meta property="og:description" content="Private by default — and honest when it isn’t absolute.">
+  <meta property="og:description" content="What stays on your device, and what leaves it.">
   <meta property="og:url" content="https://waypointstudio.org/privacy.html">
-  <meta property="og:image" content="https://waypointstudio.org/assets/images/hero.jpg">
   <title>Privacy — Waypoint Studio</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="design-system/css/wds.css">
-  <link rel="stylesheet" href="design-system/css/wds-studio-v2.css?v=studio-v2">
-  <link rel="stylesheet" href="design-system/css/wds-contact.css?v=studio-v2">
+  <link rel="stylesheet" href="design-system/css/wds-research.css">
+  <link rel="stylesheet" href="design-system/css/wds-contact.css">
 </head>
 <body>
   <a class="wds-skip" href="#main">Skip to content</a>
-  <div class="wds-app was-shell" data-wds-app-shell data-studio-shell="v2" data-product="studio-home" data-hide-local="true" data-hide-apps="true" data-shell-depth="0">
+  <div class="wds-app was-shell" data-wds-app-shell data-research-site="true" data-product="studio-home" data-product-name="Waypoint Studio" data-hide-local="true" data-hide-apps="true" data-shell-depth="0">
     <div data-wds-app-global data-shell-depth="0"></div>
 
     <main id="main" class="wcs-page">
       <header class="wcs-hero">
-        <p class="wds-eyebrow">Waypoint Studio</p>
+        <p class="rs-kicker">Privacy</p>
         <h1>Privacy</h1>
-        <p>Private by default — and honest when it isn’t absolute. This page describes what the site actually does today, not marketing promises.</p>
+        <p>This page describes the public research website and Shed Hunting as they work today. It covers what stays on your device and what a network request can reveal.</p>
       </header>
 
       <section class="wcs-section" aria-labelledby="private-title">
         <h2 id="private-title">What stays on your device</h2>
         <ul>
-          <li>Field observations, Sheds sessions, validations, and similar product records in browser local storage (unless you export them).</li>
-          <li>Preferences such as map view, model weights, and ethics acknowledgements for specific apps.</li>
-          <li>Draft contact details kept briefly in session storage when you jump from an app into the contact form.</li>
+          <li>Shed Hunting field observations, sessions, validations, and similar records in browser local storage, unless you export them.</li>
+          <li>Preferences such as map view and ethics acknowledgements stored by that tool.</li>
+          <li>Draft contact details kept briefly in session storage when a page opens the contact form for you.</li>
         </ul>
         <p>Clearing site data in your browser removes local records. Exports you download are files you control.</p>
       </section>
@@ -46,10 +45,11 @@
         <h2 id="network-title">What third parties may see</h2>
         <ul>
           <li><strong>Map tiles</strong> (CARTO, Esri, and OSM-derived styles where used) — approximate map area when you view maps. We do not use the OSMF public tile servers for production basemaps.</li>
-          <li><strong>Weather / elevation providers</strong> (for example Open-Meteo, when a tool requests them) — approximate coordinates for the request.</li>
-          <li><strong>Other provider APIs</strong> used by Outdoor Intelligence modules (weather, alerts, trails) — request metadata and User-Agent identifying Waypoint Studio.</li>
+          <li><strong>Weather / elevation providers</strong> (for example Open-Meteo, when Shed Hunting requests them) — approximate coordinates for the request.</li>
+          <li><strong>Other provider APIs</strong> used for weather, alerts, or trail requests — request metadata and a User-Agent identifying Waypoint Studio.</li>
           <li><strong>Contact delivery</strong> — FormSubmit receives the message you submit and delivers it to <a href="mailto:contact@waypointstudio.org">contact@waypointstudio.org</a>, hosted with Namecheap Private Email. FormSubmit and the mailbox provider may process delivery metadata (timestamps, IPs, headers) per their policies. Contact submissions are <em>not</em> “on-device only.”</li>
           <li><strong>GitHub Pages / CDN hosting</strong> — standard web server logs (IP, user agent, requested URLs) as with most static sites.</li>
+          <li><strong>Fonts</strong> — the research pages load IBM Plex from Google Fonts. That request can reveal your IP address to Google.</li>
         </ul>
         <p>We do not operate an advertising network or sell personal observation databases.</p>
       </section>
@@ -61,7 +61,7 @@
           <li>Delivery path: FormSubmit → <a href="mailto:contact@waypointstudio.org">contact@waypointstudio.org</a> (Namecheap Private Email). Submissions leave the device.</li>
           <li>Not collected by this form: passwords, payment data, automatic GPS, private observations, search tracks, photo metadata, or local storage contents.</li>
           <li>Attachments are not supported on this form.</li>
-          <li>Please do not paste precise sensitive locations or private observation dumps into a support email unless necessary — anything you type in the message can be included.</li>
+          <li>Please do not paste precise sensitive locations or private observation dumps into a message unless necessary — anything you type can be included.</li>
           <li>Retention: inbox mail is kept under the owner’s email account controls; FormSubmit and the mailbox host may retain delivery metadata per their policies.</li>
         </ul>
       </section>
@@ -72,32 +72,28 @@
           <li>We do not claim “zero network transmission” while maps and weather run.</li>
           <li>We do not claim messages are end-to-end encrypted through FormSubmit.</li>
           <li>We do not claim to be a HIPAA, SOC2, or enterprise compliance product.</li>
-          <li>Citizen science or shared layers, if enabled later, will be opt-in and labeled — they are not the default today for most field notes.</li>
+          <li>Shared observation layers, if enabled later, will be opt-in and labeled. They are not the default for Shed Hunting field notes.</li>
         </ul>
       </section>
 
       <section class="wcs-section" aria-labelledby="rights-title">
         <h2 id="rights-title">Your choices</h2>
         <ul>
-          <li>Deny location permission and explore manually.</li>
+          <li>Deny location permission and explore the map manually.</li>
           <li>Omit tech details on the contact form.</li>
-          <li>Export and delete local data via browser controls or in-app export/delete where provided.</li>
+          <li>Export and delete local data via browser controls or the in-tool export where provided.</li>
           <li>Email <a href="mailto:contact@waypointstudio.org">contact@waypointstudio.org</a> for privacy questions.</li>
         </ul>
-      </section>
-
-      <section class="wcs-section">
-        <p class="wcs-meta">Aligned with the Privacy Philosophy in the Waypoint Studio Constitution. Updated 2026-07-15.</p>
       </section>
     </main>
 
     <div data-wds-app-footer data-shell-depth="0"></div>
   </div>
 
-  <script src="design-system/js/platform/wds-app-nav-config.js?v=50be5d3" defer></script>
-  <script src="design-system/js/platform/wds-app-nav.js?v=50be5d3" defer></script>
-  <script src="design-system/js/platform/wds-platform-resilience.js?v=local" defer></script>
-  <script src="design-system/js/platform/wds-platform-ui.js?v=local" defer></script>
-  <script src="design-system/js/platform/wds-app-shell.js?v=50be5d3" defer></script>
+  <script src="design-system/js/platform/wds-app-nav-config.js" defer></script>
+  <script src="design-system/js/platform/wds-app-nav.js" defer></script>
+  <script src="design-system/js/platform/wds-platform-resilience.js" defer></script>
+  <script src="design-system/js/platform/wds-platform-ui.js" defer></script>
+  <script src="design-system/js/platform/wds-app-shell.js" defer></script>
 </body>
 </html>

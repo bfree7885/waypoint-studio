@@ -78,9 +78,9 @@ if (!/"label": "Workspace"/.test(nav) || !/"label": "Customize"/.test(nav)) {
 } else pass("Dashboard local nav Workspace/Customize");
 
 const home = read("index.html");
-if (!/apps\/scenes\/|apps\/shed-hunting\/|articles\//.test(home)) {
-  fail("homepage must still introduce sibling products");
-} else pass("homepage may introduce products (exception)");
+if (!/https:\/\/shedhunting\.org\//.test(home) || /home-boot\.js/.test(home)) {
+  fail("homepage must feature Shed Hunting without booting the dashboard");
+} else pass("homepage features Shed Hunting and does not boot the dashboard");
 
 if (failed) {
   console.error("\nAPP SURFACE ISOLATION: FAIL (" + failed + ")");
