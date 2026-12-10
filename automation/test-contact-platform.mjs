@@ -80,9 +80,13 @@ assert(
 );
 assert("future hooks reserved", Array.isArray(config.futureHooks) && config.futureHooks.includes("knowledge-base"));
 assert("apps include sheds aliases", config.apps.some((a) => a.id === "sheds") && config.apps.some((a) => a.id === "shed-hunting"));
-assert("apps include scene-builder", config.apps.some((a) => a.id === "scene-builder"));
-assert("apps include dashboard", config.apps.some((a) => a.id === "dashboard"));
-assert("apps include Deck", config.apps.some((a) => a.id === "deck"));
+assert("apps include the research website", config.apps.some((a) => a.id === "studio" && a.label === "Research website"));
+assert(
+  "apps omit unpublished products",
+  !config.apps.some((a) =>
+    ["dashboard", "scenes", "photo-coach", "scene-builder", "deck", "articles", "deep-forest-dispatch"].includes(a.id)
+  )
+);
 assert("apps omit discontinued products", !config.apps.some((a) => /fieldry|foragecast|steepleaf|signalterrain|savant|volunteer/i.test(a.id + a.label)));
 
 ["contact.html", "support.html", "about.html", "privacy.html"].forEach((p) => {
