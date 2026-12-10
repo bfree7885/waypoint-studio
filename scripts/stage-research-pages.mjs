@@ -21,6 +21,7 @@ export const ALLOWLIST = [
   "terms.html",
   "404.html",
   "investigations/index.html",
+  "investigations/wsi-005/index.html",
   "research/index.html",
   "intelligence/index.html",
   "case-updates/index.html",

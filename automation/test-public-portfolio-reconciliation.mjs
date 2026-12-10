@@ -97,7 +97,8 @@ for (const file of publicFiles) {
 
 assert("homepage states the research mission", /Environmental &amp; Wildlife Investigations/.test(read("index.html")));
 assert("homepage features Shed Hunting and not the old gallery", /https:\/\/shedhunting\.org\//.test(read("index.html")) && !/Waypoint Deck|apps\/scenes\//.test(read("index.html")));
-assert("homepage does not invent a published investigation", /No investigation has been published/.test(read("index.html")));
+assert("homepage features the published investigation", /American Eel Trafficking/.test(read("index.html")) && /href="investigations\/wsi-005\/"/.test(read("index.html")));
+assert("homepage does not claim the investigation list is empty", !/No investigation has been published/.test(read("index.html")));
 assert("studio projects catalog exists", fs.existsSync(path.join(ROOT, "data/studio-projects.json")));
 assert("about keeps the educator biography", /Castleton State College/.test(read("about.html")) && /East Stroudsburg University/.test(read("about.html")) && /not a law enforcement agency/i.test(read("about.html")));
 assert("about does not list Scenes as an active product heading", !/<strong>Scenes<\/strong>/.test(read("about.html")));

@@ -8,12 +8,13 @@ Do not treat `robots.txt` as access control. A disallow rule does not stop a req
 
 The current Pages artifact is the repository minus two directories. Engineering notes, application source, reports, and any file committed outside `private/` and `audits/` can be requested by URL.
 
-Private investigative workspaces and original evidence stay outside this public repository. They are not added to this allowlist and they are not stored in this tree.
+Private investigative workspaces and original evidence stay outside this public repository. They are not added to this allowlist and they are not stored in this tree. `investigations/wsi-005/index.html` is a public overview. It does not include evidence registers, original evidence, research notes, defendant information, or preliminary findings.
 
 ## Pages
 
 - `index.html`
 - `investigations/index.html`
+- `investigations/wsi-005/index.html`
 - `research/index.html`
 - `intelligence/index.html`
 - `case-updates/index.html`

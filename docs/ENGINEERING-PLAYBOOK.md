@@ -2111,3 +2111,9 @@ dynamic_visual + commercial visual + production inspection evidence.
 - Dark Sky can be playable without being the next trail after Cedar Hollow. `availableAfter` opens a later topic as an available region; successor unlocks the next course-order region only when that region is playable. Atlas copy must say Topic 11, not “you finished Topics 2–10.”
 - `atlasResumeRegion` must persist Dark Sky only when it is accessible. Review-only `currentRegion: dark-sky-basin` still heals to Cedar Hollow so existing hollow saves are not stolen.
 
+### Lessons Learned — WSI-005 public overview (2026-12-10)
+
+- A published investigation page is an overview. Evidence registers, original files, defendant details, and preliminary findings stay outside the public repository and off the allowlist.
+- The homepage cannot keep “no investigation has been published” after one investigation is listed. Say what is published, and say which categories still have none.
+- Allow only the published identifier in the artifact check. A blanket ban on every `WSI-` string would reject the page that is supposed to be public.
+
