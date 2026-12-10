@@ -5,10 +5,28 @@
     <link>https://waypointstudio.org/articles/</link>
     <description>Waypoint Studio curates and comments on third-party outdoor, environmental, and scientific reporting. Original publishers remain the destination. Waypoint does not republish full articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:20:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:53:20 GMT</lastBuildDate>
     <generator>Waypoint Studio Articles Engine</generator>
     <atom:link href="https://waypointstudio.org/feeds/waypoint-photography.xml" rel="self" type="application/rss+xml"/>
     <copyright>Waypoint curates links and commentary only. Article text remains copyright of original publishers.</copyright>
+  <item>
+    <title>Webb&apos;s Near-infrared View Highlights Heavyweight Stars</title>
+    <link>https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/</guid>
+    <pubDate>Wed, 09 Dec 2026 17:10:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel).
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Hidden Landscapes</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
+  </item>
   <item>
     <title>NASA&apos;s Roman Space Telescope First Images Revealed</title>
     <link>https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/</link>
@@ -83,22 +101,58 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/gm
     <author>NASA</author>
   </item>
   <item>
-    <title>Approach Above Africa</title>
-    <link>https://www.nasa.gov/image-detail/iss075e0279522/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/iss075e0279522/</guid>
-    <pubDate>Wed, 02 Dec 2026 18:18:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+    <title>BepiColombo probes to separate today, preparing to study Mercury</title>
+    <link>https://earthsky.org/space/bepicolombo-mission-mercury/</link>
+    <guid isPermaLink="true">https://earthsky.org/space/bepicolombo-mission-mercury/</guid>
+    <pubDate>Wed, 09 Dec 2026 12:45:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
 
-Summary: Approach Above Africa. The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26.
+Summary: The BepiColombo mission&apos;s 2 probes, MPO and Mio, are scheduled to separate today, December 9, 2026, beginning their individual journeys to study Mercury. The post BepiColombo probes to separate today, preparing to study Mercury first appeared on EarthSky .
 
-Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
-Read the original article at the publisher: https://www.nasa.gov/image-detail/iss075e0279522/</description>
+Read the original article at the publisher: https://earthsky.org/space/bepicolombo-mission-mercury/</description>
     <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
+    <category>Environmental Science</category>
     <category domain="geographic">Global</category>
-    <author>NASA</author>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Hundreds of black holes are revealing secrets of the universe</title>
+    <link>https://earthsky.org/space/black-holes-revealing-secrets-of-the-universe/</link>
+    <guid isPermaLink="true">https://earthsky.org/space/black-holes-revealing-secrets-of-the-universe/</guid>
+    <pubDate>Wed, 09 Dec 2026 12:06:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Gravitational waves from hundreds of black holes reveal how they form and evolve, from massive star collapses to successive mergers. The post Hundreds of black holes are revealing secrets of the universe first appeared on EarthSky .
+
+Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://earthsky.org/space/black-holes-revealing-secrets-of-the-universe/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Sun news: A growing sunspot region to watch</title>
+    <link>https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</link>
+    <guid isPermaLink="true">https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</guid>
+    <pubDate>Wed, 09 Dec 2026 11:05:36 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Sun news December 9, 2026: Sunspot region AR4587 keeps growing and now rules the Earth-facing sun. Could it fire an M flare? Keep watching! The post Sun news: A growing sunspot region to watch first appeared on EarthSky .
+
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
   </item>
   <item>
     <title>Nancy Grace Roman space telescope 1st images revealed!</title>
@@ -137,24 +191,6 @@ Read the original article at the publisher: https://earthsky.org/tonight/earlies
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>Sun news: The spacecraft that sailed on sunlight</title>
-    <link>https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</link>
-    <guid isPermaLink="true">https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</guid>
-    <pubDate>Tue, 08 Dec 2026 10:40:40 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Sun news December 8, 2026: 16 years ago today, the IKAROS solar sail cruised past Venus, pushed by sunlight alone. How can light push a spacecraft? The post Sun news: The spacecraft that sailed on sunlight first appeared on EarthSky .
-
-Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
     <title>The Orion Nebula (M42) is a starry nursery</title>
     <link>https://earthsky.org/clusters-nebulae-galaxies/orion-nebula-jewel-in-orions-sword/</link>
     <guid isPermaLink="true">https://earthsky.org/clusters-nebulae-galaxies/orion-nebula-jewel-in-orions-sword/</guid>
@@ -169,6 +205,40 @@ Waypoint’s Take: Outside, this matters because it can change what you watch fo
 Read the original article at the publisher: https://earthsky.org/clusters-nebulae-galaxies/orion-nebula-jewel-in-orions-sword/</description>
     <category>Astronomy and Night Sky</category>
     <category>Environmental Science</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Visible planets and December night sky guide</title>
+    <link>https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</link>
+    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</guid>
+    <pubDate>Wed, 09 Dec 2026 13:00:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: Visible planets and night sky guide: Unexpected asteroids: Could the Taurid meteor shower be hiding a secret? Watch a livestream today at 12 CST (18 UTC). The post Visible planets and December night sky guide first appeared on EarthSky .
+
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+
+Read the original article at the publisher: https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</description>
+    <category>Astronomy and Night Sky</category>
+    <category domain="geographic">Global</category>
+    <author>EarthSky Communications</author>
+  </item>
+  <item>
+    <title>Messier objects are fuzzy patches in the night sky</title>
+    <link>https://earthsky.org/clusters-nebulae-galaxies/what-are-messier-objects/</link>
+    <guid isPermaLink="true">https://earthsky.org/clusters-nebulae-galaxies/what-are-messier-objects/</guid>
+    <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
+    <source url="https://earthsky.org/">EarthSky Communications</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+
+Summary: What are Messier objects? They&apos;re a list of 110 star clusters, nebulae and galaxies, compiled by comet-hunter Charles Messier in the 1700s. The post Messier objects are fuzzy patches in the night sky first appeared on EarthSky .
+
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://earthsky.org/clusters-nebulae-galaxies/what-are-messier-objects/</description>
+    <category>Astronomy and Night Sky</category>
     <category domain="geographic">Global</category>
     <author>EarthSky Communications</author>
   </item>
@@ -191,93 +261,22 @@ Read the original article at the publisher: https://earthsky.org/earth/the-tarsi
     <author>EarthSky Communications</author>
   </item>
   <item>
-    <title>Visible planets and December night sky guide</title>
-    <link>https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</link>
-    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:45:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
+    <title>Approach Above Africa</title>
+    <link>https://www.nasa.gov/image-detail/iss075e0279522/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/iss075e0279522/</guid>
+    <pubDate>Wed, 02 Dec 2026 18:18:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
 
-Summary: Visible planets and night sky guide: The Geminid meteor shower is one of the year’s best. Here&apos;s how to spot the most meteors. The post Visible planets and December night sky guide first appeared on EarthSky .
+Summary: Approach Above Africa. The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26.
 
-Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
+Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
 
-Read the original article at the publisher: https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/</description>
+Read the original article at the publisher: https://www.nasa.gov/image-detail/iss075e0279522/</description>
     <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
     <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>China collects asteroid sample from 2016 HO3 Kamo’oalewa</title>
-    <link>https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/</link>
-    <guid isPermaLink="true">https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/</guid>
-    <pubDate>Sun, 06 Dec 2026 13:01:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: China has become the 3rd nation on Earth to collect an asteroid sample. On December 5, 2026, its Tianwen-2 probe sampled the surface of asteroid Kamo?oalewa. The post China collects asteroid sample from 2016 HO3 Kamo’oalewa first appeared on EarthSky .
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>What are these weird rows of boulders on Mars?</title>
-    <link>https://earthsky.org/space/mysterious-rows-of-boulders-on-mars-mro-geology/</link>
-    <guid isPermaLink="true">https://earthsky.org/space/mysterious-rows-of-boulders-on-mars-mro-geology/</guid>
-    <pubDate>Sun, 06 Dec 2026 12:24:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: In 2024, NASA&apos;s Mars Reconnaissance Orbiter discovered mysterious rows of boulders on Mars resembling a Zen garden. How did they form? The post What are these weird rows of boulders on Mars? first appeared on EarthSky .
-
-Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://earthsky.org/space/mysterious-rows-of-boulders-on-mars-mro-geology/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>Thinking of buying a telescope? Read these tips 1st</title>
-    <link>https://earthsky.org/astronomy-essentials/how-to-choose-1st-telescope-binoculars/</link>
-    <guid isPermaLink="true">https://earthsky.org/astronomy-essentials/how-to-choose-1st-telescope-binoculars/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:00:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Are you thinking of buying a telescope? Here&apos;s how to know if you&apos;re ready, with tips on what 1st-time buyers should look for. The post Thinking of buying a telescope? Read these tips 1st first appeared on EarthSky .
-
-Waypoint’s Take: An outdoor reader can treat this as field context — treat visibility windows as approximate — clear skies and dark sites still decide what you notice. Keep the publisher’s claims provisional until you read the original. If you go out, pair the story with current Dashboard readings rather than the headline alone.
-
-Read the original article at the publisher: https://earthsky.org/astronomy-essentials/how-to-choose-1st-telescope-binoculars/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
-  </item>
-  <item>
-    <title>Can wooden satellites solve our space junk pollution problem?</title>
-    <link>https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</link>
-    <guid isPermaLink="true">https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</guid>
-    <pubDate>Fri, 04 Dec 2026 12:45:00 GMT</pubDate>
-    <source url="https://earthsky.org/">EarthSky Communications</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: EarthSky Communications.
-
-Summary: Could wooden satellites solve the space junk pollution issue? Scientists are testing wood at the ISS to see if it could replace aluminum in satellites. The post Can wooden satellites solve our space junk pollution problem? first appeared on EarthSky .
-
-Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Environmental Science</category>
-    <category domain="geographic">Global</category>
-    <author>EarthSky Communications</author>
+    <author>NASA</author>
   </item>
   <item>
     <title>Hubble Spots Sea of Stars</title>
@@ -406,24 +405,6 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/is
     <author>NASA</author>
   </item>
   <item>
-    <title>Empire State Building Goes Gold for Voyager</title>
-    <link>https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/</guid>
-    <pubDate>Wed, 18 Nov 2026 17:52:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
-
-Summary: The Empire State Building is seen illuminated in gold to celebrate NASA&apos;s Voyager 1 spacecraft as it is about to pass one light-day away from Earth, a distance reached by no other human-made object, Tuesday, Nov. 17, 2026, in New York City.
-
-Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
-    <category domain="geographic">Global</category>
-    <author>NASA</author>
-  </item>
-  <item>
     <title>Midwestern City Lights</title>
     <link>https://www.nasa.gov/image-detail/iss075e0227352/</link>
     <guid isPermaLink="true">https://www.nasa.gov/image-detail/iss075e0227352/</guid>
@@ -455,6 +436,24 @@ Waypoint’s Take: An outdoor reader can treat this as field context — treat v
 
 Read the original article at the publisher: https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/</description>
     <category>Astronomy and Night Sky</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
+  </item>
+  <item>
+    <title>Empire State Building Goes Gold for Voyager</title>
+    <link>https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/</guid>
+    <pubDate>Wed, 18 Nov 2026 17:52:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: The Empire State Building is seen illuminated in gold to celebrate NASA&apos;s Voyager 1 spacecraft as it is about to pass one light-day away from Earth, a distance reached by no other human-made object, Tuesday, Nov. 17, 2026, in New York City.
+
+Waypoint’s Take: For someone heading outside, the useful question is observational: check whether the event is visible from your latitude and how moonlight interferes. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/</description>
+    <category>Astronomy and Night Sky</category>
+    <category>Nature Photography</category>
     <category domain="geographic">Global</category>
     <author>NASA</author>
   </item>
@@ -567,24 +566,6 @@ Read the original article at the publisher: https://www.nasa.gov/image-detail/is
     <author>NASA</author>
   </item>
   <item>
-    <title>NASA&apos;s CHAPEA Crew &quot;Returns&quot; to Earth</title>
-    <link>https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/</link>
-    <guid isPermaLink="true">https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/</guid>
-    <pubDate>Mon, 02 Nov 2026 18:51:00 GMT</pubDate>
-    <source url="https://www.nasa.gov/">NASA</source>
-    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
-
-Summary: The four-member Crew Health and Performance Exploration Analog (CHAPEA) crew poses outside for the first time in more than a year following the end of their simulated Mars journey on Oct. 31, 2026.
-
-Waypoint’s Take: Outside, this matters because it can change what you watch for: plan around timing, cloud cover, and light pollution if you hope to see or photograph the sky. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
-
-Read the original article at the publisher: https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/</description>
-    <category>Astronomy and Night Sky</category>
-    <category>Nature Photography</category>
-    <category domain="geographic">Global</category>
-    <author>NASA</author>
-  </item>
-  <item>
     <title>The Sun unleashed a monster storm. Earth may have made it worse</title>
     <link>https://www.sciencedaily.com/releases/2026/11/261111005905.htm</link>
     <guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/11/261111005905.htm</guid>
@@ -601,6 +582,23 @@ Read the original article at the publisher: https://www.sciencedaily.com/release
     <category>Astronomy and Night Sky</category>
     <category domain="geographic">Global</category>
     <author>ScienceDaily</author>
+  </item>
+  <item>
+    <title>A Colorful View from the International Space Station</title>
+    <link>https://www.nasa.gov/image-detail/iss075e0292191/</link>
+    <guid isPermaLink="true">https://www.nasa.gov/image-detail/iss075e0292191/</guid>
+    <pubDate>Wed, 09 Dec 2026 18:52:00 GMT</pubDate>
+    <source url="https://www.nasa.gov/">NASA</source>
+    <description>Waypoint is curating and commenting on third-party reporting. Original publisher: NASA.
+
+Summary: The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.
+
+Waypoint’s Take: For someone heading outside, the useful question is observational: consider whether the scene is about timing, patience, or technique rather than gear alone. Keep the publisher’s claims provisional until you read the original. Dashboard conditions can sit beside this report before you leave.
+
+Read the original article at the publisher: https://www.nasa.gov/image-detail/iss075e0292191/</description>
+    <category>Nature Photography</category>
+    <category domain="geographic">Global</category>
+    <author>NASA</author>
   </item>
   </channel>
 </rss>
