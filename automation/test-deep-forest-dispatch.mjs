@@ -132,19 +132,9 @@ assert.match(library, /columbia-glacier-satellite-retreat/);
 assert.match(library, /wds-dfd-analytics/);
 
 const sitemap = read("sitemap.xml");
-assert.match(sitemap, /\/deep-forest-dispatch\//);
-assert.match(sitemap, /mount-hood-rain-shadow/);
-assert.match(sitemap, /lencois-maranhenses/);
-assert.match(sitemap, /great-salt-lake-two-colors/);
-assert.match(sitemap, /valley-fog-at-dawn/);
-assert.match(sitemap, /lenticular-clouds-explained/);
-assert.match(sitemap, /okavango-dry-season-flood/);
-assert.match(sitemap, /eye-of-the-sahara-richat/);
-assert.match(sitemap, /namib-dunes-moving-satellites/);
-assert.match(sitemap, /kati-thanda-lake-eyre-fills/);
-assert.match(sitemap, /channeled-scablands-floods/);
-assert.match(sitemap, /kgari-rainforest-on-sand/);
-assert.match(sitemap, /columbia-glacier-satellite-retreat/);
+assert.doesNotMatch(sitemap, /\/deep-forest-dispatch\//);
+assert.doesNotMatch(sitemap, /mount-hood-rain-shadow/);
+assert.match(sitemap, /\/research\//);
 
 const tokens = read("design-system/css/wds-tokens.css");
 assert.match(tokens, /data-product="deep-forest-dispatch"/);

@@ -86,7 +86,7 @@ assert(
   nav.studioPrimaryNav.some((i) => i.id === "portfolio" && i.label === "Portfolio" && i.href === "/portfolio/")
 );
 assert("professional portfolio page exists", fs.existsSync(path.join(ROOT, "portfolio/index.html")));
-assert("homepage links the professional portfolio", /href="portfolio\/"/.test(read("index.html")));
+assert("portfolio page still exists off the research front door", fs.existsSync(path.join(ROOT, "portfolio/index.html")) && !/href="portfolio\/"/.test(read("index.html")));
 
 for (const file of publicFiles) {
   const html = read(file);
@@ -95,13 +95,13 @@ for (const file of publicFiles) {
   }
 }
 
-assert("homepage maker positioning", /Independent software|I had an idea|worth building/i.test(read("index.html")));
-assert("homepage has Deck not Side Trails archive", /Waypoint Deck/.test(read("index.html")) && !/Browse Side Trails/.test(read("index.html")));
-assert("homepage presents Scenes as experiment", /apps\/scenes\//.test(read("index.html")) && /EXPERIMENT/i.test(read("index.html")));
+assert("homepage states the research mission", /Environmental &amp; Wildlife Investigations/.test(read("index.html")));
+assert("homepage features Shed Hunting and not the old gallery", /https:\/\/shedhunting\.org\//.test(read("index.html")) && !/Waypoint Deck|apps\/scenes\//.test(read("index.html")));
+assert("homepage does not invent a published investigation", /No investigation has been published/.test(read("index.html")));
 assert("studio projects catalog exists", fs.existsSync(path.join(ROOT, "data/studio-projects.json")));
-assert("about has four public efforts", /Dashboard/.test(read("about.html")) && /Shed Hunting/.test(read("about.html")) && /Waypoint Deck/.test(read("about.html")) && /Deep Forest Dispatch/.test(read("about.html")));
+assert("about keeps the educator biography", /Castleton State College/.test(read("about.html")) && /East Stroudsburg University/.test(read("about.html")) && /not a law enforcement agency/i.test(read("about.html")));
 assert("about does not list Scenes as an active product heading", !/<strong>Scenes<\/strong>/.test(read("about.html")));
-assert("support Dashboard href is app", /href="apps\/dashboard\/"/.test(read("support.html")));
+assert("support does not promote Dashboard", !/href="apps\/dashboard\/"/.test(read("support.html")));
 assert("DFD preserved", fs.existsSync(path.join(ROOT, "deep-forest-dispatch/index.html")));
 assert("Deck honest status", /In development/.test(read("side-trails/waypoint-deck/index.html")));
 assert("Deck omits genealogy", !/Global Signals|archived Cyber|derived from/.test(read("side-trails/waypoint-deck/index.html")));
@@ -153,10 +153,9 @@ for (const rel of trees) {
 }
 
 const sitemap = read("sitemap.xml");
-assert("sitemap has DFD", /deep-forest-dispatch\//.test(sitemap));
-assert("sitemap has deck", /waypoint-deck/.test(sitemap));
+assert("sitemap lists investigations", /waypointstudio\.org\/investigations\//.test(sitemap));
+assert("sitemap omits legacy promotions", !/deep-forest-dispatch\/|waypoint-deck|\/apps\/scenes\/|\/portfolio\/|\/articles\//.test(sitemap));
 assert("sitemap omits legacy Studio shed-hunting", !/\/apps\/shed-hunting\//.test(sitemap));
-assert("sitemap includes scenes hub", /https:\/\/waypointstudio\.org\/apps\/scenes\//.test(sitemap));
 assert("sitemap omits scenes tool surfaces", !/\/apps\/scenes\/photo-coach\/|\/apps\/photo-coach\//.test(sitemap));
 assert("sitemap omits discontinued urls", !/openroad-pa|\/incubator\/|\/apps\/fieldry\/|\/apps\/foragecast\/|\/apps\/signalterrain\//.test(sitemap));
 

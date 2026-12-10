@@ -31,10 +31,9 @@ for (const rel of [
 }
 
 const support = read("support.html");
-assert.match(support, /side-trails\/global-watch\//);
-assert.match(support, /Global Watch/);
-assert.match(support, /Public Field Test/i);
-assert.match(support, /global-watch-nine\.vercel\.app/);
+assert.doesNotMatch(support, /side-trails\/global-watch\//);
+assert.doesNotMatch(support, /Global Watch/);
+assert.doesNotMatch(support, /global-watch-nine\.vercel\.app/);
 assert.doesNotMatch(support, /127\.0\.0\.1:4173/);
 
 const deck = read("side-trails/waypoint-deck/index.html");
@@ -67,5 +66,5 @@ assert.equal(String(entry.url).replace(/\/$/, ""), PUBLIC_GW);
 assert.doesNotMatch(String(entry.url), /127\.0\.0\.1|:4173|localhost/i);
 
 console.log(
-  "Global Watch visible-launch checks passed (Support + Deck → public field-test host).",
+  "Global Watch remains on its field-test host. The research support page does not promote it.",
 );

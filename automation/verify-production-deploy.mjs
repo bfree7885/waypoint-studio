@@ -28,32 +28,32 @@ function resolveExpectedShort() {
 
 const CRITICAL = [
   "/",
-  "/portfolio/",
-  "/portfolio/case-studies/global-watch.html",
-  "/portfolio/case-studies/civic-trails.html",
-  "/portfolio/case-studies/openpa.html",
-  "/portfolio/case-studies/shed-hunting.html",
-  "/portfolio/case-studies/dashboard.html",
-  "/portfolio/case-studies/signalterrain.html",
-  "/portfolio/case-studies/waypoint-importer.html",
-  "/portfolio/case-studies/radio-lab.html",
-  "/portfolio/case-studies/terrainbound.html",
-  "/portfolio/case-studies/deep-forest-dispatch.html",
-  "/contact.html",
+  "/investigations/",
+  "/research/",
+  "/intelligence/",
+  "/case-updates/",
+  "/tools/",
+  "/methodology/",
+  "/about.html",
   "/support.html",
+  "/contact.html",
+  "/privacy.html",
+  "/terms.html",
+  "/sitemap.xml",
+  "/favicon.svg",
+  "/design-system/css/wds-research.css",
+  "/design-system/js/platform/wds-contact.js",
+  "/data/build-info.json",
+];
+
+const EXCLUDED = [
   "/apps/dashboard/",
-  "/apps/scenes/",
   "/apps/shed-hunting/",
-  "/apps/foragecast/",
-  "/apps/fieldry/",
-  "/apps/steepleaf/",
-  "/apps/steepleaf/explore/",
-  "/apps/signalterrain/",
-  "/apps/savant-sommelier/",
-  "/apps/waypoint-volunteer/",
-  "/apps/landscape-interpretation/",
-  "/apps/landscape-interpretation/learn.html",
-  "/map/",
+  "/apps/scenes/",
+  "/private/",
+  "/articles/",
+  "/portfolio/",
+  "/docs/PRODUCT_STANDARDS.md",
 ];
 
 async function fetchText(url) {
@@ -83,8 +83,14 @@ async function once(expected) {
     routeResults.push({ path, status: r.status, ok: r.status >= 200 && r.status < 400 });
   }
   const failed = routeResults.filter((r) => !r.ok);
+  const exposed = [];
+  for (const path of EXCLUDED) {
+    const r = await fetchText(`${PROD}${path}`);
+    const hidden = r.status >= 400;
+    if (!hidden) exposed.push({ path, status: r.status });
+  }
   const buildOk = Boolean(expected) && build === expected;
-  return { build, buildOk, homeStatus: home.status, failed, routeResults };
+  return { build, buildOk, homeStatus: home.status, failed, exposed, routeResults };
 }
 
 async function main() {
@@ -99,9 +105,9 @@ async function main() {
   for (let i = 1; i <= RETRIES; i++) {
     last = await once(expected);
     console.log(
-      `attempt ${i}/${RETRIES}: home=${last.homeStatus} build=${last.build} match=${last.buildOk} failedRoutes=${last.failed.length}`,
+      `attempt ${i}/${RETRIES}: home=${last.homeStatus} build=${last.build} match=${last.buildOk} failedRoutes=${last.failed.length} exposed=${last.exposed.length}`,
     );
-    if (last.buildOk && last.failed.length === 0) {
+    if (last.buildOk && last.failed.length === 0 && last.exposed.length === 0) {
       console.log("OK — production fingerprint and critical routes verified.");
       process.exit(0);
     }

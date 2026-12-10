@@ -54,10 +54,10 @@ assert.doesNotMatch(incubator, /SignalTerrain/);
 
 const about = read("about.html");
 assert.doesNotMatch(about, /SignalTerrain/);
-assert.match(about, /Waypoint Deck/);
+assert.match(about, /Bryan Freeman/);
 
 const support = read("support.html");
-assert.match(support, /waypoint-deck/);
+assert.doesNotMatch(support, /waypoint-deck/);
 assert.doesNotMatch(support, /SignalTerrain/);
 
 const sitemap = read("sitemap.xml");

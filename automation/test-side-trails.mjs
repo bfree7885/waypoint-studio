@@ -69,7 +69,8 @@ assert.doesNotMatch(gwLanding, /127\.0\.0\.1:4173/);
 assert.match(String(gw.url), /global-watch-nine\.vercel\.app/);
 
 const sitemap = read("sitemap.xml");
-assert.match(sitemap, /side-trails\/waypoint-deck\//);
+assert.doesNotMatch(sitemap, /side-trails\/waypoint-deck\//);
+assert.match(sitemap, /\/investigations\//);
 assert.doesNotMatch(sitemap, /side-trails\/openroad-pa|side-trails\/signalterrain|side-trails\/global-signals/);
 
 console.log("Side Trails catalog + Global Watch field-test checks passed.");

@@ -41,21 +41,18 @@ async function staticChecks() {
   const html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
   if (!/data-product="studio-home"/.test(html)) fail("index missing data-product=studio-home");
   else pass("data-product=studio-home");
-  if (!/Independent software|I had an idea|worth building/i.test(html)) fail("missing maker-studio positioning");
-  else pass("maker-studio positioning present");
-  if (!/Enter Dashboard|apps\/dashboard\//.test(html)) fail("missing Dashboard entry");
-  else pass("Dashboard entry");
-  if (!/https:\/\/shedhunting\.org\//.test(html) || !/articles\//.test(html)) {
-    fail("missing Shed Hunting/Articles entries");
-  } else pass("Shed Hunting/Articles entries");
-  if (!/href=["'][^"']*apps\/scenes\//.test(html) || !/EXPERIMENT/i.test(html)) {
-    fail("homepage must present Scenes as an experiment");
-  } else pass("Scenes presented as experiment");
-  if (!/data\/studio-projects\.json|data-studio-projects/.test(html + fs.readFileSync(path.join(ROOT, "js/studio-home.js"), "utf8"))) {
-    fail("missing data-driven studio projects wiring");
-  } else pass("studio projects catalog wiring");
-  if (!/side-trails\/waypoint-deck\//.test(html) || /Browse Side Trails|Older work is archived/i.test(html)) fail("homepage must present Deck, not a Side Trails archive");
-  else pass("Deck presented without archive catalog");
+  if (!/Environmental &amp; Wildlife Investigations/.test(html)) fail("missing research mission");
+  else pass("research mission present");
+  if (/apps\/dashboard\//.test(html)) fail("homepage still features Dashboard");
+  else pass("Dashboard is not a homepage product");
+  if (!/https:\/\/shedhunting\.org\//.test(html)) fail("missing Shed Hunting entry");
+  else pass("Shed Hunting entry");
+  if (/apps\/scenes\//.test(html)) fail("homepage still features Scenes");
+  else pass("Scenes omitted from homepage");
+  if (!/No investigation has been published/.test(html)) fail("missing honest empty state");
+  else pass("honest empty state");
+  if (/side-trails\/waypoint-deck\//.test(html)) fail("homepage still features Deck");
+  else pass("Deck omitted from homepage");
   if (/side-trails\/openroad-pa|OpenRoad PA —|SignalTerrain<\/a>|Global Signals<\/a>/.test(html) &&
       /adaptive cyber|relationship intelligence/i.test(html)) {
     fail("homepage still promotes OpenRoad/ST/GS as live Side Trails products");
@@ -65,9 +62,9 @@ async function staticChecks() {
   if (/home-boot\.js|wds-dashboard-rebuild\.css|wds-content-engine/.test(html)) {
     fail("homepage still boots outdoor dashboard workspace");
   } else pass("not embedding outdoor dashboard boot");
-  if (!/wds-studio-home\.css/.test(html) || !/js\/studio-home\.js/.test(html)) {
-    fail("missing front-door CSS/JS");
-  } else pass("front-door assets linked");
+  if (!/wds-research\.css/.test(html) || !/wds-app-shell\.js/.test(html)) {
+    fail("missing research front-door CSS/JS");
+  } else pass("research front-door assets linked");
   if (!/was-home-hero/.test(html)) fail("missing hero");
   else pass("hero present");
 
@@ -126,24 +123,25 @@ async function browserChecks() {
         const dashLink = [...document.querySelectorAll('.was-primary-nav__link')].find(a => /dashboard/i.test(a.textContent));
         const dashHref = dashLink ? dashLink.getAttribute('href') : '';
         const dashIsCurrent = dashLink && dashLink.getAttribute('aria-current') === 'page';
-        const cards = document.querySelectorAll('.was-home__card').length;
+        const sections = document.querySelectorAll('.rs-focus__card').length;
         const hero = !!document.querySelector('.was-home-hero');
         const outdoor = !!document.querySelector('#wds-content-engine, .wdb-r-workspace, [data-wdb-os]');
         const hOverflow = document.documentElement.scrollWidth > document.documentElement.clientWidth + 2;
+        const nav = [...document.querySelectorAll('.was-primary-nav__link')].map(a => a.textContent.trim()).join('|');
         return {
           title: document.title,
           hero,
           outdoor,
-          cards,
+          sections,
           dashHref,
           dashIsCurrent,
           hOverflow,
-          hasMaker: /Independent software|I had an idea|worth building/i.test(text),
-          hasDeck: /Waypoint Deck|Deck/.test(text),
-          hasScenes: /Scenes/.test(text),
-          hasExperiment: /EXPERIMENT/.test(text),
+          nav,
+          hasMission: /Environmental & Wildlife Investigations/.test(text),
           hasShedHunting: /Shed Hunting/.test(text),
-          hasArticles: /Articles/.test(text)
+          hasEmpty: /No investigation has been published/.test(text),
+          hasCreed: /Public sources\. Transparent methodology\. Evidence-based research\./.test(text),
+          footer: [...document.querySelectorAll('.was-footer a')].map(a => a.textContent.trim()).join('|')
         };
       })()`,
       returnByValue: true
@@ -152,32 +150,28 @@ async function browserChecks() {
     console.log("viewport", w, JSON.stringify(v));
     if (!v.hero) fail(`hero missing @${w}`); else pass(`hero @${w}`);
     if (v.outdoor) fail(`outdoor dashboard leaked onto home @${w}`); else pass(`no outdoor dashboard @${w}`);
-    if (v.cards < 4) fail(`gate cards < 4 @${w}`); else pass(`gate pathways @${w}`);
-    if (!/dashboard/i.test(v.dashHref || "")) fail(`Dashboard href bad @${w}: ${v.dashHref}`);
-    else pass(`Dashboard href @${w}`);
-    if (v.dashIsCurrent) fail(`Dashboard incorrectly current on front door @${w}`);
-    else pass(`Dashboard not current on / @${w}`);
+    if (v.sections !== 4) fail(`research focus cards ${v.sections} @${w}`); else pass(`research focus @${w}`);
+    if (!/Home\|Investigations\|Research\|Intelligence\|Case Updates\|Tools\|Methodology\|About/.test(v.nav || "")) {
+      fail(`research nav incomplete @${w}: ${v.nav}`);
+    } else pass(`research nav @${w}`);
     if (v.hOverflow) fail(`horizontal overflow @${w}`); else pass(`no h-overflow @${w}`);
-    if (!v.hasMaker || !v.hasDeck || !v.hasScenes || !v.hasExperiment || !v.hasShedHunting || !v.hasArticles) {
-      fail(`content incomplete @${w}`);
-    } else pass(`content complete @${w}`);
+    if (!v.hasMission || !v.hasShedHunting || !v.hasEmpty || !v.hasCreed) fail(`content incomplete @${w}`);
+    else pass(`content complete @${w}`);
+    if (v.footer !== "Contact|Support|Privacy|Terms") fail(`footer @${w}: ${v.footer}`);
+    else pass(`footer @${w}`);
   }
 
-  // Click Dashboard entry
-  await send("Page.navigate", { url: BASE + "/" }, sessionId);
+  await send("Page.navigate", { url: BASE + "/tools/" }, sessionId);
   await delay(1000);
-  await send("Runtime.evaluate", {
-    expression: `document.querySelector('a[href*="apps/dashboard"]')?.click(); true`,
-    returnByValue: true
-  }, sessionId);
-  await delay(1500);
   const after = await send("Runtime.evaluate", {
-    expression: `({ path: location.pathname, hasWorkspace: !!document.querySelector('#wds-content-engine, .wdb-r-workspace, [data-wdb-os]') })`,
+    expression: `({ path: location.pathname, text: document.body.innerText, geo: /GeoAI[\\s\\S]{0,180}has not been built/i.test(document.body.innerText) })`,
     returnByValue: true
   }, sessionId);
   const av = after.result.value;
-  if (!/\/apps\/dashboard\//.test(av.path)) fail("Dashboard click did not reach /apps/dashboard/ (" + av.path + ")");
-  else pass("Dashboard click reaches workspace route");
+  if (!/\/tools\//.test(av.path)) fail("Tools route missing (" + av.path + ")");
+  else pass("Tools route opens");
+  if (!av.geo) fail("GeoAI is not clearly marked unbuilt");
+  else pass("GeoAI marked unbuilt");
 
   ws.close();
   proc.kill();

@@ -117,7 +117,7 @@ assert("support deep link feature", /contact\.html\?category=feature/.test(suppo
 assert("support deep link scientific", /contact\.html\?category=scientific/.test(supportHtml));
 
 const aboutHtml = fs.readFileSync(path.join(ROOT, "about.html"), "utf8");
-assert("about refuses ads/rankings", /Advertising|rankings|engagement/i.test(aboutHtml));
+assert("about identifies the researcher", /Bryan Freeman/.test(aboutHtml) && /Earth Science/.test(aboutHtml) && /not a law enforcement agency/i.test(aboutHtml));
 assert("about links contact", /contact\.html/.test(aboutHtml));
 
 const shell = fs.readFileSync(path.join(ROOT, "design-system/js/platform/wds-app-shell.js"), "utf8");

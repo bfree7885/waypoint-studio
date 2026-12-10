@@ -128,27 +128,38 @@
     // so Side Trails (and peers) remain one click from the main site shell.
     var hideExplore = quiet || !!options.hideApps;
     var cfg = NavApi && NavApi.config ? NavApi.config() : {};
-    var primary = (cfg.studioPrimaryNav || []).map(function (item) {
+    var researchSite = !!options.researchSite;
+    var navItems = researchSite && cfg.researchPrimaryNav && cfg.researchPrimaryNav.length
+      ? cfg.researchPrimaryNav
+      : (cfg.studioPrimaryNav || []);
+    var primary = navItems.map(function (item) {
       var href = item.href;
-      if (item.id === "sheds" && NavApi && NavApi.shedHuntingPublicHref) {
+      if (!researchSite && item.id === "sheds" && NavApi && NavApi.shedHuntingPublicHref) {
         href = NavApi.shedHuntingPublicHref();
       } else if (NavApi && NavApi.resolveRoute) {
         href = NavApi.resolveRoute(item.href, depth);
       }
       var pathNow = String((global.location && global.location.pathname) || "");
-      // Front door (/) is studio-home — do not mark Dashboard current there.
-      var onDashboard =
-        activeId === "dashboard" || /\/apps\/dashboard(\/|$)/i.test(pathNow);
-      var onDeck = /\/side-trails\/waypoint-deck(\/|$)/i.test(pathNow) || activeId === "waypoint-deck";
-      var current =
-        (item.id === "portfolio" && /\/portfolio(\/|$)/.test(pathNow)) ||
-        ((item.id === "home" || item.id === "dashboard") && onDashboard) ||
-        (item.id === "scenes" && (activeId === "scenes" || activeId === "photo-coach")) ||
-        (item.id === "sheds" && activeId === "sheds") ||
-        (item.id === "articles" && /\/articles(\/|$)/.test(pathNow)) ||
-        (item.id === "deck" && onDeck) ||
-        (item.id === "support" && /support\.html$/i.test(pathNow)) ||
-        (item.id === "about" && /about\.html$/i.test(pathNow));
+      var current;
+      if (researchSite) {
+        if (item.id === "home") current = pathNow === "/" || pathNow === "/index.html";
+        else if (item.id === "about") current = /\/about\.html$/i.test(pathNow);
+        else current = pathNow === item.href || pathNow.indexOf(item.href) === 0;
+      } else {
+        // Front door (/) is studio-home — do not mark Dashboard current there.
+        var onDashboard =
+          activeId === "dashboard" || /\/apps\/dashboard(\/|$)/i.test(pathNow);
+        var onDeck = /\/side-trails\/waypoint-deck(\/|$)/i.test(pathNow) || activeId === "waypoint-deck";
+        current =
+          (item.id === "portfolio" && /\/portfolio(\/|$)/.test(pathNow)) ||
+          ((item.id === "home" || item.id === "dashboard") && onDashboard) ||
+          (item.id === "scenes" && (activeId === "scenes" || activeId === "photo-coach")) ||
+          (item.id === "sheds" && activeId === "sheds") ||
+          (item.id === "articles" && /\/articles(\/|$)/.test(pathNow)) ||
+          (item.id === "deck" && onDeck) ||
+          (item.id === "support" && /support\.html$/i.test(pathNow)) ||
+          (item.id === "about" && /about\.html$/i.test(pathNow));
+      }
       return (
         '<a class="was-primary-nav__link" href="' + esc(href) + '"' +
           (item.hint ? ' title="' + esc(item.hint) + '"' : "") +
@@ -273,6 +284,7 @@
 
   function renderFooter(options) {
     options = options || {};
+    if (options.researchSite) return renderResearchFooter(options);
     var NavApi = Nav();
     var depth = options.depth != null ? options.depth : (NavApi ? NavApi.depthFromPath() : 1);
     var app =
@@ -294,6 +306,24 @@
           '<a href="' + esc(studioPageHref(home, "privacy.html")) + '">Privacy Policy</a>' +
           '<a href="' + esc(studioPageHref(home, "terms.html")) + '">Terms of Service</a>' +
         "</p>" +
+      "</footer>"
+    );
+  }
+
+  function renderResearchFooter(options) {
+    options = options || {};
+    var NavApi = Nav();
+    var depth = options.depth != null ? options.depth : (NavApi ? NavApi.depthFromPath() : 0);
+    var home = NavApi ? NavApi.studioHomeHref(depth) : "./";
+    var contactBase = contactPageHref(options, "");
+    return (
+      '<footer class="was-footer wds-footer">' +
+        '<nav class="was-footer__links" aria-label="Footer">' +
+          '<a href="' + esc(contactBase) + '">Contact</a>' +
+          '<a href="' + esc(studioPageHref(home, "support.html")) + '">Support</a>' +
+          '<a href="' + esc(studioPageHref(home, "privacy.html")) + '">Privacy</a>' +
+          '<a href="' + esc(studioPageHref(home, "terms.html")) + '">Terms</a>' +
+        "</nav>" +
       "</footer>"
     );
   }
@@ -480,7 +510,9 @@
       productName: el.getAttribute("data-product-name"),
       hideLocal: el.getAttribute("data-hide-local") === "true",
       hideApps: el.getAttribute("data-hide-apps") === "true",
-      quietChrome: el.getAttribute("data-quiet-chrome") === "true"
+      quietChrome: el.getAttribute("data-quiet-chrome") === "true",
+      researchSite: el.getAttribute("data-research-site") === "true" ||
+        (document.documentElement && document.documentElement.getAttribute("data-research-site") === "true")
     });
   }
 

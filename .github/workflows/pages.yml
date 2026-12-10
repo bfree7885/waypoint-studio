@@ -1,10 +1,9 @@
 name: Deploy GitHub Pages
 
-# Website deployment is independent of CI and of live-engine data publishing.
-# CI remains the quality signal; it must not block shipping committed site surfaces
-# (Volunteer, SignalTerrain Cyber, etc.) when smoke flakes or environment issues
-# fail the Actions runner.
-# Build metadata is injected into the Pages artifact from the exact commit SHA.
+# Publishes the research website from an explicit allowlist.
+# The artifact is assembled in _pages. The repository is not uploaded and then trimmed.
+# Build metadata is injected into that staging directory from the exact commit SHA.
+# Shed Hunting is published separately by shedhunting-host.yml.
 # Requires: Repo Settings → Pages → Source = GitHub Actions
 on:
   push:
@@ -36,54 +35,26 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Ensure Pages ignores Jekyll
-        run: touch .nojekyll
+      - name: Stage research-site allowlist
+        run: node scripts/stage-research-pages.mjs --out _pages
 
-      - name: Inject deploy build metadata from commit SHA
-        run: node scripts/inject-build-metadata.mjs
+      - name: Inject deploy build metadata into the staged artifact
+        run: node scripts/inject-build-metadata.mjs --root _pages
         env:
           GITHUB_SHA: ${{ steps.sha.outputs.sha }}
           GITHUB_RUN_ID: ${{ github.run_id }}
           GITHUB_ACTIONS: "true"
           WAYPOINT_BUILD_SOURCE: github-pages
-          # Optional JSON override for Sheds basemap URLs (never commit keys).
-          WAYPOINT_MAP_TILE_CONFIG: ${{ secrets.WAYPOINT_MAP_TILE_CONFIG }}
 
-      - name: Verify injected metadata matches deploy SHA
+      - name: Validate staged publication artifact
         env:
           GITHUB_SHA: ${{ steps.sha.outputs.sha }}
-        run: |
-          node <<'NODE'
-          const fs = require("fs");
-          const full = process.env.GITHUB_SHA;
-          const short = full.slice(0, 7);
-          const info = JSON.parse(fs.readFileSync("data/build-info.json", "utf8"));
-          const html = fs.readFileSync("index.html", "utf8");
-          if (info.commit !== full) throw new Error("build-info commit mismatch: " + info.commit);
-          if (info.shortCommit !== short) throw new Error("shortCommit mismatch: " + info.shortCommit);
-          if (info.source !== "github-pages") throw new Error("source mismatch: " + info.source);
-          if (!html.includes('name="waypoint-build" content="' + short + '"')) {
-            throw new Error("HTML marker mismatch");
-          }
-          console.log("deploy metadata verified", { short, source: info.source, run: info.workflowRunId });
-          NODE
-
-      - name: Validate production assets (fail deploy if missing)
-        run: node automation/validate-production-assets.mjs
-
-      - name: Validate production links
-        run: node automation/validate-production-links.mjs
-
-      - name: Exclude private owner surfaces from Pages
-        run: |
-          rm -rf private
-          rm -rf audits
-          echo "Removed private/ and audits/ from Pages artifact"
+        run: node automation/validate-research-pages-artifact.mjs --root _pages
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _pages
 
   deploy:
     runs-on: ubuntu-latest
